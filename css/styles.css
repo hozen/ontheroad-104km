@@ -762,7 +762,7 @@ body {
 .discovery-item .comp-podcast-audio-wrap { margin-top:12px; }
 .discovery-external { display:inline-flex; align-items:center; min-height:44px; margin-top:8px; padding:8px 14px; }
 .discovery-conversation { margin:28px 0; line-height:1.7; color:var(--text-muted); }
-.discovery-edition audio { width:100%; min-height:44px; }
+.discovery-content audio { width:100%; min-height:44px; }
 .discovery-edition .radio-play { min-width:48px; min-height:48px; }
 .discovery-edition .radio-play .radio-label { display:inline; }
 .discovery-edition .podcast-title { overflow-wrap:anywhere; }
@@ -782,3 +782,22 @@ body {
 .program-feedback button[aria-pressed="true"] { background:#e7c86e; color:#16212b; border-color:#e7c86e; }
 .program-feedback button:focus-visible { outline:3px solid #91c9a5; outline-offset:3px; }
 .feedback-status { display:block; flex-basis:100%; min-height:20px; color:#aeb8bf; font-size:12px; }
+
+/* Two-month archive, with explicit browser-local completion. */
+.edition-history { margin:36px 12px 24px; padding-top:24px; border-top:1px solid var(--border-mid); }
+.history-note,.edition-provenance { color:var(--text-muted); font-size:.8rem; line-height:1.7; }
+.edition-provenance { margin-bottom:24px; }
+.discovery-supplement { border-top:1px solid var(--border-mid); margin-top:24px; }
+.calendar-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+.calendar-grid { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:3px; text-align:center; }
+.calendar-weekday { padding:8px 0; color:var(--text-muted); font-size:.8rem; }
+.calendar-date { display:flex; align-items:center; justify-content:center; min-height:44px; border-radius:4px; font-size:.85rem; }
+.has-edition { background:rgba(194,166,116,.12); color:var(--text-primary); text-decoration:none; font-weight:600; }
+.has-edition:hover,.has-edition:focus-visible { outline:2px solid var(--accent-road); }
+.calendar-date[aria-current] { outline:2px solid var(--accent-road); }
+.calendar-date.is-complete { background:rgba(104,168,128,.22); color:#b4dfbf; }
+.empty-date { color:var(--text-muted); opacity:.65; }
+.calendar-navigation { display:flex; justify-content:space-between; margin:20px 0; gap:12px; }
+.calendar-navigation button,.completion-toggle { min-height:44px; padding:8px 12px; cursor:pointer; }
+.calendar-navigation button:disabled { opacity:.35; cursor:default; }
+@media(max-width:680px) { .calendar-pair { grid-template-columns:1fr; } }
