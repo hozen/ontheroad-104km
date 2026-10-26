@@ -743,3 +743,42 @@ body {
   .radio-play .radio-pulse { left: 50%; top: 4px; transform: translateX(-50%); }
   .radio-play.is-playing .radio-pulse { left: 50%; right: auto; top: 4px; transform: translateX(-50%); }
 }
+
+/* Daily listening edition only; historical layouts retain their existing CSS. */
+.discovery-edition .car-layout,
+.discovery-edition .phone-layout,
+.discovery-edition .desktop-layout { display:none !important; }
+.discovery-columns { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:24px; }
+.discovery-content { padding:20px 12px; }
+.discovery-column { min-width:0; }
+.discovery-column h2 { margin:0 0 8px; font-size:1.35rem; }
+.discovery-theme { margin:0 0 6px; line-height:1.5; }
+.discovery-total,.discovery-origin { color:var(--text-muted); font-size:.8rem; line-height:1.6; }
+.discovery-item { margin:22px 0 28px; }
+.discovery-category { font-size:.8rem; color:var(--accent-road); margin-bottom:8px; }
+.discovery-item .comp-podcast-card { margin-bottom:8px; }
+.discovery-item .comp-podcast-card { display:block; }
+.discovery-item .podcast-body,.discovery-item .comp-podcast-audio-wrap { width:100%; min-width:0; }
+.discovery-item .comp-podcast-audio-wrap { margin-top:12px; }
+.discovery-external { display:inline-flex; align-items:center; min-height:44px; margin-top:8px; padding:8px 14px; }
+.discovery-conversation { margin:28px 0; line-height:1.7; color:var(--text-muted); }
+.discovery-edition audio { width:100%; min-height:44px; }
+.discovery-edition .radio-play { min-width:48px; min-height:48px; }
+.discovery-edition .radio-play .radio-label { display:inline; }
+.discovery-edition .podcast-title { overflow-wrap:anywhere; }
+@media(max-width:599px) {
+ .discovery-columns { grid-template-columns:1fr; }
+ .discovery-edition .brand-name { font-size:1.1rem; }
+ .discovery-edition .site-header { display:grid; grid-template-columns:1fr auto; padding:10px 12px; gap:8px; }
+ .discovery-edition .header-center { grid-column:1 / -1; grid-row:2; }
+ .discovery-edition .header-nav { gap:4px; flex-wrap:wrap; justify-content:flex-end; }
+ .discovery-edition .header-day { white-space:nowrap; }
+ .discovery-edition .preview-date-label { display:none; }
+}
+
+/* One-tap feedback stays separate from playback controls. */
+.program-feedback { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+.program-feedback button { min-height:46px; padding:10px 14px; border:1px solid #74818a; border-radius:6px; background:transparent; color:#f4f1e8; font:inherit; cursor:pointer; }
+.program-feedback button[aria-pressed="true"] { background:#e7c86e; color:#16212b; border-color:#e7c86e; }
+.program-feedback button:focus-visible { outline:3px solid #91c9a5; outline-offset:3px; }
+.feedback-status { display:block; flex-basis:100%; min-height:20px; color:#aeb8bf; font-size:12px; }
