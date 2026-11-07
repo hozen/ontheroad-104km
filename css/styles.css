@@ -598,7 +598,10 @@ body {
 .comp-video-embed-wrap {
   position: relative;
   width: 100%;
-  padding-bottom: 56.25%;
+  max-width: 360px;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  padding-bottom: 0;
   background: #000;
   border-radius: 6px;
   overflow: hidden;
@@ -611,6 +614,12 @@ body {
   height: 100%;
   border: 0;
 }
+.discovery-video-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.discovery-video-grid > .discovery-column-label,
+.discovery-video-grid > .discovery-theme,
+.discovery-video-grid > .discovery-total,
+.discovery-video-grid > .discovery-item:not(.discovery-video-item) { grid-column:1 / -1; }
+@media (max-width:680px) { .discovery-video-grid { grid-template-columns:1fr; } }
 
 /* ---------- INLINE PLAYER OVERLAY (B站/小宇宙/Apple Podcasts/YouTube) ---------- */
 .inline-player-overlay {
@@ -801,3 +810,88 @@ body {
 .calendar-navigation button,.completion-toggle { min-height:44px; padding:8px 12px; cursor:pointer; }
 .calendar-navigation button:disabled { opacity:.35; cursor:default; }
 @media(max-width:680px) { .calendar-pair { grid-template-columns:1fr; } }
+
+/* Editorial hierarchy for the collection editions. */
+.discovery-edition .discovery-column-label {
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  width:max-content;
+  max-width:100%;
+  margin:0 0 16px;
+  padding:7px 12px 7px 10px;
+  border:1px solid rgba(231,200,110,.28);
+  border-radius:999px;
+  background:linear-gradient(115deg,rgba(231,200,110,.12),rgba(231,200,110,.035));
+  color:var(--accent-road);
+  font-size:.82rem;
+  font-weight:700;
+  letter-spacing:.035em;
+  line-height:1.2;
+}
+.discovery-edition .discovery-column-label::before {
+  content:"";
+  width:7px;
+  height:7px;
+  flex:none;
+  border-radius:50%;
+  background:currentColor;
+  box-shadow:0 0 0 4px rgba(231,200,110,.09);
+}
+.discovery-edition .discovery-column-count {
+  padding-left:10px;
+  border-left:1px solid rgba(231,200,110,.24);
+  color:var(--text-muted);
+  font-size:.72rem;
+  font-weight:500;
+  letter-spacing:0;
+}
+.discovery-edition .discovery-external {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  min-height:40px;
+  margin:10px 8px 0 0;
+  padding:9px 15px;
+  border:1px solid rgba(231,200,110,.58);
+  border-radius:999px;
+  font-size:.78rem;
+  font-weight:650;
+  letter-spacing:.015em;
+  line-height:1.25;
+  text-decoration:none;
+  transition:transform .16s ease, box-shadow .16s ease, background .16s ease, border-color .16s ease;
+}
+.discovery-edition .discovery-source-link {
+  color:var(--bg-deep);
+  background:linear-gradient(135deg,#f1d477 0%,#dfbd61 100%);
+  box-shadow:0 3px 10px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.3);
+}
+.discovery-edition .discovery-library-link {
+  color:var(--accent-road);
+  background:rgba(231,200,110,.07);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.035);
+}
+.discovery-edition .discovery-home-link {
+  min-height:32px;
+  padding:6px 2px;
+  border-color:transparent;
+  color:var(--text-muted);
+  background:transparent;
+  box-shadow:none;
+}
+.discovery-edition .discovery-external:hover {
+  opacity:1;
+  transform:translateY(-1px);
+  border-color:rgba(231,200,110,.88);
+  box-shadow:0 6px 16px rgba(0,0,0,.22);
+}
+.discovery-edition .discovery-home-link:hover {
+  color:var(--text-primary);
+  box-shadow:none;
+}
+.discovery-edition .discovery-external:focus-visible {
+  outline:2px solid var(--accent-road);
+  outline-offset:3px;
+}
