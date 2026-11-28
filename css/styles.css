@@ -88,6 +88,20 @@ body {
   text-transform: uppercase;
   margin-top: 2px;
 }
+/* Brand block doubles as the "back to the latest homepage" link on every page.
+   Layout-neutral: it only neutralises anchor styling and adds a hover tint. */
+.brand-home-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+.brand-home-link:hover .brand-name { color: var(--accent-road); }
+.brand-home-link:hover .brand-tagline { color: var(--text-secondary); }
+.brand-home-link:focus-visible {
+  outline: 2px solid var(--accent-road);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
 .header-center {
   text-align: center;
   flex: 1;
