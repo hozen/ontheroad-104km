@@ -783,6 +783,13 @@ body {
 .discovery-item .comp-podcast-card { display:block; }
 .discovery-item .podcast-body,.discovery-item .comp-podcast-audio-wrap { width:100%; min-width:0; }
 .discovery-item .comp-podcast-audio-wrap { margin-top:12px; }
+.discovery-alternates { margin:10px 0 4px; padding:10px 12px; border:1px solid var(--border-soft); border-radius:var(--radius-card); background:rgba(255,255,255,0.03); }
+.discovery-alternates-label { margin:0 0 6px; font-size:.76rem; color:var(--text-muted); }
+.discovery-alternates ul { margin:0; padding:0; list-style:none; }
+.discovery-alternates li { padding:4px 0; font-size:.8rem; line-height:1.5; }
+.discovery-alternates li + li { border-top:1px solid var(--border-soft); }
+.discovery-alternates a { color:var(--text-secondary); overflow-wrap:anywhere; }
+.discovery-alternates-meta { display:block; color:var(--text-muted); font-size:.74rem; }
 .discovery-external { display:inline-flex; align-items:center; min-height:44px; margin-top:8px; padding:8px 14px; }
 .discovery-conversation { margin:28px 0; line-height:1.7; color:var(--text-muted); }
 .discovery-content audio { width:100%; min-height:44px; }
