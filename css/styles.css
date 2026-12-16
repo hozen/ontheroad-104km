@@ -241,6 +241,109 @@ body {
   50% { opacity: 1; transform: translateY(-50%) scale(1.2); }
 }
 
+/* === ENGLISH RADIO DIRECTORY (header entry + external official links) === */
+.radio-english {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--border-mid);
+  color: var(--text-secondary);
+  padding: 4px 10px 4px 8px;
+  border-radius: 14px;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s, background 0.2s;
+  font-family: inherit;
+}
+.radio-english:hover,
+.radio-english[aria-expanded="true"] {
+  border-color: var(--accent-road);
+  color: var(--accent-road);
+  background: rgba(231, 200, 110, 0.1);
+}
+.radio-english .radio-english-icon { font-size: 0.8rem; line-height: 1; }
+.radio-english .radio-english-label {
+  font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif;
+}
+.radio-directory {
+  position: fixed;
+  top: 72px;
+  right: 16px;
+  width: min(360px, calc(100vw - 24px));
+  background: var(--bg-panel, #16212b);
+  border: 1px solid rgba(231, 200, 110, 0.4);
+  border-radius: 12px;
+  padding: 14px;
+  z-index: 9990;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  color: var(--text-primary, #f4f1e8);
+}
+.radio-directory[hidden] { display: none; }
+.radio-directory-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  margin-bottom: 6px;
+}
+.radio-directory-close {
+  background: none;
+  border: none;
+  color: var(--text-muted, #74818a);
+  font-size: 1.15rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 4px;
+  font-family: inherit;
+}
+.radio-directory-close:hover { color: var(--text-primary, #f4f1e8); }
+.radio-directory-status {
+  font-size: 0.72rem;
+  color: var(--text-muted, #74818a);
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+.radio-directory-list { display: flex; flex-direction: column; gap: 8px; }
+.radio-directory-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--border-soft);
+  border-radius: 8px;
+  background: rgba(255,255,255,0.04);
+  color: var(--text-primary, #f4f1e8);
+  text-decoration: none;
+  min-height: 44px;
+  box-sizing: border-box;
+}
+a.radio-directory-row:hover { border-color: var(--accent-road); background: rgba(231, 200, 110, 0.08); }
+.radio-directory-row strong { display: block; font-size: 0.8rem; font-weight: 600; }
+.radio-directory-row span { display: block; font-size: 0.68rem; color: var(--text-muted, #74818a); margin-top: 2px; }
+.radio-directory-row .radio-directory-arrow { font-size: 0.9rem; color: var(--accent-road); margin-top: 0; }
+.radio-directory-cnr-btn {
+  background: rgba(231, 200, 110, 0.12);
+  border: 1px solid rgba(231, 200, 110, 0.5);
+  color: var(--accent-road);
+  border-radius: 16px;
+  padding: 6px 14px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  font-family: inherit;
+  min-height: 36px;
+}
+.radio-directory-cnr-btn:hover { background: rgba(231, 200, 110, 0.22); }
+.radio-directory-note {
+  margin: 10px 0 0;
+  font-size: 0.68rem;
+  color: var(--text-muted, #74818a);
+  line-height: 1.55;
+}
+
 /* Inline fallback message when m3u8 can't play */
 .radio-fallback-msg {
   display: inline-flex;
@@ -763,6 +866,9 @@ body {
   .nav-arrow { width: 44px; height: 44px; font-size: 1.3rem; }
   .radio-play .radio-label { display: none; }
   .radio-play { padding: 4px 8px; }
+  .radio-english .radio-english-label { display: none; }
+  .radio-english { padding: 4px 8px; min-width: 44px; min-height: 44px; justify-content: center; }
+  .radio-directory { top: auto; bottom: 12px; left: 12px; right: 12px; width: auto; max-height: calc(100vh - 24px); overflow-y: auto; }
   .radio-play .radio-pulse { left: 50%; top: 4px; transform: translateX(-50%); }
   .radio-play.is-playing .radio-pulse { left: 50%; right: auto; top: 4px; transform: translateX(-50%); }
 }
@@ -794,6 +900,7 @@ body {
 .discovery-conversation { margin:28px 0; line-height:1.7; color:var(--text-muted); }
 .discovery-content audio { width:100%; min-height:44px; }
 .discovery-edition .radio-play { min-width:48px; min-height:48px; }
+.discovery-edition .radio-english { min-width:48px; min-height:48px; justify-content:center; }
 .discovery-edition .radio-play .radio-label { display:inline; }
 .discovery-edition .podcast-title { overflow-wrap:anywhere; }
 @media(max-width:599px) {
