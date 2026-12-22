@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-07",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-07": {
+      "editionType": "discovery-radio",
+      "theme": "收藏回听",
+      "primaryTheme": "",
+      "primary": [
+        {
+          "id": "collection-LWikhUVneYI",
+          "type": "video",
+          "title": "Li Lu On 2021 Investing, Value, China & More  - CBS Interview Summary",
+          "source": "YouTube · Value Investing with Sven Carlin, Ph.D.",
+          "url": "https://www.youtube.com/watch?v=LWikhUVneYI",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/LWikhUVneYI?autoplay=0",
+          "duration": "未核实",
+          "category": "编辑安排",
+          "selection": "known",
+          "recommendedDate": "2026-11-07",
+          "why": "",
+          "description": "解说/摘要，非本人访谈 · 未完整收听",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排",
+          "originalPublishedDateNote": "日期未核实"
+        },
+        {
+          "id": "collection-b2yxBBMIEz0",
+          "type": "video",
+          "title": "Lu Li: CCBC Fireside Chat on Value Investing in China",
+          "source": "YouTube · Taylor Hodge",
+          "url": "https://www.youtube.com/watch?v=b2yxBBMIEz0",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/b2yxBBMIEz0?autoplay=0",
+          "duration": "未核实",
+          "category": "编辑安排",
+          "selection": "known",
+          "recommendedDate": "2026-11-07",
+          "why": "",
+          "description": "未完整收听",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排",
+          "originalPublishedDateNote": "日期未核实"
+        },
+        {
+          "id": "podcast-futureknowledge-library-20261104",
+          "type": "podcast",
+          "title": "Will State Law Solve the Library eBook Crisis?",
+          "source": "Future Knowledge · Internet Archive · 英语",
+          "category": "公共知识",
+          "selection": "discovery",
+          "duration": "45:50",
+          "durationSeconds": 2750,
+          "originalPublishedAt": "2026-11-04T09:00:00Z",
+          "audio": "https://media.transistor.fm/07435a2c/db9122df.mp3",
+          "directAudio": true,
+          "url": "https://archive.org/details/future-knowledge-episode-45",
+          "linkLabel": "Internet Archive 原节目 ↗",
+          "why": "图书馆电子书授权为何更贵、更短？从版权合同聊公共知识如何保存。",
+          "originalPublishedDateNote": "2026-11-04 · 09:00 UTC"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-10-28"
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-10-15",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-10-15": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 10月15日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1f5411j7ud",
+          "type": "video",
+          "title": "Greenwald_Li_Lu_CBS_2006 李录_哥伦比亚大学_价值投资 2006",
+          "source": "B站 · 子牙河边",
+          "url": "https://www.bilibili.com/video/BV1f5411j7ud/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1f5411j7ud&page=1&autoplay=0&danmaku=0",
+          "duration": "1:46:52",
+          "durationSeconds": 6412,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2020-10-15",
+          "recommendedDate": "2027-10-15",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "李录 2006 年哥伦比亚商学院价值投资演讲。 回听依据：当前播放版本真实上线日 2020-10-15；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1f5411j7ud"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "李录 2006 年哥伦比亚商学院价值投资演讲。",
+          "themes": [
+            "investing"
+          ],
+          "scheduleBasisDate": "2020-10-15",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2020-10-15",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1f5411j7ud",
+            "versionPublishedDate": "2020-10-15",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1f5411j7ud",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        },
+        {
+          "id": "collection-BV1sU411m7it",
+          "type": "video",
+          "title": "【精校】巴菲特1998年佛州大学讲座| 段永平看了十遍的经典演讲",
+          "source": "B站 · Web3天空之城",
+          "url": "https://www.bilibili.com/video/BV1sU411m7it/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1sU411m7it&page=1&autoplay=0&danmaku=0",
+          "duration": "1:24:35",
+          "durationSeconds": 5075,
+          "category": "收藏回听 · 原活动公开日",
+          "selection": "known",
+          "originalPublishedDate": "1998-10-15",
+          "versionPublishedDate": "2024-08-28",
+          "recommendedDate": "2027-10-15",
+          "why": "同一场节目在收藏里有 3 个上传版本，这里只排最完整的一份（1:24:35）；其余版本折叠在卡片下方，随时可以换。",
+          "description": "巴菲特 1998 年佛罗里达大学讲座精校版本。 回听依据：原活动公开日 1998-10-15；当前播放版本上线 2024-08-28。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "活动日期出处 ↗",
+              "url": "https://www.sec.gov/Archives/edgar/data/1160363/000111183013000266/fp0006858_ncsrs.htm"
+            },
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://www.sec.gov/Archives/edgar/data/1160363/000111183013000266/fp0006858_ncsrs.htm"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "原活动公开日",
+          "introduction": "巴菲特 1998 年佛罗里达大学讲座精校版本。",
+          "themes": [
+            "investing"
+          ],
+          "scheduleBasisDate": "1998-10-15",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "原活动公开日",
+            "basisDate": "1998-10-15",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1160363/000111183013000266/fp0006858_ncsrs.htm",
+            "versionPublishedDate": "2024-08-28",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sU411m7it",
+            "originalDateVerified": true
+          },
+          "alternateVersions": [
+            {
+              "id": "collection-BV1uv411t7ao",
+              "title": "82分钟全程：沃伦·巴菲特1998年佛罗里达大学演讲",
+              "source": "B站 · YouTube精选字幕组",
+              "duration": "1:22:26",
+              "durationSeconds": 4946,
+              "url": "https://www.bilibili.com/video/BV1uv411t7ao/",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uv411t7ao&page=1&autoplay=0&danmaku=0",
+              "uploadedOn": "2020-12-28",
+              "parts": ""
+            },
+            {
+              "id": "collection-BV1TpdGBHExD",
+              "title": "段永平看了不下十遍，李录说改变了他一生 （英文版+中文版）沃伦·巴菲特1998年佛罗里达大学演讲82分钟全程-经典之作",
+              "source": "B站 · 与复利同行",
+              "duration": "1:22:25",
+              "durationSeconds": 4945,
+              "url": "https://www.bilibili.com/video/BV1TpdGBHExD/",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1TpdGBHExD&page=1&autoplay=0&danmaku=0",
+              "uploadedOn": "2026-05-08",
+              "parts": "2 集：段永平看了不下十遍，李录说改变了他一生 （英文版）沃伦·巴菲特1998年佛罗里达大学演讲82分钟全程-经典之作 1:22:25 · 段永平看了不下十遍，李录说改变了他一生（中文版）沃伦·巴菲特1998年佛罗里达大学演讲82分钟全程-经典之作 1:28:04"
+            }
+          ]
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

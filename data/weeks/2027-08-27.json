@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-08-27",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-08-27": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 08月27日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV15Be1z9Evc",
+          "type": "video",
+          "title": "李录：《红周刊》 对话｜2018年6月 - A Discussion with Li Lu with ENGLISH SUBTITLES",
+          "source": "B站 · DayOne实验室",
+          "url": "https://www.bilibili.com/video/BV15Be1z9Evc/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV15Be1z9Evc&page=1&autoplay=0&danmaku=0",
+          "duration": "42:02",
+          "durationSeconds": 2522,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2025-08-27",
+          "recommendedDate": "2027-08-27",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "李录接受《红周刊》访谈，带英文字幕。 回听依据：当前播放版本真实上线日 2025-08-27；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV15Be1z9Evc"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "李录接受《红周刊》访谈，带英文字幕。",
+          "themes": [
+            "investing",
+            "life"
+          ],
+          "scheduleBasisDate": "2025-08-27",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2025-08-27",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15Be1z9Evc",
+            "versionPublishedDate": "2025-08-27",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15Be1z9Evc",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        },
+        {
+          "id": "collection-BV1UDe1zyEpW",
+          "type": "video",
+          "title": "查理·芒格：2019年Daily Journal股东大会 完整版 中英高清 珍藏 - 没有比中国更好的地方！",
+          "source": "B站 · DayOne实验室",
+          "url": "https://www.bilibili.com/video/BV1UDe1zyEpW/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1UDe1zyEpW&page=1&autoplay=0&danmaku=0",
+          "duration": "1:59:58",
+          "durationSeconds": 7198,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2025-08-27",
+          "recommendedDate": "2027-08-27",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "2019 年 Daily Journal 股东大会芒格问答，中英字幕版本。 回听依据：当前播放版本真实上线日 2025-08-27；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UDe1zyEpW"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "2019 年 Daily Journal 股东大会芒格问答，中英字幕版本。",
+          "themes": [
+            "investing"
+          ],
+          "scheduleBasisDate": "2025-08-27",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2025-08-27",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UDe1zyEpW",
+            "versionPublishedDate": "2025-08-27",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UDe1zyEpW",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

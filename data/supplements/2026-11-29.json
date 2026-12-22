@@ -1,0 +1,338 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-29",
+    "preparedAt": "2026-11-28"
+  },
+  "week": {
+    "label": "104km radio"
+  },
+  "days": {
+    "2026-11-29": {
+      "editionType": "discovery-radio",
+      "theme": "周末加餐：同一场演讲之外，换几条完全不同的线",
+      "primaryTheme": "三十年的股东大会问答合集：这些年会上被反复追问的，其实都是同一件事",
+      "discoveryTheme": "一分钟的广告里，Jobs 配音念的那串名字",
+      "primary": [
+        {
+          "id": "collection-BV1jTyeYGEMk",
+          "type": "video",
+          "title": "【巴菲特股东大会】：1995-2025（珍藏版）",
+          "source": "B站 · 财经观点荟萃",
+          "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=1&autoplay=0&danmaku=0",
+          "duration": "3:20:12",
+          "durationSeconds": 12012,
+          "category": "收藏回听 · 编辑安排",
+          "selection": "known",
+          "recommendedDate": "2026-11-29",
+          "why": "巴菲特股东大会 1995-2025 珍藏版合集：三十年的问答连着看，能看出他每次怎么绕开同一个陷阱。",
+          "description": "伯克希尔历年股东大会视频合集，包含其他相关材料。 活动日与上传日尚未确认。本日为周末加餐的编辑安排，不作为“历史上的今天”；保留原视频版本，未完整收听。",
+          "links": [],
+          "playlist": [
+            {
+              "page": 1,
+              "title": "1994",
+              "duration": "3:20:12",
+              "durationSeconds": 12012,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=1",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=1&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 2,
+              "title": "1995",
+              "duration": "4:42:10",
+              "durationSeconds": 16930,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=2",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=2&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 3,
+              "title": "1996",
+              "duration": "4:54:03",
+              "durationSeconds": 17643,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=3",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=3&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 4,
+              "title": "1997",
+              "duration": "5:19:22",
+              "durationSeconds": 19162,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=4",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=4&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 5,
+              "title": "1998",
+              "duration": "5:25:27",
+              "durationSeconds": 19527,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=5",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=5&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 6,
+              "title": "1999",
+              "duration": "5:15:14",
+              "durationSeconds": 18914,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=6",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=6&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 7,
+              "title": "2000",
+              "duration": "4:52:52",
+              "durationSeconds": 17572,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=7",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=7&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 8,
+              "title": "2001",
+              "duration": "5:06:52",
+              "durationSeconds": 18412,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=8",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=8&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 9,
+              "title": "2002",
+              "duration": "5:16:29",
+              "durationSeconds": 18989,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=9",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=9&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 10,
+              "title": "2003",
+              "duration": "5:15:57",
+              "durationSeconds": 18957,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=10",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=10&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 11,
+              "title": "2004",
+              "duration": "5:05:28",
+              "durationSeconds": 18328,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=11",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=11&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 12,
+              "title": "2005",
+              "duration": "4:43:37",
+              "durationSeconds": 17017,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=12",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=12&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 13,
+              "title": "2006",
+              "duration": "4:45:20",
+              "durationSeconds": 17120,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=13",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=13&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 14,
+              "title": "2007",
+              "duration": "5:25:21",
+              "durationSeconds": 19521,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=14",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=14&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 15,
+              "title": "2008",
+              "duration": "4:40:01",
+              "durationSeconds": 16801,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=15",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=15&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 16,
+              "title": "2009",
+              "duration": "4:55:12",
+              "durationSeconds": 17712,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=16",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=16&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 17,
+              "title": "2010",
+              "duration": "4:33:26",
+              "durationSeconds": 16406,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=17",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=17&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 18,
+              "title": "2011",
+              "duration": "5:38:27",
+              "durationSeconds": 20307,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=18",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=18&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 19,
+              "title": "2012",
+              "duration": "4:28:08",
+              "durationSeconds": 16088,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=19",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=19&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 20,
+              "title": "2013",
+              "duration": "4:29:53",
+              "durationSeconds": 16193,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=20",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=20&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 21,
+              "title": "2014",
+              "duration": "4:20:20",
+              "durationSeconds": 15620,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=21",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=21&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 22,
+              "title": "2015",
+              "duration": "4:19:28",
+              "durationSeconds": 15568,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=22",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=22&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 23,
+              "title": "2016",
+              "duration": "5:26:01",
+              "durationSeconds": 19561,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=23",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=23&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 24,
+              "title": "2017",
+              "duration": "5:53:47",
+              "durationSeconds": 21227,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=24",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=24&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 25,
+              "title": "2018",
+              "duration": "3:20:12",
+              "durationSeconds": 12012,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=25",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=25&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 26,
+              "title": "2019",
+              "duration": "6:10:19",
+              "durationSeconds": 22219,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=26",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=26&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 27,
+              "title": "2020",
+              "duration": "4:28:29",
+              "durationSeconds": 16109,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=27",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=27&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 28,
+              "title": "2021",
+              "duration": "3:55:34",
+              "durationSeconds": 14134,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=28",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=28&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 29,
+              "title": "2022",
+              "duration": "6:10:19",
+              "durationSeconds": 22219,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=29",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=29&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 30,
+              "title": "2023",
+              "duration": "7:44:01",
+              "durationSeconds": 27841,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=30",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=30&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 31,
+              "title": "最新！巴菲特2024年致股东信：缅怀芒格，金融海啸随时来袭？ _ 接班人明确_bilibili",
+              "duration": "48:10",
+              "durationSeconds": 2890,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=31",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=31&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 32,
+              "title": "【2025年巴菲特主持伯克希尔股东大会全程实录】：官宣将于年底退休（中英字幕高清）",
+              "duration": "2:04:50",
+              "durationSeconds": 7490,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=32",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=32&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 33,
+              "title": "谢谢观看一键三联",
+              "duration": "0:04",
+              "durationSeconds": 4,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=33",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=33&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 34,
+              "title": "创作不易感谢支持",
+              "duration": "0:05",
+              "durationSeconds": 5,
+              "url": "https://www.bilibili.com/video/BV1jTyeYGEMk/?p=34",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jTyeYGEMk&page=34&autoplay=0&danmaku=0"
+            }
+          ],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排",
+          "originalPublishedDateNote": "日期未核实"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "collection-BV1oW4y1i7qf",
+          "type": "video",
+          "title": "苹果最经典的广告：Think different （1997）乔布斯配音",
+          "source": "B站 · 4A广告提案网",
+          "url": "https://www.bilibili.com/video/BV1oW4y1i7qf/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1oW4y1i7qf&page=1&autoplay=0&danmaku=0",
+          "duration": "1:01",
+          "durationSeconds": 61,
+          "category": "收藏回听 · 编辑安排",
+          "selection": "known",
+          "recommendedDate": "2026-11-29",
+          "why": "1997 年 Think Different 广告的乔布斯配音版：靠文案而不是画面说服人的一分钟。",
+          "description": "1997 年苹果 Think Different 广告的乔布斯配音版本。 活动日与上传日尚未确认。本日为周末加餐的编辑安排，不作为“历史上的今天”；保留原视频版本，未完整收听。",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排",
+          "originalPublishedDateNote": "日期未核实"
+        }
+      ]
+    }
+  }
+}

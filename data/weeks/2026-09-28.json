@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-09-28",
+    "preparedAt": "2026-11-07"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-09-28": {
+      "editionType": "discovery-radio",
+      "theme": "播客资料补录 · 2026年11月7日整理",
+      "primaryTheme": "按节目发表日期归档，并非当日推荐",
+      "primary": [
+        {
+          "id": "72db537c-bb24-11f1-805d-739c8a3d8d83",
+          "type": "podcast",
+          "title": "Noah Shinn - Building Instinct: The Personal Agent - [Invest Like the Best, EP.493]",
+          "source": "Invest Like the Best with Patrick O'Shaughnessy · 英语",
+          "category": "播客资料补录",
+          "durationSeconds": 4290,
+          "duration": "71:30",
+          "originalPublishedDate": "2026-09-28",
+          "originalPublishedAt": "2026-09-28T12:05:00+00:00",
+          "dateBasis": "节目 RSS 发布时间，按北京时间归档；2026-11-07 整理",
+          "audio": "https://traffic.megaphone.fm/CLS4620503535.mp3",
+          "directAudio": true,
+          "url": "https://colossus.com/episode/instinct-the-personal-agent/",
+          "linkLabel": "原节目 ↗",
+          "why": "Noah Shinn 讨论个人 AI 助手的产品与创业。 按首次发布日期归档，2026年11月7日整理。"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": []
+    }
+  }
+}

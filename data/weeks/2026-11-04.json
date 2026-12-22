@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-04",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-04": {
+      "editionType": "discovery-radio",
+      "theme": "收藏回听",
+      "primaryTheme": "价值投资",
+      "primary": [
+        {
+          "id": "collection-YaCRr0DIfuE",
+          "type": "video",
+          "title": "Li Lu on Investing in China: Unique Challenges & Opportunities. | CBS 2021【C:L.L Ep.10】",
+          "source": "YouTube · YAPSS Archive",
+          "url": "https://www.youtube.com/watch?v=YaCRr0DIfuE",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/YaCRr0DIfuE?autoplay=0",
+          "duration": "未核实",
+          "category": "中国市场",
+          "selection": "known",
+          "recommendedDate": "2026-11-04",
+          "why": "",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排"
+        },
+        {
+          "id": "collection-Wl4I2Cim190",
+          "type": "video",
+          "title": "3 Key Concepts In Value Investing - Li Lu",
+          "source": "YouTube · Value Investors Archive",
+          "url": "https://www.youtube.com/watch?v=Wl4I2Cim190",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/Wl4I2Cim190?autoplay=0",
+          "duration": "未核实",
+          "category": "投资原则",
+          "selection": "known",
+          "recommendedDate": "2026-11-04",
+          "why": "",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-10-28"
+    }
+  }
+}

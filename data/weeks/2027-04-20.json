@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-04-20",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-04-20": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 04月20日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1ProjYuEvn",
+          "type": "video",
+          "title": "李录手把手教你如何完整分析一家公司（李录2006年哥伦比亚大学演讲）",
+          "source": "B站 · 复利的奇迹价值投资",
+          "url": "https://www.bilibili.com/video/BV1ProjYuEvn/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1ProjYuEvn&page=1&autoplay=0&danmaku=0",
+          "duration": "26:14",
+          "durationSeconds": 1574,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2025-04-20",
+          "recommendedDate": "2027-04-20",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "李录 2006 年哥伦比亚大学演讲，涉及公司分析与价值投资。 回听依据：当前播放版本真实上线日 2025-04-20；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ProjYuEvn"
+            }
+          ],
+          "playlist": [
+            {
+              "page": 1,
+              "title": "李录手把手教你如何完整分析一家公司",
+              "duration": "26:14",
+              "durationSeconds": 1574,
+              "url": "https://www.bilibili.com/video/BV1ProjYuEvn/?p=1",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1ProjYuEvn&page=1&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 2,
+              "title": "（完整版）李录2006年在哥伦比亚大学的演讲，全程干货",
+              "duration": "1:46:42",
+              "durationSeconds": 6402,
+              "url": "https://www.bilibili.com/video/BV1ProjYuEvn/?p=2",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1ProjYuEvn&page=2&autoplay=0&danmaku=0"
+            }
+          ],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "李录 2006 年哥伦比亚大学演讲，涉及公司分析与价值投资。",
+          "themes": [
+            "investing"
+          ],
+          "scheduleBasisDate": "2025-04-20",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2025-04-20",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ProjYuEvn",
+            "versionPublishedDate": "2025-04-20",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ProjYuEvn",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

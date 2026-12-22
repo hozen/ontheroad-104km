@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-12-31",
+    "preparedAt": "2026-11-08"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-12-31": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 12月31日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "58383894-c762-11ef-bbf1-abd052cf9415",
+          "type": "podcast",
+          "title": "495- FROM THE VAULT: Understanding Free Cash Flow",
+          "source": "InvestED Podcast · 英语",
+          "category": "历史节目回听",
+          "durationSeconds": 2398,
+          "duration": "39:58",
+          "originalPublishedDate": "2024-12-31",
+          "originalPublishedAt": "2024-12-31T13:00:00+00:00",
+          "dateBasis": "节目 RSS 发布时间（北京时间）同月同日回听",
+          "audio": "https://traffic.megaphone.fm/INVESTED4890479096.mp3?updated=1735643812",
+          "directAudio": true,
+          "url": "https://podcasts.apple.com/us/podcast/from-the-vault-understanding-free-cash-flow/id1008452319?i=1000682233420&uo=4",
+          "linkLabel": "原节目 ↗",
+          "why": "Phil 和 Danielle Town 讨论自由现金流。",
+          "recommendedDate": "2026-12-31",
+          "movedFromDate": "2024-12-31",
+          "scheduleBasisDate": "2024-12-31",
+          "description": "原节目发布于 2024-12-31T13:00:00+00:00；从原日历 2024-12-31 迁入 2026-12-31 对应月日回听，原始音源及历史档案保留。"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

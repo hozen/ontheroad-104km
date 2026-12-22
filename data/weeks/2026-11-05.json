@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-05",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-05": {
+      "editionType": "discovery-radio",
+      "theme": "收藏回听",
+      "primaryTheme": "",
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-10-28",
+      "primary": [
+        {
+          "id": "podcast-museum-fonts-20261103",
+          "type": "podcast",
+          "title": "Are fonts art? Letters find out! (with Stephen Coles)",
+          "source": "Call ’Em Like Museum · 英语",
+          "category": "设计与日常",
+          "selection": "discovery",
+          "duration": "47:27",
+          "durationSeconds": 2847,
+          "originalPublishedAt": "2026-11-03T11:00:00Z",
+          "audio": "https://pdrl.fm/5b7eae/media.transistor.fm/dc2973a0/aae65ced.mp3",
+          "directAudio": true,
+          "url": "https://podcasts.apple.com/us/podcast/are-fonts-art-letters-find-out-with-stephen-coles/id6801953391?i=1000799592048",
+          "linkLabel": "Apple Podcasts 原节目 ↗",
+          "why": "字体为什么进不了艺术馆？从日常字形到包容性设计，听字体档案馆策展人聊设计史。",
+          "originalPublishedDateNote": "2026-11-03 · 11:00 UTC"
+        },
+        {
+          "id": "podcast-invest-like-best-roelof-botha-20211105",
+          "type": "podcast",
+          "title": "Roelof Botha — Sequoia’s Crucible Moment · EP. 250",
+          "source": "Invest Like the Best · 英语",
+          "category": "投资与经营",
+          "selection": "discovery",
+          "duration": "1:10:00",
+          "durationSeconds": 4200,
+          "originalPublishedDate": "2021-11-05",
+          "originalPublishedAt": "2021-11-05T08:00:00Z",
+          "url": "https://podcasts.apple.com/gb/podcast/roelof-botha-sequoias-crucible-moment/id1154105909?i=1000540857193",
+          "verified": true,
+          "playLabel": "播放单集",
+          "linkLabel": "Apple Podcasts 原节目 ↗",
+          "why": "11 月 5 日发布。Roelof Botha 回顾 Sequoia 转型、PayPal 与 YouTube 投资，以及关键决策时刻。",
+          "links": [
+            {
+              "label": "Colossus 官方节目页 ↗",
+              "url": "https://colossus.com/episode/botha-sequoias-crucible-moment/"
+            }
+          ],
+          "dateBasis": "原始节目发布日期",
+          "externalPlayback": true
+        },
+        {
+          "id": "collection-KmzOZLf8wcw",
+          "type": "video",
+          "title": "Full video @TheInvestorsPodcastShow | Li Lu's Secret to Investing Success ⭐",
+          "source": "YouTube · The Intrinsic Value Podcast",
+          "url": "https://www.youtube.com/watch?v=KmzOZLf8wcw",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/KmzOZLf8wcw?autoplay=0",
+          "duration": "未核实",
+          "category": "编辑安排",
+          "selection": "known",
+          "recommendedDate": "2026-11-05",
+          "why": "",
+          "description": "未完整收听 · 版本上传 2023-11-07",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排",
+          "originalPublishedDateNote": "日期未核实"
+        },
+        {
+          "id": "collection-35RgNwcyjFk",
+          "type": "video",
+          "title": "Li Lu explains his \"Holy Grail\" of Investing | FAME 2012 【C:L.L Ep.37】",
+          "source": "YouTube · YAPSS",
+          "url": "https://www.youtube.com/watch?v=35RgNwcyjFk",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/35RgNwcyjFk?autoplay=0",
+          "duration": "未核实",
+          "category": "编辑安排",
+          "selection": "known",
+          "recommendedDate": "2026-11-05",
+          "why": "",
+          "description": "未完整收听",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排",
+          "originalPublishedDateNote": "日期未核实"
+        }
+      ]
+    }
+  }
+}

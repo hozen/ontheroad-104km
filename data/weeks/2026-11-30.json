@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-30",
+    "preparedAt": "2026-11-30"
+  },
+  "week": {
+    "label": "104km radio"
+  },
+  "days": {
+    "2026-11-30": {
+      "editionType": "discovery-radio",
+      "theme": "支撑一切的那个东西",
+      "primaryTheme": "AI 能预测蛋白质结构，数据中心也被做成了信用资产——撑着这两件事的到底是什么？",
+      "discoveryTheme": "一部古装剧的颜色，怎么从丝绸之路上一驼一驼驮来？",
+      "primary": [
+        {
+          "id": "6b0838b6640854f0e607ce16",
+          "title": "特番｜蛋白质的世界，比宇宙更大",
+          "source": "商业就是这样",
+          "durationSeconds": 3444,
+          "originalPublishedAt": "2026-11-26T23:00:00.000Z",
+          "audio": "https://media.xyzcdn.net/6022a180ef5fdaddc30bb101/lpqwt-861ej5DavXuR3wTjwU_P27.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6b0838b6640854f0e607ce16",
+          "type": "podcast",
+          "category": "生命科学与创业",
+          "duration": "57:24",
+          "originalPublishedDate": "2026-11-26",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-30",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "粒影生物创始人张影做了近二十年蛋白质结构：三十一岁拿到英国国家医学研究所的永久合同，不到一年就回国创业。他讲 AI 把结构预测做到什么程度之后，实验室里那部分工作为什么反而更值钱。",
+          "selection": "known"
+        },
+        {
+          "id": "6b061e841a0c5c4465c74c12",
+          "title": "E260｜黄仁勋归来之际，深聊英伟达、CoreWeave和算力信用市场",
+          "source": "硅谷101",
+          "durationSeconds": 5184,
+          "originalPublishedAt": "2026-11-24T23:30:00.000Z",
+          "audio": "https://media.xyzcdn.net/5e5c52c9418a84a04625e6cc/lpTVOkwSTx_hMTVSP8h3jJEkZ3Ps.mp3",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6b061e841a0c5c4465c74c12",
+          "type": "podcast",
+          "category": "技术与资本",
+          "duration": "86:24",
+          "originalPublishedDate": "2026-11-24",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-30",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "录在英伟达三季报当晚：信用市场研究者与做数据中心能源规划的人一起拆账——NeoCloud 的股价为什么坐过山车、AI 债券元年意味着什么、项目延期时金融风险由谁承担。",
+          "selection": "known"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "6b0c459a8006ecbdc5fd9fc5",
+          "title": "大红大绿，才是大唐？",
+          "source": "一个电影美术",
+          "durationSeconds": 2382,
+          "originalPublishedAt": "2026-11-29T15:43:26.682Z",
+          "audio": "https://media.xyzcdn.net/662676183857d2ae997ee7fc/lhjapms4FSsYIOAEZaab1CfvjkNA.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6b0c459a8006ecbdc5fd9fc5",
+          "type": "podcast",
+          "category": "影视美术",
+          "duration": "39:42",
+          "originalPublishedDate": "2026-11-29",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-30",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "唐太宗的服色制度把官阶写进颜色里：三品以上穿紫、四品五品穿绯，“红得发紫”是字面意思。美术海日罕从朱砂、石青、石绿怎么沿丝绸之路运来，讲到电影里怎么给道具“喂时间”、把这套颜色重新做给今天的观众看。",
+          "selection": "discovery"
+        }
+      ]
+    }
+  }
+}

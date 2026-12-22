@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-01-25",
+    "preparedAt": "2026-11-08"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-01-25": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 01月25日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-zOlRWg_iyWY",
+          "type": "video",
+          "title": "Steve Jobs • Calligraphy & Macintosh Computers",
+          "source": "YouTube · Coach Brock",
+          "url": "https://www.youtube.com/watch?v=zOlRWg_iyWY",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/zOlRWg_iyWY?autoplay=0",
+          "duration": "原站显示为准（未核实）",
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2016-01-25",
+          "recommendedDate": "2027-01-25",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "讨论乔布斯的书法经历与 Macintosh 字体设计。 回听依据：当前播放版本真实上线日 2016-01-25；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://www.youtube.com/watch?v=zOlRWg_iyWY"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "讨论乔布斯的书法经历与 Macintosh 字体设计。",
+          "themes": [
+            "design",
+            "life"
+          ],
+          "scheduleBasisDate": "2016-01-25",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2016-01-25",
+            "sourceUrl": "https://www.youtube.com/watch?v=zOlRWg_iyWY",
+            "versionPublishedDate": "2016-01-25",
+            "versionSourceUrl": "https://www.youtube.com/watch?v=zOlRWg_iyWY",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-06-06",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-06-06": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 06月06日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1tx411W7cQ",
+          "type": "video",
+          "title": "2011年乔布斯最后一次发布苹果产品：iCloud【中英字幕】",
+          "source": "B站 · 晗号特工",
+          "url": "https://www.bilibili.com/video/BV1tx411W7cQ/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1tx411W7cQ&page=1&autoplay=0&danmaku=0",
+          "duration": "33:11",
+          "durationSeconds": 1991,
+          "category": "收藏回听 · 原活动公开日",
+          "selection": "known",
+          "originalPublishedDate": "2011-06-06",
+          "versionPublishedDate": "2017-07-28",
+          "recommendedDate": "2027-06-06",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "乔布斯在 2011 年介绍 iCloud 的发布会片段。 回听依据：原活动公开日 2011-06-06；当前播放版本上线 2017-07-28。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "活动日期出处 ↗",
+              "url": "https://developer.apple.com/news/?id=06062011e"
+            },
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://developer.apple.com/news/?id=06062011e"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "原活动公开日",
+          "introduction": "乔布斯在 2011 年介绍 iCloud 的发布会片段。",
+          "themes": [
+            "design"
+          ],
+          "scheduleBasisDate": "2011-06-06",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "原活动公开日",
+            "basisDate": "2011-06-06",
+            "sourceUrl": "https://developer.apple.com/news/?id=06062011e",
+            "versionPublishedDate": "2017-07-28",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tx411W7cQ",
+            "originalDateVerified": true
+          }
+        },
+        {
+          "id": "collection-BV1aK411n7gE",
+          "type": "video",
+          "title": "【WWDC 2005】苹果从 PowerPC 切换到 Intel - 乔布斯",
+          "source": "B站 · BetaBear",
+          "url": "https://www.bilibili.com/video/BV1aK411n7gE/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1aK411n7gE&page=1&autoplay=0&danmaku=0",
+          "duration": "8:16",
+          "durationSeconds": 496,
+          "category": "收藏回听 · 原活动公开日",
+          "selection": "known",
+          "originalPublishedDate": "2005-06-06",
+          "versionPublishedDate": "2020-06-22",
+          "recommendedDate": "2027-06-06",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "WWDC 2005 上乔布斯介绍 Mac 向 Intel 处理器的转换。 回听依据：原活动公开日 2005-06-06；当前播放版本上线 2020-06-22。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "活动日期出处 ↗",
+              "url": "https://www.apple.com/uk/newsroom/2005/06/06Apple-to-Use-Intel-Microprocessors-Beginning-in-2006/"
+            },
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://www.apple.com/uk/newsroom/2005/06/06Apple-to-Use-Intel-Microprocessors-Beginning-in-2006/"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "原活动公开日",
+          "introduction": "WWDC 2005 上乔布斯介绍 Mac 向 Intel 处理器的转换。",
+          "themes": [
+            "design",
+            "companies"
+          ],
+          "scheduleBasisDate": "2005-06-06",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "原活动公开日",
+            "basisDate": "2005-06-06",
+            "sourceUrl": "https://www.apple.com/uk/newsroom/2005/06/06Apple-to-Use-Intel-Microprocessors-Beginning-in-2006/",
+            "versionPublishedDate": "2020-06-22",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aK411n7gE",
+            "originalDateVerified": true
+          }
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

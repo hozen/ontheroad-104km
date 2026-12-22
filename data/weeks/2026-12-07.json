@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-12-07",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-12-07": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 12月07日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1EYoNBsESj",
+          "type": "video",
+          "title": "【完整版】李录2024年北京大学演讲",
+          "source": "B站 · 复利AI",
+          "url": "https://www.bilibili.com/video/BV1EYoNBsESj/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1EYoNBsESj&page=1&autoplay=0&danmaku=0",
+          "duration": "2:49:16",
+          "durationSeconds": 10156,
+          "category": "收藏回听 · 原活动公开日",
+          "selection": "known",
+          "originalPublishedDate": "2024-12-07",
+          "versionPublishedDate": "2026-04-22",
+          "recommendedDate": "2026-12-07",
+          "why": "同一场节目在收藏里有 6 个上传版本，这里只排最完整的一份（2:49:16）；其余版本折叠在卡片下方，随时可以换。",
+          "description": "李录 2024 年北京大学演讲版本。 回听依据：原活动公开日 2024-12-07；当前播放版本上线 2026-04-22。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "活动日期出处 ↗",
+              "url": "https://www.youtube.com/watch?v=8jJA4vHWvLc"
+            },
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://www.youtube.com/watch?v=8jJA4vHWvLc"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "原活动公开日",
+          "introduction": "李录 2024 年北京大学演讲版本。",
+          "themes": [
+            "investing",
+            "china"
+          ],
+          "scheduleBasisDate": "2024-12-07",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "原活动公开日",
+            "basisDate": "2024-12-07",
+            "sourceUrl": "https://www.youtube.com/watch?v=8jJA4vHWvLc",
+            "versionPublishedDate": "2026-04-22",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EYoNBsESj",
+            "originalDateVerified": true
+          },
+          "alternateVersions": [
+            {
+              "id": "collection-BV1MCQFByEfk",
+              "title": "【2024年李录北大光华讲座完整版】全球价值投资与时代",
+              "source": "B站 · 芒格书院",
+              "duration": "59:52",
+              "durationSeconds": 3592,
+              "url": "https://www.bilibili.com/video/BV1MCQFByEfk/",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1MCQFByEfk&page=1&autoplay=0&danmaku=0",
+              "uploadedOn": "2026-04-10",
+              "parts": "3 集：全球价值投资与时代讲座（上） 59:52 · 全球价值投资与时代讲座（下） 59:32 · 全球价值投资与时代讲座（观众问答） 47:43"
+            },
+            {
+              "id": "collection-BV1qK5D6GEDP",
+              "title": "李录在北京大学光华管理学院的演讲《全球价值投资与时代》2024年12月7日",
+              "source": "B站 · 有梦17",
+              "duration": "2:49:24",
+              "durationSeconds": 10164,
+              "url": "https://www.bilibili.com/video/BV1qK5D6GEDP/",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1qK5D6GEDP&page=1&autoplay=0&danmaku=0",
+              "uploadedOn": "2026-05-14",
+              "parts": ""
+            },
+            {
+              "id": "collection-BV13gdgBQEY9",
+              "title": "李录2024年北京大学演讲《全球价值投资与时代》（中文语音）",
+              "source": "B站 · 夏日不可冰语",
+              "duration": "1:33:30",
+              "durationSeconds": 5610,
+              "url": "https://www.bilibili.com/video/BV13gdgBQEY9/",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV13gdgBQEY9&page=1&autoplay=0&danmaku=0",
+              "uploadedOn": "2026-05-08",
+              "parts": ""
+            },
+            {
+              "id": "collection-BV1mnDsBkEWv",
+              "title": "李录2024年北大经典演讲《全球价值投资与时代》看完受益匪浅！",
+              "source": "B站 · 复利的奇迹价值投资",
+              "duration": "2:49:15",
+              "durationSeconds": 10155,
+              "url": "https://www.bilibili.com/video/BV1mnDsBkEWv/",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1mnDsBkEWv&page=1&autoplay=0&danmaku=0",
+              "uploadedOn": "2026-04-09",
+              "parts": "2 集：李录2024年北大演讲，谈价值投资 2:49:15 · 李录北大演讲：价值投资的知行合一 1:11:41"
+            },
+            {
+              "id": "collection-8jJA4vHWvLc",
+              "title": "Li Lu: Global Value Investing in Our Era (2024-12-07) | 李录在北京大学光华管理学院的演讲《全球价值投资与时代》2024年12月7日",
+              "source": "YouTube · Himalaya Capital",
+              "duration": "原站显示为准（未核实）",
+              "url": "https://www.youtube.com/watch?v=8jJA4vHWvLc",
+              "embedUrl": "https://www.youtube.com/embed/8jJA4vHWvLc?autoplay=0",
+              "uploadedOn": "2026-04-07",
+              "parts": ""
+            }
+          ]
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

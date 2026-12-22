@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-22",
+  "theme": "规则与自由",
+  "items": [
+    {
+      "title": "Vol.286 退市的N种姿势",
+      "type": "podcast",
+      "source": "商业就是这样",
+      "duration": "1:04:49",
+      "durationSeconds": 3889,
+      "originalPublishedDate": "2026-12-17",
+      "section": "primary",
+      "rights": "link-only",
+      "sourceUrl": "https://thatisbiz.fireside.fm/390"
+    },
+    {
+      "title": "爵士乐到底在听什么？feat. 徐之曈",
+      "type": "podcast",
+      "source": "Vibration 歪波音室",
+      "duration": "约89分钟",
+      "durationSeconds": null,
+      "originalPublishedDate": "2026-12-15",
+      "section": "discovery",
+      "rights": "link-only",
+      "sourceUrl": "https://wav.pub/e/WPTK_GId5qOAruq7PaCS2"
+    },
+    {
+      "title": "St Paul's｜保护十英里外的风景",
+      "type": "podcast",
+      "source": "有一个地方",
+      "duration": "约76分钟",
+      "durationSeconds": null,
+      "originalPublishedDate": "2022-02-09",
+      "section": "discovery",
+      "rights": "link-only",
+      "sourceUrl": "https://www.xiaoyuzhoufm.com/episode/620310fcc18c718fa5d00299"
+    }
+  ]
+}

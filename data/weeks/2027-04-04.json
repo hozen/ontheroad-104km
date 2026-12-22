@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-04-04",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-04-04": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 04月04日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1dUSXBPEQk",
+          "type": "video",
+          "title": "《有请》｜第三期 洞见价值，穿越周期，李录与比亚迪的23年（下）",
+          "source": "B站 · 比亚迪股东星球",
+          "url": "https://www.bilibili.com/video/BV1dUSXBPEQk/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dUSXBPEQk&page=1&autoplay=0&danmaku=0",
+          "duration": "31:35",
+          "durationSeconds": 1895,
+          "category": "收藏回听 · 原访谈下集首发日",
+          "selection": "known",
+          "originalPublishedDate": "2026-04-04",
+          "versionPublishedDate": "2026-04-07",
+          "recommendedDate": "2027-04-04",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "比亚迪《有请》李录访谈下集，讨论长期投资与比亚迪。 回听依据：原访谈下集首发日 2026-04-04；当前播放版本上线 2026-04-07。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://www.bilibili.com/video/BV1dUSXBPEQk/"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "原访谈下集首发日",
+          "introduction": "比亚迪《有请》李录访谈下集，讨论长期投资与比亚迪。",
+          "themes": [
+            "investing",
+            "life",
+            "companies"
+          ],
+          "scheduleBasisDate": "2026-04-04",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "原访谈下集首发日",
+            "basisDate": "2026-04-04",
+            "sourceUrl": "https://www.bilibili.com/video/BV1dUSXBPEQk/",
+            "versionPublishedDate": "2026-04-07",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dUSXBPEQk",
+            "originalDateVerified": true
+          }
+        },
+        {
+          "id": "collection-skPe0U5b-_g",
+          "type": "video",
+          "title": "【投资必看】李录罕见现身首次专访深度解密：23年坚守比亚迪背后的投资逻辑|引荐给巴菲特 芒格收益30倍",
+          "source": "YouTube · 学用复利投资Value Insights",
+          "url": "https://www.youtube.com/watch?v=skPe0U5b-_g",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/skPe0U5b-_g?autoplay=0",
+          "duration": "原站显示为准（未核实）",
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2026-04-04",
+          "recommendedDate": "2027-04-04",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "围绕李录与比亚迪投资经历的解读视频。 回听依据：当前播放版本真实上线日 2026-04-04；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://www.youtube.com/watch?v=skPe0U5b-_g"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "围绕李录与比亚迪投资经历的解读视频。",
+          "themes": [
+            "investing",
+            "life",
+            "companies"
+          ],
+          "scheduleBasisDate": "2026-04-04",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2026-04-04",
+            "sourceUrl": "https://www.youtube.com/watch?v=skPe0U5b-_g",
+            "versionPublishedDate": "2026-04-04",
+            "versionSourceUrl": "https://www.youtube.com/watch?v=skPe0U5b-_g",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

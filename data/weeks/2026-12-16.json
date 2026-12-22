@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-12-16",
+    "preparedAt": "2026-12-16"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-12-16": {
+      "editionType": "discovery-radio",
+      "theme": "从原声理解世界：效率、判断与语言",
+      "primaryTheme": "技术效率与价值判断",
+      "discoveryTheme": "轻松听英语，认识一件文物",
+      "primary": [
+        {
+          "id": "youtube:YRhnX_JAbC8",
+          "type": "video",
+          "title": "36th Annual Graham & Dodd Event with Li Lu '96, Founder and Chairman of Himalaya Capital",
+          "source": "Columbia Business School",
+          "creator": "Li Lu / Tano Santos",
+          "language": "en",
+          "category": "价值投资与技术变迁",
+          "duration": "1:28:11",
+          "durationSeconds": 5291,
+          "durationEvidence": "哥大活动页与第三方页面显示约 88 分钟；秒数来自既有元数据，未从原播放器复核",
+          "selection": "known",
+          "originalPublishedDate": "2026-10-15",
+          "eventDate": "2026-10-05",
+          "recommendedDate": "2026-12-16",
+          "url": "https://www.youtube.com/watch?v=YRhnX_JAbC8",
+          "linkLabel": "在 YouTube 打开原视频 ↗",
+          "directAudio": false,
+          "why": "听李录本人谈技术变革与长期投资判断。区分技术有价值、企业能获利和买入价格合理三个命题。",
+          "selectionBasis": "长期关注 / 近期讨论",
+          "description": "第 36 届 Graham & Dodd 活动，2026 年 10 月 5 日在哥伦比亚大学举行，李录与 Tano Santos 对谈。英语原声；YouTube 音轨不提取、不转存，仅提供原站入口。未完整收听。",
+          "links": [
+            {
+              "label": "哥伦比亚商学院活动页 ↗",
+              "url": "https://business.columbia.edu/heilbrunn/events/graham-dodd-event"
+            },
+            {
+              "label": "喜马拉雅资本图书馆 ↗",
+              "url": "https://himcap.com/library"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "元数据核验；未完整收听",
+          "dateBasis": "原始发布",
+          "temporalNote": "同场节目曾出现在 2026-10-08 的假期补编（同一 YouTube 视频，相隔 69 天）；本期按李录原声例外再次推荐，不设站内播放器。"
+        },
+        {
+          "id": "e01de2ae-f45b-11f1-9cb4-ebfea97a7852",
+          "type": "podcast",
+          "title": "Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]",
+          "source": "Invest Like the Best / Colossus",
+          "creator": "Patrick O'Shaughnessy / Ben & Asher Spector",
+          "language": "en",
+          "category": "AI架构与效率",
+          "durationSeconds": 5654,
+          "duration": "1:34:14",
+          "originalPublishedAt": "2026-12-10T13:00:00+00:00",
+          "originalPublishedDate": "2026-12-10",
+          "recommendedDate": "2026-12-16",
+          "url": "https://podcasts.apple.com/tw/podcast/ben-asher-spector-inside-the-ai-lab-teaching-models/id1154105909?i=1000806775373",
+          "linkLabel": "原节目 ↗",
+          "audio": "https://traffic.megaphone.fm/CLS9020335976.mp3",
+          "directAudio": true,
+          "why": "听两位 AI 实验室创始人解释为什么他们押注数据效率，而不只追求更大算力；关注架构选择是否真的改变成本和应用边界。",
+          "selectionBasis": "近期讨论 / 长期节目",
+          "description": "Invest Like the Best 第 504 期，两位 AI 实验室创始人讨论数据效率与模型架构。来自发行方 RSS 的单集音源；未完整收听。",
+          "links": [
+            {
+              "label": "Colossus 节目页 ↗",
+              "url": "https://colossus.com/episode/the-efficiency-frontier/"
+            }
+          ],
+          "dateBasis": "原始发布"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "bbc:p0ng2d84",
+          "type": "podcast",
+          "title": "Why are we all so stressed?",
+          "source": "BBC Learning English / 6 Minute English",
+          "creator": "Neil / Becca；含 BBC 节目嘉宾片段",
+          "language": "en",
+          "category": "短英文原声",
+          "durationSeconds": 402,
+          "duration": "6:42",
+          "originalPublishedAt": "2026-04-23T09:11:00+00:00",
+          "originalPublishedDate": "2026-04-23",
+          "recommendedDate": "2026-12-16",
+          "url": "https://podcasts.apple.com/us/podcast/why-are-we-all-so-stressed/id262026947?i=1000763226550",
+          "linkLabel": "原节目 ↗",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p0ng2c3n.mp3",
+          "directAudio": true,
+          "why": "一段自然英文对话讨论压力和休息；听懂一个观点即可，不做额外作业。",
+          "selectionBasis": "近期需要",
+          "description": "BBC Learning English 6 Minute English，2026-04-23 发布的短英文对话。音源来自 BBC 官方 RSS；未完整收听。",
+          "links": [
+            {
+              "label": "BBC 官方节目页 ↗",
+              "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260423"
+            }
+          ],
+          "dateBasis": "原始发布"
+        },
+        {
+          "id": "bbc:b00sbrz3",
+          "type": "podcast",
+          "title": "Rosetta Stone",
+          "source": "BBC / A History of the World in 100 Objects",
+          "creator": "Neil MacGregor",
+          "language": "en",
+          "category": "博物馆与历史探索",
+          "durationSeconds": 845,
+          "duration": "14:05",
+          "originalPublishedAt": "2010-05-19T09:00:00+00:00",
+          "originalPublishedDate": "2010-05-19",
+          "recommendedDate": "2026-12-16",
+          "url": "https://podcasts.apple.com/us/podcast/rosetta-stone/id351096296?i=1000083450495",
+          "linkLabel": "原节目 ↗",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p02n3ph2.mp3",
+          "directAudio": true,
+          "why": "从一块石头了解语言破译和跨文化历史；以后看展时可以留意它为什么重要。",
+          "selectionBasis": "旅行文化 / 探索",
+          "description": "BBC Radio 4《A History of the World in 100 Objects》第 30 集，2010-05-19 发布。音源来自 BBC 官方 RSS；未完整收听。",
+          "links": [
+            {
+              "label": "BBC 节目页 ↗",
+              "url": "https://www.bbc.co.uk/programmes/b00sbrz3"
+            }
+          ],
+          "dateBasis": "原始发布"
+        }
+      ]
+    }
+  }
+}

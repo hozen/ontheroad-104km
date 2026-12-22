@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-24",
+    "preparedAt": "2026-11-27"
+  },
+  "week": {
+    "label": "104km radio"
+  },
+  "days": {
+    "2026-11-24": {
+      "editionType": "discovery-radio",
+      "theme": "看不见的规则",
+      "primaryTheme": "体育联盟和博彩公司之间、可可豆和巧克力之间的规则，都写在明面之外。",
+      "discoveryTheme": "家电为什么开始学人说话？声音设计里藏着什么心思？",
+      "primary": [
+        {
+          "id": "6afd7295a4a79edf137b38a2",
+          "title": "Vol.282 顶级体育联盟为什么“公然”和博彩结盟？",
+          "source": "商业就是这样",
+          "durationSeconds": 3296,
+          "originalPublishedAt": "2026-11-18T23:00:00.000Z",
+          "audio": "https://media.xyzcdn.net/6022a180ef5fdaddc30bb101/lsyGGDtlKrTLpjbh6yDho0kZaiqO.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6afd7295a4a79edf137b38a2",
+          "type": "podcast",
+          "category": "商业机制",
+          "duration": "54:56",
+          "originalPublishedDate": "2026-11-18",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-24",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "从1919年的“黑袜事件”讲到新泽西州解禁：正规博彩公司为什么最恨假球、联盟怎么靠垄断实时数据向庄家收费，以及庄家为何把常赢的顶级玩家当“赔率顾问”。",
+          "selection": "known"
+        },
+        {
+          "id": "6b03004077e5b18a33311c27",
+          "title": "商业小样54｜可可豆一直缺，怎么不缺巧克力？",
+          "source": "商业就是这样",
+          "durationSeconds": 761,
+          "originalPublishedAt": "2026-11-22T23:00:00.000Z",
+          "audio": "https://media.xyzcdn.net/6022a180ef5fdaddc30bb101/ll4YQWph4HTnl1OesHdjK6GaomBQ.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6b03004077e5b18a33311c27",
+          "type": "podcast",
+          "category": "供应链",
+          "duration": "12:41",
+          "originalPublishedDate": "2026-11-22",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-24",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "最强一轮厄尔尼诺打乱了西非可可豆的产能，巧克力却没有真的短缺——十二分钟讲清库存、期货与替代产地这层缓冲是怎么起作用的。",
+          "selection": "known"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "6aef1aaa5b7c4709bfe2863e",
+          "title": "025 | 不是，洗衣机为什么要放音乐？",
+          "source": "听起来不错！",
+          "durationSeconds": 1752,
+          "originalPublishedAt": "2026-11-08T11:00:00.000Z",
+          "audio": "https://media.xyzcdn.net/678a8c969b619eecc7bf6c1f/llwueJ5qJHEaFox0ke6ftk4WhuvB.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6aef1aaa5b7c4709bfe2863e",
+          "type": "podcast",
+          "category": "声音设计",
+          "duration": "29:12",
+          "originalPublishedDate": "2026-11-08",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-24",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "从1949年惠而浦的蜂鸣器讲到三星为洗衣机重新编配舒伯特《鳟鱼》：家务电器的声音，是设计出来的，还是被我们默许的？",
+          "selection": "discovery"
+        }
+      ]
+    }
+  }
+}

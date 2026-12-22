@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-10-14",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-10-14": {
+      "editionType": "discovery-radio",
+      "theme": "收藏回听 · 10月14日",
+      "primaryTheme": "研究站收藏迁入 · 原视频与完整分集",
+      "primary": [
+        {
+          "id": "collection-BV13j2YYNENn",
+          "type": "video",
+          "title": "李录北大经典演讲：价值投资如何做到知行合一，投资中的智慧，太经典了",
+          "source": "B站 · B站名人演说堂",
+          "url": "https://www.bilibili.com/video/BV13j2YYNENn/",
+          "linkLabel": "在B站打开完整视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV13j2YYNENn&page=1&autoplay=0&danmaku=0",
+          "duration": "2:22:17",
+          "durationSeconds": 8537,
+          "category": "收藏回听 · 所收藏版本上传同日",
+          "selection": "known",
+          "originalPublishedDate": "2024-10-14",
+          "versionPublishedDate": "2024-10-14",
+          "recommendedDate": "2027-10-14",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "收藏迁入于 2026-10-28。保留原视频版本；没有完成全片收听。 原活动月日尚未确认；按此版本上传月日回听，不代表历史事件发生日。",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "所收藏版本上传同日"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-10-28"
+    }
+  }
+}

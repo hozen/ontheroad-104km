@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-09-03",
+    "preparedAt": "2026-10-27",
+    "historicalBackfill": true
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-09-03": {
+      "editionType": "discovery-radio",
+      "theme": "伯克希尔的新掌舵人，怎样看长期机会？",
+      "label": "THURSDAY",
+      "primaryTheme": "从商社的资本回报，到电网与社区的成本分担",
+      "discoveryTheme": "",
+      "primary": [
+        {
+          "id": "f52b05fc-e42c-4d78-aa37-fc7fadffca95",
+          "type": "podcast",
+          "title": "Greg Abel 东京访谈：日本商社、Alphabet 与 AI 的电力约束",
+          "source": "CNBC · Squawk Pod／Squawk Box · 英语本人原声",
+          "category": "经营与资本配置",
+          "selection": "known",
+          "duration": "52:38（RSS 标注）",
+          "durationSeconds": 3158,
+          "originalPublishedAt": "2026-09-02T16:12:12Z",
+          "audio": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/2abef7ca-625f-4c74-9157-968d7da67c81/episodes/ca006f55-2118-4676-82c5-f840ef007ce3/audio/128/default.mp3?aid=rss_feed&awCollectionId=2abef7ca-625f-4c74-9157-968d7da67c81&awEpisodeId=ca006f55-2118-4676-82c5-f840ef007ce3&feed=VHAcgaw_",
+          "directAudio": true,
+          "url": "https://podcasts.apple.com/us/podcast/id1480890290?i=1000787445074",
+          "linkLabel": "Apple Podcasts 原节目 ↗",
+          "why": "从长期持有日本商社，听到数据中心供电：增长机会由谁投资，成本又由谁承担？官方标记 Abel 从 05:19 开始，30:50 起转入另一位嘉宾；52:38 为官方 RSS 标注的整期时长；含其他新闻与动态广告，实际播放器时长及时间点可能变化。",
+          "links": [
+            {
+              "label": "采访上段：日本商社与利率 ↗",
+              "url": "https://www.cnbc.com/video/2026/09/02/berkshire-ceo-greg-abel-multi-decade-high-japanese-bond-yields-not-a-challenge-for-major-trading-houses-right-now.html"
+            },
+            {
+              "label": "采访下段：Alphabet 与 AI ↗",
+              "url": "https://www.cnbc.com/video/2026/09/02/berkshire-ceo-greg-abel-alphabet-a-significant-player-in-ai-after-growing-stake-in-q2.html"
+            },
+            {
+              "label": "CNBC 发布的采访文字稿 ↗",
+              "url": "https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-berkshire-hathaway-ceo-greg-abel-speaks-cnbcs-0"
+            }
+          ],
+          "originalPublishedDateNote": "2026-09-02（UTC）；北京时间 09-03 00:12"
+        }
+      ],
+      "discoveryPrograms": [],
+      "compiledAt": "2026-10-27",
+      "provenanceNote": "历史补编。采访于美国 9 月 2 日播出；官方音频北京时间 9 月 3 日 00:12 发布，归入当日早晨节目。两段视频属于同一场采访，不重复计作新节目。",
+      "dateNote": "SEP 3"
+    }
+  }
+}

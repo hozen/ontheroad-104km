@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2024-12-25",
+    "preparedAt": "2026-11-07"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2024-12-25": {
+      "editionType": "discovery-radio",
+      "theme": "播客资料补录 · 2026年11月7日整理",
+      "primaryTheme": "按节目发表日期归档，并非当日推荐",
+      "primary": [
+        {
+          "id": "a9dd62de-c251-11ef-8974-b788c9feca71",
+          "type": "podcast",
+          "title": "494- Happy Holidays",
+          "source": "InvestED Podcast · 英语",
+          "category": "播客资料补录",
+          "durationSeconds": 248,
+          "duration": "4:08",
+          "originalPublishedDate": "2024-12-25",
+          "originalPublishedAt": "2024-12-25T00:07:36+00:00",
+          "dateBasis": "节目 RSS 发布时间，按北京时间归档；2026-11-07 整理",
+          "audio": "https://traffic.megaphone.fm/INVESTED8108013715.mp3?updated=1735085564",
+          "directAudio": true,
+          "url": "https://podcasts.apple.com/us/podcast/happy-holidays/id1008452319?i=1000681604855&uo=4",
+          "linkLabel": "原节目 ↗",
+          "why": "Phil 和 Danielle Town 的节日短讯。 按首次发布日期归档，2026年11月7日整理。"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": []
+    }
+  }
+}

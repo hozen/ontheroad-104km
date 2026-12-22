@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-08-05",
+    "preparedAt": "2026-11-08"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-08-05": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 08月05日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-xrhNIU-BLZw",
+          "type": "video",
+          "title": "Apple's Design Philosophy",
+          "source": "YouTube · Think Multiply",
+          "url": "https://www.youtube.com/watch?v=xrhNIU-BLZw",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/xrhNIU-BLZw?autoplay=0",
+          "duration": "原站显示为准（未核实）",
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2017-08-05",
+          "recommendedDate": "2027-08-05",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "介绍苹果的设计理念。 回听依据：当前播放版本真实上线日 2017-08-05；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://www.youtube.com/watch?v=xrhNIU-BLZw"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "介绍苹果的设计理念。",
+          "themes": [
+            "design"
+          ],
+          "scheduleBasisDate": "2017-08-05",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2017-08-05",
+            "sourceUrl": "https://www.youtube.com/watch?v=xrhNIU-BLZw",
+            "versionPublishedDate": "2017-08-05",
+            "versionSourceUrl": "https://www.youtube.com/watch?v=xrhNIU-BLZw",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-05-10",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-05-10": {
+      "editionType": "discovery-radio",
+      "theme": "收藏回听 · 05月10日",
+      "primaryTheme": "研究站收藏迁入 · 原视频与完整分集",
+      "primary": [
+        {
+          "id": "collection-BV14Y4y1r73h",
+          "type": "video",
+          "title": "史蒂夫·乔布斯：最后一件事情 Steve Jobs：One Last Thing",
+          "source": "B站 · 我是全球焦点",
+          "url": "https://www.bilibili.com/video/BV14Y4y1r73h/",
+          "linkLabel": "在B站打开完整视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV14Y4y1r73h&page=1&autoplay=0&danmaku=0",
+          "duration": "55:48",
+          "durationSeconds": 3348,
+          "category": "收藏回听 · 所收藏版本上传同日",
+          "selection": "known",
+          "originalPublishedDate": "2022-05-10",
+          "versionPublishedDate": "2022-05-10",
+          "recommendedDate": "2027-05-10",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "收藏迁入于 2026-10-28。保留原视频版本；没有完成全片收听。 原活动月日尚未确认；按此版本上传月日回听，不代表历史事件发生日。",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "所收藏版本上传同日"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-10-28"
+    }
+  }
+}

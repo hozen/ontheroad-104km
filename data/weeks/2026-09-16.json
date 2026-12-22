@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-09-16",
+    "preparedAt": "2026-11-07"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-09-16": {
+      "editionType": "discovery-radio",
+      "theme": "播客资料补录 · 2026年11月7日整理",
+      "primaryTheme": "按节目发表日期归档，并非当日推荐",
+      "primary": [
+        {
+          "id": "87191ece-b17d-11f1-82f8-a3ebc660a3bc",
+          "type": "podcast",
+          "title": "Michael Moritz - Lessons From 40 Years of Investing and Writing - [Invest Like the Best, EP.491]",
+          "source": "Invest Like the Best with Patrick O'Shaughnessy · 英语",
+          "category": "播客资料补录",
+          "durationSeconds": 4348,
+          "duration": "72:28",
+          "originalPublishedDate": "2026-09-16",
+          "originalPublishedAt": "2026-09-16T08:00:00+00:00",
+          "dateBasis": "节目 RSS 发布时间，按北京时间归档；2026-11-07 整理",
+          "audio": "https://traffic.megaphone.fm/CLS6587705018.mp3",
+          "directAudio": true,
+          "url": "https://colossus.com/episode/the-outsider/",
+          "linkLabel": "原节目 ↗",
+          "why": "Michael Moritz 回顾投资与写作经历。 按首次发布日期归档，2026年11月7日整理。"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": []
+    }
+  }
+}

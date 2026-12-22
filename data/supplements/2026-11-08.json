@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-08",
+    "preparedAt": "2026-11-08"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-08": {
+      "editionType": "discovery-radio",
+      "theme": "看不见的功夫",
+      "primaryTheme": "把管理方法搬进工厂之前，先看人、产品和现金流。",
+      "discoveryTheme": "从修复一本古书，到听懂身边一声鸟鸣。",
+      "primary": [
+        {
+          "id": "69384bb64ef12f9fe9cef59f",
+          "type": "podcast",
+          "title": "亏了100多个，前大厂高级螺丝钉终于敢说自己是小厂老板了",
+          "source": "和盘托出",
+          "creator": "Joey / JJ / 黛娅",
+          "category": "经营实录 · 家具小厂",
+          "selection": "known",
+          "why": "先听这集：产品经理走进家具车间后，哪些效率方法能用，哪些会失灵？21:01 起听工人管理，38:16 看风格小厂怎样在巨头身边生存。",
+          "description": "家具创业者本人访谈；亏损和经营成效为嘉宾自述，未做财务审计。",
+          "durationSeconds": 4108,
+          "duration": "1:08:28",
+          "originalPublishedAt": "2025-12-10T00:00:00.000Z",
+          "originalPublishedDate": "2025-12-10",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-08",
+          "url": "https://www.xiaoyuzhoufm.com/episode/69384bb64ef12f9fe9cef59f",
+          "linkLabel": "在小宇宙收听 ↗",
+          "audio": "https://media.xyzcdn.net/68021db8f5eff49a89582340/loUPGz3UXLLNkzvkEWRMUk8fP1u9.m4a",
+          "directAudio": true,
+          "loginRequired": false
+        },
+        {
+          "id": "659cc254096f477b3ef8755b",
+          "type": "podcast",
+          "title": "E06，Andy，小学时已“财富自由”，此后项目众多，一路小亏不断 | 是环境把我逼成生意人",
+          "source": "亏钱指南",
+          "creator": "Andy / 家蒙 / 阿宅",
+          "category": "经营实录 · 再投资",
+          "selection": "known",
+          "why": "加听一集：民宿改造再投100万，为什么反而吞掉现金流？56:00 起听再投资的代价，63:00 听两个亏损项目，带着“新增投入怎样回本”的问题回听。",
+          "description": "经营者本人访谈；标题中的“财富自由”是节目表述。个人经历不代表可复制收益。",
+          "durationSeconds": 5601,
+          "duration": "1:33:21",
+          "originalPublishedAt": "2024-01-09T03:49:39.779Z",
+          "originalPublishedDate": "2024-01-09",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-08",
+          "url": "https://www.xiaoyuzhoufm.com/episode/659cc254096f477b3ef8755b",
+          "linkLabel": "在小宇宙收听 ↗",
+          "audio": "https://media.xyzcdn.net/llR-c6VUrxs9aFenTh0Uzc349ZiR.m4a",
+          "directAudio": true,
+          "loginRequired": false
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "65b6353d513a776b57af18fb",
+          "type": "podcast",
+          "title": "Vol.02 我在复旦修古籍：“喜欢了就去做吧”",
+          "source": "山风点伙",
+          "creator": "顾回 / 山风点伙",
+          "category": "手艺与职业 · 古籍修复",
+          "selection": "known",
+          "why": "一门值得保存的手艺，为什么毕业生却很少真正做下去？听古籍修复方向研究生顾回讲学习与就业的落差；02:10 入门，23:23 进入传承与岗位问题。",
+          "description": "在读研究生本人讲述，非资深修复师访谈；就业情况反映2024年嘉宾的经历与观察。",
+          "durationSeconds": 2462,
+          "duration": "41:02",
+          "originalPublishedAt": "2024-01-28T11:06:36.917Z",
+          "originalPublishedDate": "2024-01-28",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-08",
+          "url": "https://www.xiaoyuzhoufm.com/episode/65b6353d513a776b57af18fb",
+          "linkLabel": "在小宇宙收听 ↗",
+          "audio": "https://media.xyzcdn.net/loNkUVKkS7yKrH9AlyStPkHGMlrL.m4a",
+          "directAudio": true,
+          "loginRequired": false
+        },
+        {
+          "id": "6a996a25f03e74ee6b0498c9",
+          "type": "podcast",
+          "title": "096｜学会观鸟，你就拥有随时逃离现实的魔法",
+          "source": "保持沟通",
+          "creator": "婉婉子 / 璇酱",
+          "category": "周日探索 · 城市观鸟",
+          "selection": "discovery",
+          "why": "轻松收尾：城市里熟悉的鸟鸣，怎样从背景音变成一个个可辨认的邻居？10:30 听“用耳朵观鸟”的经历，36:42 留意会模仿声音的乌鸫。",
+          "description": "两位主播的观鸟经历与讨论，并非鸟类学家访谈；本集物种数字及生态解释未逐项独立核查。",
+          "durationSeconds": 3747,
+          "duration": "1:02:27",
+          "originalPublishedAt": "2026-09-04T00:00:00.000Z",
+          "originalPublishedDate": "2026-09-04",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-08",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6a996a25f03e74ee6b0498c9",
+          "linkLabel": "在小宇宙收听 ↗",
+          "audio": "https://media.xyzcdn.net/66ea68bd03c9dbae6535e722/lrzQIf3493Ydfc3yUBPxODSQ2SOJ.m4a",
+          "directAudio": true,
+          "loginRequired": false
+        }
+      ],
+      "compiledAt": "2026-11-08",
+      "provenanceNote": "11月8日新增编辑精选，按兴趣任选；原有收藏回听保留。"
+    }
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-12-05",
+    "preparedAt": "2026-11-28"
+  },
+  "week": {
+    "label": "104km radio"
+  },
+  "days": {
+    "2026-12-05": {
+      "editionType": "discovery-radio",
+      "theme": "周末加餐：今天这个周六，原本只有一段播客",
+      "primaryTheme": "两段长课：北大价值投资课程，和一本书里关于文明与现代化的追问",
+      "discoveryTheme": "十五分钟，Jobs 讲被赶出苹果、又回去的那三年",
+      "primary": [
+        {
+          "id": "collection-BV1iChgzQEP4",
+          "type": "video",
+          "title": "【北京大学】《价值投资课程》（完整版）投资必看！",
+          "source": "B站 · 复利的奇迹价值投资",
+          "url": "https://www.bilibili.com/video/BV1iChgzQEP4/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1iChgzQEP4&page=1&autoplay=0&danmaku=0",
+          "duration": "2:45:42",
+          "durationSeconds": 9942,
+          "category": "收藏回听 · 编辑安排",
+          "selection": "known",
+          "recommendedDate": "2026-12-05",
+          "why": "北京大学《价值投资课程》完整版：两小时四十分，适合周末留一段不被打断的时间从头听完。",
+          "description": "北京大学价值投资课程合集。 活动日与上传日尚未确认。本日为周末加餐的编辑安排，不作为“历史上的今天”；保留原视频版本，未完整收听。",
+          "links": [],
+          "playlist": [
+            {
+              "page": 1,
+              "title": "北大价值投资课程（01）",
+              "duration": "2:45:42",
+              "durationSeconds": 9942,
+              "url": "https://www.bilibili.com/video/BV1iChgzQEP4/?p=1",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1iChgzQEP4&page=1&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 2,
+              "title": "北大价值投资课程（02）",
+              "duration": "3:03:41",
+              "durationSeconds": 11021,
+              "url": "https://www.bilibili.com/video/BV1iChgzQEP4/?p=2",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1iChgzQEP4&page=2&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 3,
+              "title": "北大价值投资课程（03）",
+              "duration": "3:04:56",
+              "durationSeconds": 11096,
+              "url": "https://www.bilibili.com/video/BV1iChgzQEP4/?p=3",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1iChgzQEP4&page=3&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 4,
+              "title": "北大价值投资课程（04）",
+              "duration": "3:03:24",
+              "durationSeconds": 11004,
+              "url": "https://www.bilibili.com/video/BV1iChgzQEP4/?p=4",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1iChgzQEP4&page=4&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 5,
+              "title": "李录北大演讲：谈价值投资",
+              "duration": "1:11:41",
+              "durationSeconds": 4301,
+              "url": "https://www.bilibili.com/video/BV1iChgzQEP4/?p=5",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1iChgzQEP4&page=5&autoplay=0&danmaku=0"
+            }
+          ],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排",
+          "originalPublishedDateNote": "日期未核实"
+        },
+        {
+          "id": "collection-BV1zf421q7Sk",
+          "type": "video",
+          "title": "【领读好书】《文明、现代化、价值投资与中国》｜第②期",
+          "source": "B站 · 霸天硬核读书",
+          "url": "https://www.bilibili.com/video/BV1zf421q7Sk/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1zf421q7Sk&page=1&autoplay=0&danmaku=0",
+          "duration": "13:21",
+          "durationSeconds": 801,
+          "category": "收藏回听 · 编辑安排",
+          "selection": "known",
+          "recommendedDate": "2026-12-05",
+          "why": "《文明、现代化、价值投资与中国》第二期领读：把书里那个更大的尺度拉回具体判断上。",
+          "description": "《文明、现代化、价值投资与中国》第二期领读节目。 活动日与上传日尚未确认。本日为周末加餐的编辑安排，不作为“历史上的今天”；保留原视频版本，未完整收听。",
+          "links": [],
+          "playlist": [
+            {
+              "page": 1,
+              "title": "11｜现代化的诞生",
+              "duration": "13:21",
+              "durationSeconds": 801,
+              "url": "https://www.bilibili.com/video/BV1zf421q7Sk/?p=1",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1zf421q7Sk&page=1&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 2,
+              "title": "12｜现代化有没有可能在中国诞生",
+              "duration": "13:21",
+              "durationSeconds": 801,
+              "url": "https://www.bilibili.com/video/BV1zf421q7Sk/?p=2",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1zf421q7Sk&page=2&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 3,
+              "title": "13｜现代化的传播与现代化的道路之争",
+              "duration": "9:38",
+              "durationSeconds": 578,
+              "url": "https://www.bilibili.com/video/BV1zf421q7Sk/?p=3",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1zf421q7Sk&page=3&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 4,
+              "title": "14｜现代化的本质与铁律",
+              "duration": "9:50",
+              "durationSeconds": 590,
+              "url": "https://www.bilibili.com/video/BV1zf421q7Sk/?p=4",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1zf421q7Sk&page=4&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 5,
+              "title": "15｜对中国未来几十年的预测：经济可能的演进",
+              "duration": "9:03",
+              "durationSeconds": 543,
+              "url": "https://www.bilibili.com/video/BV1zf421q7Sk/?p=5",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1zf421q7Sk&page=5&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 6,
+              "title": "16｜对中国未来几十年的预测：文化可能的演进",
+              "duration": "17:50",
+              "durationSeconds": 1070,
+              "url": "https://www.bilibili.com/video/BV1zf421q7Sk/?p=6",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1zf421q7Sk&page=6&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 7,
+              "title": "17｜对中国未来几十年的预测：政治文化可能的演进",
+              "duration": "21:49",
+              "durationSeconds": 1309,
+              "url": "https://www.bilibili.com/video/BV1zf421q7Sk/?p=7",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1zf421q7Sk&page=7&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 8,
+              "title": "18｜从文明角度看出当今中美关系及科技文明时代的中西方关系",
+              "duration": "58:26",
+              "durationSeconds": 3506,
+              "url": "https://www.bilibili.com/video/BV1zf421q7Sk/?p=8",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1zf421q7Sk&page=8&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 9,
+              "title": "19｜人类未来共同的命运",
+              "duration": "12:10",
+              "durationSeconds": 730,
+              "url": "https://www.bilibili.com/video/BV1zf421q7Sk/?p=9",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1zf421q7Sk&page=9&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 10,
+              "title": "20｜价值投资在中国的展望",
+              "duration": "1:32:35",
+              "durationSeconds": 5555,
+              "url": "https://www.bilibili.com/video/BV1zf421q7Sk/?p=10",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1zf421q7Sk&page=10&autoplay=0&danmaku=0"
+            }
+          ],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排",
+          "originalPublishedDateNote": "日期未核实"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "collection-BV1wv411j7Ux",
+          "type": "video",
+          "title": "乔布斯2005年斯坦福大学毕业演讲（高清，中英文字幕）",
+          "source": "B站 · 静笃书院",
+          "url": "https://www.bilibili.com/video/BV1wv411j7Ux/?p=1",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1wv411j7Ux&page=1&autoplay=0&danmaku=0",
+          "duration": "14:25",
+          "durationSeconds": 865,
+          "category": "收藏回听 · 编辑安排",
+          "selection": "known",
+          "originalPublishedDate": "2005-06-12",
+          "recommendedDate": "2026-12-05",
+          "why": "乔布斯 2005 年斯坦福毕业演讲：那三年被赶出又回去的经历，是他整场演讲的底色。",
+          "description": "乔布斯在斯坦福毕业典礼分享人生经历与选择。 本日为周末加餐的编辑安排，不作为“历史上的今天”；保留原视频版本，未完整收听。",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "已校正研究主题并合并重复收藏",
+          "dateBasis": "原活动公开日",
+          "playbackTitle": "乔布斯2005年斯坦福大学毕业演讲（高清，中英文字幕）",
+          "repairStatus": "resolved",
+          "verifiedAt": "2026-11-08"
+        }
+      ]
+    }
+  }
+}

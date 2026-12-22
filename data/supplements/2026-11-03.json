@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-03",
+    "preparedAt": "2026-11-05"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-03": {
+      "editionType": "discovery-radio",
+      "theme": "本周补充节目",
+      "primaryTheme": "商业与科技",
+      "primary": [
+        {
+          "id": "invest-like-best-cliff-sosin-20261027",
+          "type": "podcast",
+          "title": "Cliff Sosin — Owning the Complements to Intelligence",
+          "source": "Invest Like the Best · 英语",
+          "category": "商业与科技",
+          "selection": "discovery",
+          "duration": "1:01:00",
+          "durationSeconds": 3660,
+          "originalPublishedDate": "2026-10-27",
+          "url": "https://podcasts.apple.com/us/podcast/cliff-sosin-owning-the-complements-to-intelligence/id1154105909?i=1000798315944",
+          "linkLabel": "Apple Podcasts 原节目 ↗",
+          "why": "投资人 Cliff Sosin 谈 AI 的能力边界、哪些生意会从智能成本下降中受益，以及他为何把大量仓位放在 Carvana。",
+          "dateBasis": "原始节目发布日期"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": []
+    }
+  }
+}

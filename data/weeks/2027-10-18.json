@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-10-18",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-10-18": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 10月18日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1bg411a77f",
+          "type": "video",
+          "title": "精读好书《文明、现代化、价值投资与中国》①｜作者站在全体人类的角度，思考人类未来的共同命运",
+          "source": "B站 · 霸天硬核读书",
+          "url": "https://www.bilibili.com/video/BV1bg411a77f/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bg411a77f&page=1&autoplay=0&danmaku=0",
+          "duration": "4:53",
+          "durationSeconds": 293,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2022-10-18",
+          "recommendedDate": "2027-10-18",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "《文明、现代化、价值投资与中国》第一期精读节目。 回听依据：当前播放版本真实上线日 2022-10-18；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bg411a77f"
+            }
+          ],
+          "playlist": [
+            {
+              "page": 1,
+              "title": "01｜作者简介＆序1 芒格评李录",
+              "duration": "4:53",
+              "durationSeconds": 293,
+              "url": "https://www.bilibili.com/video/BV1bg411a77f/?p=1",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bg411a77f&page=1&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 2,
+              "title": "02｜序2  得道者多助——常劲",
+              "duration": "39:39",
+              "durationSeconds": 2379,
+              "url": "https://www.bilibili.com/video/BV1bg411a77f/?p=2",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bg411a77f&page=2&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 3,
+              "title": "03｜序3  师者，人生之大宝也——六六",
+              "duration": "6:54",
+              "durationSeconds": 414,
+              "url": "https://www.bilibili.com/video/BV1bg411a77f/?p=3",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bg411a77f&page=3&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 4,
+              "title": "04｜自序  真知即是意义",
+              "duration": "19:20",
+              "durationSeconds": 1160,
+              "url": "https://www.bilibili.com/video/BV1bg411a77f/?p=4",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bg411a77f&page=4&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 5,
+              "title": "05｜老问题和新史学",
+              "duration": "8:36",
+              "durationSeconds": 516,
+              "url": "https://www.bilibili.com/video/BV1bg411a77f/?p=5",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bg411a77f&page=5&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 6,
+              "title": "06｜文明的轨迹",
+              "duration": "8:35",
+              "durationSeconds": 515,
+              "url": "https://www.bilibili.com/video/BV1bg411a77f/?p=6",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bg411a77f&page=6&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 7,
+              "title": "07｜人类文明的第一次飞跃",
+              "duration": "12:51",
+              "durationSeconds": 771,
+              "url": "https://www.bilibili.com/video/BV1bg411a77f/?p=7",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bg411a77f&page=7&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 8,
+              "title": "08｜农业文明的诞生",
+              "duration": "11:43",
+              "durationSeconds": 703,
+              "url": "https://www.bilibili.com/video/BV1bg411a77f/?p=8",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bg411a77f&page=8&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 9,
+              "title": "09｜农业文明的天花板和三次冲顶",
+              "duration": "12:06",
+              "durationSeconds": 726,
+              "url": "https://www.bilibili.com/video/BV1bg411a77f/?p=9",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bg411a77f&page=9&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 10,
+              "title": "10｜美洲大陆的发现及其划时代影响",
+              "duration": "9:15",
+              "durationSeconds": 555,
+              "url": "https://www.bilibili.com/video/BV1bg411a77f/?p=10",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bg411a77f&page=10&autoplay=0&danmaku=0"
+            }
+          ],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "《文明、现代化、价值投资与中国》第一期精读节目。",
+          "themes": [
+            "investing",
+            "china"
+          ],
+          "scheduleBasisDate": "2022-10-18",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2022-10-18",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bg411a77f",
+            "versionPublishedDate": "2022-10-18",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bg411a77f",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

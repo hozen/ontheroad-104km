@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-22",
+    "preparedAt": "2026-11-13"
+  },
+  "week": {
+    "label": "104km radio"
+  },
+  "days": {
+    "2026-11-22": {
+      "editionType": "discovery-radio",
+      "theme": "换一条路走",
+      "primaryTheme": "盐业制度给了徽商什么机会，手里的钱后来又流到哪里？",
+      "discoveryTheme": "圣桑的《动物狂欢节》怎么走进一部悬疑片？",
+      "primary": [
+        {
+          "id": "6a603d4aa3fec224d5a16805",
+          "title": "No.211 🧂 徽商往事：从前世不修到最牛风投",
+          "source": "半拿铁 | 商业沉浮录",
+          "durationSeconds": 7322,
+          "originalPublishedAt": "2026-07-22T12:00:00.000Z",
+          "audio": "https://media.xyzcdn.net/62382c1103bea1ebfffa1c00/lkpjoBzKBaTiEx8tLkl-QxZK0ahK.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6a603d4aa3fec224d5a16805",
+          "type": "podcast",
+          "category": "商业史",
+          "duration": "122:02",
+          "originalPublishedDate": "2026-07-22",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-22",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "《半拿铁》两位主播从盐商如何取得经营资格讲起，再梳理生意的利润怎样流向新的行业和地方。",
+          "selection": "known"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "68e8d6d8525f51df389ee792",
+          "title": "当旋律遇见画面：作曲家刘韬谈电影作曲的秘密",
+          "source": "盐酥电影",
+          "durationSeconds": 4180,
+          "originalPublishedAt": "2025-10-10T10:30:49.579Z",
+          "audio": "https://media.xyzcdn.net/65fd73d36af0b10ee657fd31/lk4d6D5v5yX1uiDMHXo0qVnPX0rd.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/68e8d6d8525f51df389ee792",
+          "type": "podcast",
+          "category": "电影配乐",
+          "duration": "69:40",
+          "originalPublishedDate": "2025-10-10",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-22",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "作曲家刘韬用《无问西东》和《拯救嫌疑人》做现场示范，28:00 可以听他怎样改编《动物狂欢节》。",
+          "selection": "known"
+        }
+      ]
+    }
+  }
+}

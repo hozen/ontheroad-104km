@@ -1,0 +1,621 @@
+{
+  "startMonth": "2026-09",
+  "editions": {
+    "2026-09-01": {
+      "archive": "2026-09-01",
+      "supplement": false
+    },
+    "2026-09-03": {
+      "archive": "2026-09-03",
+      "supplement": false
+    },
+    "2026-09-08": {
+      "archive": "2026-09-08",
+      "supplement": false
+    },
+    "2026-09-16": {
+      "archive": "2026-09-16",
+      "supplement": false
+    },
+    "2026-09-22": {
+      "archive": "2026-09-22",
+      "supplement": false
+    },
+    "2026-09-23": {
+      "archive": "2026-09-23",
+      "supplement": false
+    },
+    "2026-09-28": {
+      "archive": "2026-09-28",
+      "supplement": false
+    },
+    "2026-10-02": {
+      "archive": "2026-10-02",
+      "supplement": false
+    },
+    "2026-10-04": {
+      "archive": "2026-10-04",
+      "supplement": false
+    },
+    "2026-10-05": {
+      "archive": "2026-10-17",
+      "supplement": false
+    },
+    "2026-10-06": {
+      "archive": "2026-10-17",
+      "supplement": true
+    },
+    "2026-10-07": {
+      "archive": "2026-10-17",
+      "supplement": false
+    },
+    "2026-10-08": {
+      "archive": "2026-10-17",
+      "supplement": true
+    },
+    "2026-10-09": {
+      "archive": "2026-10-17",
+      "supplement": false
+    },
+    "2026-10-13": {
+      "archive": "2026-10-13",
+      "supplement": false
+    },
+    "2026-10-15": {
+      "archive": "2026-10-15",
+      "supplement": true
+    },
+    "2026-10-16": {
+      "archive": "2026-10-16",
+      "supplement": false
+    },
+    "2026-10-17": {
+      "archive": "2026-10-17",
+      "supplement": false
+    },
+    "2026-10-19": {
+      "archive": "2026-10-19",
+      "supplement": true
+    },
+    "2026-10-20": {
+      "archive": "2026-10-20",
+      "supplement": true
+    },
+    "2026-10-21": {
+      "archive": "2026-10-21",
+      "supplement": false
+    },
+    "2026-10-22": {
+      "archive": "2026-10-22",
+      "supplement": true
+    },
+    "2026-10-23": {
+      "archive": "2026-10-23",
+      "supplement": true
+    },
+    "2026-10-26": {
+      "archive": "2026-10-26",
+      "supplement": false
+    },
+    "2026-10-27": {
+      "archive": "2026-10-27",
+      "supplement": true
+    },
+    "2026-10-28": {
+      "archive": "2026-10-28",
+      "supplement": true
+    },
+    "2026-10-29": {
+      "archive": "2026-10-29",
+      "supplement": true
+    },
+    "2026-10-30": {
+      "archive": "2026-10-30",
+      "supplement": true
+    },
+    "2026-10-31": {
+      "archive": "2026-10-31",
+      "supplement": false
+    },
+    "2026-11-01": {
+      "archive": "2026-11-01",
+      "supplement": true
+    },
+    "2026-11-02": {
+      "archive": "2026-11-02",
+      "supplement": true
+    },
+    "2026-11-03": {
+      "archive": "2026-11-03",
+      "supplement": true
+    },
+    "2026-11-04": {
+      "archive": "2026-11-04",
+      "supplement": true
+    },
+    "2026-11-05": {
+      "archive": "2026-11-05",
+      "supplement": true
+    },
+    "2026-11-06": {
+      "archive": "2026-11-06",
+      "supplement": true
+    },
+    "2026-11-07": {
+      "archive": "2026-11-07",
+      "supplement": true
+    },
+    "2026-11-08": {
+      "archive": "2026-11-08",
+      "supplement": true
+    },
+    "2026-11-09": {
+      "archive": "2026-11-09",
+      "supplement": true
+    },
+    "2026-11-10": {
+      "archive": "2026-11-10",
+      "supplement": true
+    },
+    "2026-11-11": {
+      "archive": "2026-11-11",
+      "supplement": true
+    },
+    "2026-11-12": {
+      "archive": "2026-11-12",
+      "supplement": true
+    },
+    "2026-11-13": {
+      "archive": "2026-11-13",
+      "supplement": true
+    },
+    "2026-11-14": {
+      "archive": "2026-11-14",
+      "supplement": true
+    },
+    "2026-11-15": {
+      "archive": "2026-11-15",
+      "supplement": true
+    },
+    "2026-11-16": {
+      "archive": "2026-11-16",
+      "supplement": true
+    },
+    "2026-11-17": {
+      "archive": "2026-11-17",
+      "supplement": true
+    },
+    "2026-11-18": {
+      "archive": "2026-11-18",
+      "supplement": true
+    },
+    "2026-11-19": {
+      "archive": "2026-11-19",
+      "supplement": true
+    },
+    "2026-11-20": {
+      "archive": "2026-11-20",
+      "supplement": true
+    },
+    "2026-11-21": {
+      "archive": "2026-11-21",
+      "supplement": false
+    },
+    "2026-11-22": {
+      "archive": "2026-11-22",
+      "supplement": false
+    },
+    "2026-11-23": {
+      "archive": "2026-11-23",
+      "supplement": false
+    },
+    "2026-11-24": {
+      "archive": "2026-11-24",
+      "supplement": false
+    },
+    "2026-11-25": {
+      "archive": "2026-11-25",
+      "supplement": false
+    },
+    "2026-11-26": {
+      "archive": "2026-11-26",
+      "supplement": false
+    },
+    "2026-11-27": {
+      "archive": "2026-11-27",
+      "supplement": false
+    },
+    "2026-11-28": {
+      "archive": "2026-11-28",
+      "supplement": true
+    },
+    "2026-11-29": {
+      "archive": "2026-11-29",
+      "supplement": true
+    },
+    "2026-11-30": {
+      "archive": "2026-11-30",
+      "supplement": false
+    },
+    "2026-12-02": {
+      "archive": "2026-12-02",
+      "supplement": false
+    },
+    "2026-12-03": {
+      "archive": "2026-12-03",
+      "supplement": false
+    },
+    "2026-12-04": {
+      "archive": "2026-12-04",
+      "supplement": false
+    },
+    "2026-12-05": {
+      "archive": "2026-12-05",
+      "supplement": true
+    },
+    "2026-12-06": {
+      "archive": "2026-12-06",
+      "supplement": true
+    },
+    "2026-12-07": {
+      "archive": "2026-12-07",
+      "supplement": false
+    },
+    "2026-12-09": {
+      "archive": "2026-12-09",
+      "supplement": false
+    },
+    "2026-12-10": {
+      "archive": "2026-12-10",
+      "supplement": false
+    },
+    "2026-12-13": {
+      "archive": "2026-12-13",
+      "supplement": true
+    },
+    "2026-12-16": {
+      "archive": "2026-12-16",
+      "supplement": false
+    },
+    "2026-12-19": {
+      "archive": "2026-12-19",
+      "supplement": true
+    },
+    "2026-12-20": {
+      "archive": "2026-12-20",
+      "supplement": false
+    },
+    "2026-12-21": {
+      "archive": "2026-12-21",
+      "supplement": true
+    },
+    "2026-12-25": {
+      "archive": "2026-12-25",
+      "supplement": false
+    },
+    "2026-12-31": {
+      "archive": "2026-12-31",
+      "supplement": false
+    },
+    "2027-01-02": {
+      "archive": "2027-01-02",
+      "supplement": false
+    },
+    "2027-01-06": {
+      "archive": "2027-01-06",
+      "supplement": false
+    },
+    "2027-01-09": {
+      "archive": "2027-01-09",
+      "supplement": false
+    },
+    "2027-01-15": {
+      "archive": "2027-01-15",
+      "supplement": false
+    },
+    "2027-01-18": {
+      "archive": "2027-01-18",
+      "supplement": false
+    },
+    "2027-01-20": {
+      "archive": "2027-01-20",
+      "supplement": false
+    },
+    "2027-01-22": {
+      "archive": "2027-01-22",
+      "supplement": false
+    },
+    "2027-01-23": {
+      "archive": "2027-01-23",
+      "supplement": false
+    },
+    "2027-01-24": {
+      "archive": "2027-01-24",
+      "supplement": false
+    },
+    "2027-01-25": {
+      "archive": "2027-01-25",
+      "supplement": false
+    },
+    "2027-01-27": {
+      "archive": "2027-01-27",
+      "supplement": false
+    },
+    "2027-02-02": {
+      "archive": "2027-02-02",
+      "supplement": false
+    },
+    "2027-02-04": {
+      "archive": "2027-02-04",
+      "supplement": false
+    },
+    "2027-02-11": {
+      "archive": "2027-02-11",
+      "supplement": false
+    },
+    "2027-02-12": {
+      "archive": "2027-02-12",
+      "supplement": false
+    },
+    "2027-02-18": {
+      "archive": "2027-02-18",
+      "supplement": false
+    },
+    "2027-02-19": {
+      "archive": "2027-02-19",
+      "supplement": false
+    },
+    "2027-02-24": {
+      "archive": "2027-02-24",
+      "supplement": false
+    },
+    "2027-03-05": {
+      "archive": "2027-03-05",
+      "supplement": false
+    },
+    "2027-03-30": {
+      "archive": "2027-03-30",
+      "supplement": false
+    },
+    "2027-04-03": {
+      "archive": "2027-04-03",
+      "supplement": false
+    },
+    "2027-04-04": {
+      "archive": "2027-04-04",
+      "supplement": false
+    },
+    "2027-04-05": {
+      "archive": "2027-04-05",
+      "supplement": false
+    },
+    "2027-04-07": {
+      "archive": "2027-04-07",
+      "supplement": false
+    },
+    "2027-04-10": {
+      "archive": "2027-04-10",
+      "supplement": false
+    },
+    "2027-04-13": {
+      "archive": "2027-04-13",
+      "supplement": false
+    },
+    "2027-04-15": {
+      "archive": "2027-04-15",
+      "supplement": false
+    },
+    "2027-04-19": {
+      "archive": "2027-04-19",
+      "supplement": false
+    },
+    "2027-04-20": {
+      "archive": "2027-04-20",
+      "supplement": false
+    },
+    "2027-05-02": {
+      "archive": "2027-05-02",
+      "supplement": false
+    },
+    "2027-05-03": {
+      "archive": "2027-05-03",
+      "supplement": false
+    },
+    "2027-05-06": {
+      "archive": "2027-05-06",
+      "supplement": false
+    },
+    "2027-05-08": {
+      "archive": "2027-05-08",
+      "supplement": false
+    },
+    "2027-05-09": {
+      "archive": "2027-05-09",
+      "supplement": false
+    },
+    "2027-05-14": {
+      "archive": "2027-05-14",
+      "supplement": false
+    },
+    "2027-05-17": {
+      "archive": "2027-05-17",
+      "supplement": false
+    },
+    "2027-05-21": {
+      "archive": "2027-05-21",
+      "supplement": false
+    },
+    "2027-05-30": {
+      "archive": "2027-05-30",
+      "supplement": false
+    },
+    "2027-06-01": {
+      "archive": "2027-06-01",
+      "supplement": false
+    },
+    "2027-06-04": {
+      "archive": "2027-06-04",
+      "supplement": false
+    },
+    "2027-06-06": {
+      "archive": "2027-06-06",
+      "supplement": false
+    },
+    "2027-06-07": {
+      "archive": "2027-06-07",
+      "supplement": false
+    },
+    "2027-06-08": {
+      "archive": "2027-06-08",
+      "supplement": false
+    },
+    "2027-06-10": {
+      "archive": "2027-06-10",
+      "supplement": false
+    },
+    "2027-06-11": {
+      "archive": "2027-06-11",
+      "supplement": false
+    },
+    "2027-06-12": {
+      "archive": "2027-06-12",
+      "supplement": false
+    },
+    "2027-06-13": {
+      "archive": "2027-06-13",
+      "supplement": false
+    },
+    "2027-06-15": {
+      "archive": "2027-06-15",
+      "supplement": false
+    },
+    "2027-06-16": {
+      "archive": "2027-06-16",
+      "supplement": false
+    },
+    "2027-06-19": {
+      "archive": "2027-06-19",
+      "supplement": false
+    },
+    "2027-06-20": {
+      "archive": "2027-06-20",
+      "supplement": false
+    },
+    "2027-06-22": {
+      "archive": "2027-06-22",
+      "supplement": false
+    },
+    "2027-07-01": {
+      "archive": "2027-07-01",
+      "supplement": false
+    },
+    "2027-07-19": {
+      "archive": "2027-07-19",
+      "supplement": false
+    },
+    "2027-07-24": {
+      "archive": "2027-07-24",
+      "supplement": false
+    },
+    "2027-07-25": {
+      "archive": "2027-07-25",
+      "supplement": false
+    },
+    "2027-07-30": {
+      "archive": "2027-07-30",
+      "supplement": false
+    },
+    "2027-08-03": {
+      "archive": "2027-08-03",
+      "supplement": false
+    },
+    "2027-08-05": {
+      "archive": "2027-08-05",
+      "supplement": false
+    },
+    "2027-08-13": {
+      "archive": "2027-08-13",
+      "supplement": false
+    },
+    "2027-08-15": {
+      "archive": "2027-08-15",
+      "supplement": false
+    },
+    "2027-08-26": {
+      "archive": "2027-08-26",
+      "supplement": false
+    },
+    "2027-08-27": {
+      "archive": "2027-08-27",
+      "supplement": false
+    },
+    "2027-08-28": {
+      "archive": "2027-08-28",
+      "supplement": false
+    },
+    "2027-08-29": {
+      "archive": "2027-08-29",
+      "supplement": false
+    },
+    "2027-09-01": {
+      "archive": "2027-09-01",
+      "supplement": false
+    },
+    "2027-09-16": {
+      "archive": "2027-09-16",
+      "supplement": false
+    },
+    "2027-09-23": {
+      "archive": "2027-09-23",
+      "supplement": false
+    },
+    "2027-09-24": {
+      "archive": "2027-09-24",
+      "supplement": false
+    },
+    "2027-09-26": {
+      "archive": "2027-09-26",
+      "supplement": false
+    },
+    "2027-10-06": {
+      "archive": "2027-10-06",
+      "supplement": false
+    },
+    "2027-10-15": {
+      "archive": "2027-10-15",
+      "supplement": false
+    },
+    "2027-10-18": {
+      "archive": "2027-10-18",
+      "supplement": false
+    },
+    "2027-10-20": {
+      "archive": "2027-10-20",
+      "supplement": false
+    },
+    "2027-10-21": {
+      "archive": "2027-10-21",
+      "supplement": false
+    },
+    "2027-10-23": {
+      "archive": "2027-10-23",
+      "supplement": false
+    },
+    "2027-10-27": {
+      "archive": "2027-10-27",
+      "supplement": false
+    },
+    "2027-11-01": {
+      "archive": "2027-11-01",
+      "supplement": false
+    },
+    "2027-11-02": {
+      "archive": "2027-11-02",
+      "supplement": false
+    },
+    "2027-11-06": {
+      "archive": "2027-11-06",
+      "supplement": false
+    }
+  }
+}

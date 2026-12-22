@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-14",
+    "preparedAt": "2026-11-07"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-14": {
+      "editionType": "discovery-radio",
+      "theme": "慢慢看，慢慢画",
+      "primaryTheme": "一片森林里的树、鸟和菌类如何被观察？",
+      "discoveryTheme": "商业插画师如何在需求中保留自己的想法？",
+      "primary": [
+        {
+          "id": "6a93a7f4f03e74ee6b01f3d3",
+          "type": "podcast",
+          "title": "E06 探访原始森林，自然保护区有野性故事（下）",
+          "source": "植街出门",
+          "category": "自然观察",
+          "durationSeconds": 5189,
+          "duration": "86:29",
+          "originalPublishedAt": "2026-08-30T03:54:31.847Z",
+          "originalPublishedDate": "2026-08-30",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-14",
+          "audio": "https://media.xyzcdn.net/69e47c5f2fbdcb7ec151b9eb/liQnqanWleIjd-6ODLk7t-jApc2v.m4a",
+          "directAudio": true,
+          "url": "https://www.xiaoyuzhoufm.com/episode/6a93a7f4f03e74ee6b01f3d3",
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "自然观察者分享保护区里的树木、鸟类、真菌与同行经历；本集是下篇。"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "6891a37e8e06fe8de766e27f",
+          "type": "podcast",
+          "title": "025. 画画好玩｜画面需要留白，人生也是",
+          "source": "到处甩甩",
+          "category": "插画与工作",
+          "durationSeconds": 4889,
+          "duration": "81:29",
+          "originalPublishedAt": "2025-08-05T06:27:12.844Z",
+          "originalPublishedDate": "2025-08-05",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-14",
+          "audio": "https://media.xyzcdn.net/65838c4149a68f4703bad7da/lixkG-BPcSPG-vpDeb6_g7fUI1JU.m4a",
+          "directAudio": true,
+          "url": "https://www.xiaoyuzhoufm.com/episode/6891a37e8e06fe8de766e27f",
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "插画师谈从现场感动到画面，以及商业需求和个人表达如何共存。"
+        }
+      ]
+    }
+  }
+}

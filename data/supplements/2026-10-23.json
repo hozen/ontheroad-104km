@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-10-23",
+    "preparedAt": "2026-10-27",
+    "anniversaryOf": "2001-10-23",
+    "anniversaryDateBasis": "Event local date"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-10-23": {
+      "editionType": "discovery-radio",
+      "theme": "历史上的今天 · 收藏回听",
+      "primaryTheme": "重听当年的现场，找一个今天仍值得追问的问题",
+      "primary": [
+        {
+          "id": "anniversary-2001-10-23-BV1Kx411W7j4-p1",
+          "type": "video",
+          "title": "历史上的今天 · 乔布斯发布初代 iPod：怎样让人立刻理解一个新产品？",
+          "source": "Apple 初代 iPod 发布会 · 英语原声／中文字幕节选",
+          "url": "https://www.bilibili.com/video/BV1Kx411W7j4/",
+          "linkLabel": "观看字幕原声版 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Kx411W7j4&page=1&autoplay=0&danmaku=0",
+          "duration": "14:49",
+          "durationSeconds": 889,
+          "category": "历史上的今天 · 2001-10-23",
+          "selection": "known",
+          "why": "从一千首歌装进口袋这句介绍，观察乔布斯如何把技术参数转成用户能想象的体验。",
+          "description": "来自 Jobs Research 收藏的初代 iPod 发布主题，采用同场发布会的字幕节选。活动当地日期为 2001 年 10 月 23 日，字幕版于 2017 年 7 月 26 日上传。14 分 49 秒节选，不是整场发布会。",
+          "links": [
+            {
+              "label": "Apple 官方发布日记录 ↗",
+              "url": "https://www.apple.com/newsroom/2001/10/23Apple-Presents-iPod/"
+            }
+          ],
+          "recommendedDate": "2026-10-23",
+          "originalPublishedDateNote": "2001-10-23（活动当地日期；字幕版日期见说明）"
+        },
+        {
+          "id": "flightcast:01M1PECBRTP7YPXSHDZJAM5XAC",
+          "type": "podcast",
+          "title": "Most Replayed Moment: How AI Companies Are Gaslighting You - Karen Hao",
+          "source": "The Diary Of A CEO with Steven Bartlett · 英语",
+          "category": "播客资料补录",
+          "durationSeconds": 1448,
+          "duration": "24:08",
+          "originalPublishedDate": "2026-10-23",
+          "originalPublishedAt": "2026-10-23T05:00:00+00:00",
+          "dateBasis": "节目 RSS 发布时间，按北京时间归档；2026-11-07 整理",
+          "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M1PECBRTP7YPXSHDZJAM5XAC.mp3",
+          "directAudio": true,
+          "url": "https://podcasts.apple.com/us/podcast/most-replayed-moment-how-ai-companies-are-gaslighting/id1291423644?i=1000797727070&uo=4",
+          "linkLabel": "原节目 ↗",
+          "why": "节目节选，Karen Hao 讨论人工智能公司的叙事。 按首次发布日期归档，2026年11月7日整理。"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "compiledAt": "2026-10-27",
+      "provenanceNote": "2001-10-23 的现场，按同月同日补入 2026-10-23。"
+    }
+  }
+}

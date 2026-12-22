@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-12-13",
+    "preparedAt": "2026-11-28"
+  },
+  "week": {
+    "label": "104km radio"
+  },
+  "days": {
+    "2026-12-13": {
+      "editionType": "discovery-radio",
+      "theme": "周末加餐：一句书里的追问，一支八分钟的球",
+      "primaryTheme": "文明与现代化怎么和价值投资接到一起；以及「好球」这个说法到底在说什么",
+      "discoveryTheme": "苹果为那些买完就扔的包装盒花掉的钱，说明工艺投入在哪里能变成溢价",
+      "primary": [
+        {
+          "id": "collection-BV1bg411a77f",
+          "type": "video",
+          "title": "精读好书《文明、现代化、价值投资与中国》①｜作者站在全体人类的角度，思考人类未来的共同命运",
+          "source": "B站 · 霸天硬核读书",
+          "url": "https://www.bilibili.com/video/BV1bg411a77f/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bg411a77f&page=1&autoplay=0&danmaku=0",
+          "duration": "4:53",
+          "durationSeconds": 293,
+          "category": "收藏回听 · 编辑安排",
+          "selection": "known",
+          "recommendedDate": "2026-12-13",
+          "why": "《文明、现代化、价值投资与中国》第一期精读：作者把投资放回人类共同命运的尺度里讲。",
+          "description": "《文明、现代化、价值投资与中国》第一期精读节目。 活动日与上传日尚未确认。本日为周末加餐的编辑安排，不作为“历史上的今天”；保留原视频版本，未完整收听。",
+          "links": [],
+          "playlist": [
+            {
+              "page": 1,
+              "title": "01｜作者简介＆序1 芒格评李录",
+              "duration": "4:53",
+              "durationSeconds": 293,
+              "url": "https://www.bilibili.com/video/BV1bg411a77f/?p=1",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bg411a77f&page=1&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 2,
+              "title": "02｜序2  得道者多助——常劲",
+              "duration": "39:39",
+              "durationSeconds": 2379,
+              "url": "https://www.bilibili.com/video/BV1bg411a77f/?p=2",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bg411a77f&page=2&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 3,
+              "title": "03｜序3  师者，人生之大宝也——六六",
+              "duration": "6:54",
+              "durationSeconds": 414,
+              "url": "https://www.bilibili.com/video/BV1bg411a77f/?p=3",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bg411a77f&page=3&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 4,
+              "title": "04｜自序  真知即是意义",
+              "duration": "19:20",
+              "durationSeconds": 1160,
+              "url": "https://www.bilibili.com/video/BV1bg411a77f/?p=4",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bg411a77f&page=4&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 5,
+              "title": "05｜老问题和新史学",
+              "duration": "8:36",
+              "durationSeconds": 516,
+              "url": "https://www.bilibili.com/video/BV1bg411a77f/?p=5",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bg411a77f&page=5&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 6,
+              "title": "06｜文明的轨迹",
+              "duration": "8:35",
+              "durationSeconds": 515,
+              "url": "https://www.bilibili.com/video/BV1bg411a77f/?p=6",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bg411a77f&page=6&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 7,
+              "title": "07｜人类文明的第一次飞跃",
+              "duration": "12:51",
+              "durationSeconds": 771,
+              "url": "https://www.bilibili.com/video/BV1bg411a77f/?p=7",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bg411a77f&page=7&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 8,
+              "title": "08｜农业文明的诞生",
+              "duration": "11:43",
+              "durationSeconds": 703,
+              "url": "https://www.bilibili.com/video/BV1bg411a77f/?p=8",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bg411a77f&page=8&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 9,
+              "title": "09｜农业文明的天花板和三次冲顶",
+              "duration": "12:06",
+              "durationSeconds": 726,
+              "url": "https://www.bilibili.com/video/BV1bg411a77f/?p=9",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bg411a77f&page=9&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 10,
+              "title": "10｜美洲大陆的发现及其划时代影响",
+              "duration": "9:15",
+              "durationSeconds": 555,
+              "url": "https://www.bilibili.com/video/BV1bg411a77f/?p=10",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1bg411a77f&page=10&autoplay=0&danmaku=0"
+            }
+          ],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排",
+          "originalPublishedDateNote": "日期未核实"
+        },
+        {
+          "id": "collection-BV1Ehjw6mEwp",
+          "type": "video",
+          "title": "帕伯莱：什么是巴菲特的好球？",
+          "source": "B站 · 芒格书院",
+          "url": "https://www.bilibili.com/video/BV1Ehjw6mEwp/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Ehjw6mEwp&page=1&autoplay=0&danmaku=0",
+          "duration": "8:00",
+          "durationSeconds": 480,
+          "category": "收藏回听 · 编辑安排",
+          "selection": "known",
+          "recommendedDate": "2026-12-13",
+          "why": "八分钟讲清「好球」：不是好公司，而是好价格；差别在于击球区在不在你手里。",
+          "description": "投资人帕伯莱讨论巴菲特的“好球”概念。 活动日与上传日尚未确认。本日为周末加餐的编辑安排，不作为“历史上的今天”；保留原视频版本，未完整收听。",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排",
+          "originalPublishedDateNote": "日期未核实"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "collection-Y-f1VtYU9nI",
+          "type": "video",
+          "title": "Apple Spent Millions Designing Boxes You’ll Throw Away",
+          "source": "YouTube · Edward Sturm",
+          "url": "https://www.youtube.com/watch?v=Y-f1VtYU9nI",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/Y-f1VtYU9nI?autoplay=0",
+          "duration": "原站显示为准（未核实）",
+          "category": "收藏回听 · 编辑安排",
+          "selection": "known",
+          "recommendedDate": "2026-12-13",
+          "why": "Apple Spent Millions Designing Boxes You'll Throw Away：从被扔掉的包装盒看工艺投入怎么变成溢价。",
+          "description": "评论视频，讨论苹果产品包装设计。 活动日与上传日尚未确认。本日为周末加餐的编辑安排，不作为“历史上的今天”；保留原视频版本，未完整收听。",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排",
+          "originalPublishedDateNote": "日期未核实"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-10",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-10": {
+      "editionType": "discovery-radio",
+      "theme": "收藏回听 · 11月10日",
+      "primaryTheme": "研究站收藏迁入 · 原视频与完整分集",
+      "primary": [],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-10-28"
+    }
+  }
+}

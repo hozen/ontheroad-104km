@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-05-21",
+    "preparedAt": "2026-11-08"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-05-21": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 05月21日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1UY411F7tA",
+          "type": "video",
+          "title": "【直播回放】三联·新知大会 第四季第四场 比较视野下的早期中国 | 李零、李峰、李新伟、戴向明、许宏",
+          "source": "B站 · 生活读书新知三联书店",
+          "url": "https://www.bilibili.com/video/BV1UY411F7tA/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1UY411F7tA&page=1&autoplay=0&danmaku=0",
+          "duration": "3:42:37",
+          "durationSeconds": 13357,
+          "category": "收藏回听 · 主办方标注的原直播日",
+          "selection": "known",
+          "originalPublishedDate": "2022-05-21",
+          "versionPublishedDate": "2022-05-22",
+          "recommendedDate": "2027-05-21",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "三联·新知大会关于早期中国的直播回放，多位学者参与讨论。 回听依据：主办方标注的原直播日 2022-05-21；当前播放版本上线 2022-05-22。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://www.bilibili.com/video/BV1UY411F7tA/"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "主办方标注的原直播日",
+          "introduction": "三联·新知大会关于早期中国的直播回放，多位学者参与讨论。",
+          "themes": [
+            "china"
+          ],
+          "scheduleBasisDate": "2022-05-21",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "主办方标注的原直播日",
+            "basisDate": "2022-05-21",
+            "sourceUrl": "https://www.bilibili.com/video/BV1UY411F7tA/",
+            "versionPublishedDate": "2022-05-22",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UY411F7tA",
+            "originalDateVerified": true
+          }
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

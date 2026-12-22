@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-23",
+    "preparedAt": "2026-11-27"
+  },
+  "week": {
+    "label": "104km radio"
+  },
+  "days": {
+    "2026-11-23": {
+      "editionType": "discovery-radio",
+      "theme": "后来去了哪儿",
+      "primaryTheme": "造出第一台彩电的那家公司，和包公的墓，后来都去了哪儿？",
+      "discoveryTheme": "普通人的日常被录进播客之后，还剩下些什么？",
+      "primary": [
+        {
+          "id": "6afb0d32fe62f8f52c4c284f",
+          "title": "No.227 📺 长虹往事：彩电大王今何在",
+          "source": "半拿铁 | 商业沉浮录",
+          "durationSeconds": 6923,
+          "originalPublishedAt": "2026-11-18T12:00:00.000Z",
+          "audio": "https://media.xyzcdn.net/62382c1103bea1ebfffa1c00/lmF13uG2gcoy0mAyXKx6llPsKwaV.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6afb0d32fe62f8f52c4c284f",
+          "type": "podcast",
+          "category": "商业史",
+          "duration": "115:23",
+          "originalPublishedDate": "2026-11-18",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-23",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "从造机载雷达的780厂讲起，看倪润峰怎么靠团购与两轮降价把长虹送上“彩电大王”，再讲囤彩管、出口美国越卖越亏、押注等离子这三次选择各自的机会与代价。",
+          "selection": "known"
+        },
+        {
+          "id": "6afc38f6fe62f8f52c4ca17b",
+          "title": "包拯究竟葬在哪里？包公墓曲折离奇的发掘始末",
+          "source": "陈说历史",
+          "durationSeconds": 2706,
+          "originalPublishedAt": "2026-11-17T11:29:55.587Z",
+          "audio": "https://media.xyzcdn.net/5e77365e418a84a046b3f2cd/luQkq5_dXG7uA_TXzfsqhdpaKjoa.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6afc38f6fe62f8f52c4ca17b",
+          "type": "podcast",
+          "category": "考古与史料",
+          "duration": "45:06",
+          "originalPublishedDate": "2026-11-17",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-23",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "包公的墓前后被指认过好几处，这期讲的是发掘时线索怎样一步步对上——在考古里，一个结论要靠多少证据才站得住。",
+          "selection": "discovery"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "6afd6e02fe62f8f52c4d1a61",
+          "title": "046. 普通人的日常，值得专门做一档播客吗？x 小排量",
+          "source": "到处甩甩",
+          "durationSeconds": 3601,
+          "originalPublishedAt": "2026-11-18T13:30:00.000Z",
+          "audio": "https://media.xyzcdn.net/65838c4149a68f4703bad7da/lgH6LtxM0KFYtNHDw4V-_gVEvT63.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6afd6e02fe62f8f52c4d1a61",
+          "type": "podcast",
+          "category": "创作者与日常",
+          "duration": "60:01",
+          "originalPublishedDate": "2026-11-18",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-23",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "前在线教育从业者小排量讲怎么把生活里的小事变成选题：记录当时的感受、追问自己为什么这样反应，再用 AI 整理思路——他说“播客应该从属于生活”。",
+          "selection": "known"
+        }
+      ]
+    }
+  }
+}

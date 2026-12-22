@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-12-10",
+    "preparedAt": "2026-11-08"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-12-10": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 12月10日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "6d5ba440-b6e6-11ef-b757-736d9a061abb",
+          "type": "podcast",
+          "title": "492- Questionable Mastery",
+          "source": "InvestED Podcast · 英语",
+          "category": "历史节目回听",
+          "durationSeconds": 1816,
+          "duration": "30:16",
+          "originalPublishedDate": "2024-12-10",
+          "originalPublishedAt": "2024-12-10T11:22:29+00:00",
+          "dateBasis": "节目 RSS 发布时间（北京时间）同月同日回听",
+          "audio": "https://traffic.megaphone.fm/INVESTED4939042356.mp3?updated=1733830127",
+          "directAudio": true,
+          "url": "https://podcasts.apple.com/us/podcast/questionable-mastery/id1008452319?i=1000679875066&uo=4",
+          "linkLabel": "原节目 ↗",
+          "why": "Phil 和 Danielle Town 讨论专长与能力边界。",
+          "recommendedDate": "2026-12-10",
+          "movedFromDate": "2024-12-10",
+          "scheduleBasisDate": "2024-12-10",
+          "description": "原节目发布于 2024-12-10T11:22:29+00:00；从原日历 2024-12-10 迁入 2026-12-10 对应月日回听，原始音源及历史档案保留。"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

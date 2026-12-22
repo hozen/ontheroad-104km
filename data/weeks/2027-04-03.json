@@ -1,0 +1,120 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-04-03",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-04-03": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 04月03日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1QqDNBFERS",
+          "type": "video",
+          "title": "【完整版】 李录最新访谈 为什么李录持有比亚迪23年：芒格真传，真正的价值投资长什么样？跨越周期的重仓投资",
+          "source": "B站 · 投资就是滚雪球",
+          "url": "https://www.bilibili.com/video/BV1QqDNBFERS/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1QqDNBFERS&page=1&autoplay=0&danmaku=0",
+          "duration": "58:10",
+          "durationSeconds": 3490,
+          "category": "收藏回听 · 原访谈首发日（上下集始于此日）",
+          "selection": "known",
+          "originalPublishedDate": "2026-04-03",
+          "versionPublishedDate": "2026-04-04",
+          "recommendedDate": "2027-04-03",
+          "why": "同一场节目在收藏里有 6 个上传版本，这里只排最完整的一份（58:10）；其余版本折叠在卡片下方，随时可以换。",
+          "description": "围绕李录长期持有比亚迪的访谈版本。 回听依据：原访谈首发日（上下集始于此日） 2026-04-03；当前播放版本上线 2026-04-04。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://www.youtube.com/watch?v=RYbnV-E-R0Y"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "原访谈首发日（上下集始于此日）",
+          "introduction": "围绕李录长期持有比亚迪的访谈版本。",
+          "themes": [
+            "investing",
+            "life",
+            "companies"
+          ],
+          "scheduleBasisDate": "2026-04-03",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "原访谈首发日（上下集始于此日）",
+            "basisDate": "2026-04-03",
+            "sourceUrl": "https://www.youtube.com/watch?v=RYbnV-E-R0Y",
+            "versionPublishedDate": "2026-04-04",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QqDNBFERS",
+            "originalDateVerified": true
+          },
+          "alternateVersions": [
+            {
+              "id": "collection-BV1ZF93B8E95",
+              "title": "【完整版】李录最新访谈！持有比亚迪23年：芒格真传，真正的价值投资长什么样？",
+              "source": "B站 · 复利的奇迹价值投资",
+              "duration": "26:27",
+              "durationSeconds": 1587,
+              "url": "https://www.bilibili.com/video/BV1ZF93B8E95/",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1ZF93B8E95&page=1&autoplay=0&danmaku=0",
+              "uploadedOn": "2026-04-03",
+              "parts": "3 集：（上）李录最新访谈！持股比亚迪23年，真正的价值投资长什么样？ 26:27 · （下）李录最新访谈！持股比亚迪23年，真正的价值投资长什么样？ 31:27 · 查理芒格的人生智慧，受益匪浅！ 1:39"
+            },
+            {
+              "id": "collection-BV1amDaBMEMb",
+              "title": "跨视频知识索引 · 字幕关键词地图 — 李录研究",
+              "source": "B站 · 学习路上一同进步",
+              "duration": "26:32",
+              "durationSeconds": 1592,
+              "url": "https://www.bilibili.com/video/BV1c9SSBPE7W/?p=1",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1c9SSBPE7W&page=1&autoplay=0&danmaku=0",
+              "uploadedOn": "2026-04-05",
+              "parts": "2 集：李录最新访谈（上）：跨越周期的重仓，持有比亚迪 23 年，这才是芒格真传的价值投资 26:32 · 李录最新访谈（下）：跨越周期的重仓，持有比亚迪 23 年，这才是芒格真传的价值投资 31:35"
+            },
+            {
+              "id": "collection-ShD3mY5P7KM",
+              "title": "【李录最新对话】2026年比亚迪《有请》访谈 ：洞见价值，穿越周期，李录与比亚迪的23年",
+              "source": "YouTube · 核桃的学习圈",
+              "duration": "原站显示为准（未核实）",
+              "url": "https://www.youtube.com/watch?v=ShD3mY5P7KM",
+              "embedUrl": "https://www.youtube.com/embed/ShD3mY5P7KM?autoplay=0",
+              "uploadedOn": "2026-04-07",
+              "parts": ""
+            },
+            {
+              "id": "collection-RYbnV-E-R0Y",
+              "title": "李錄最新訪談！持有比亞迪23年不動：芒格真傳，真正的價值投資",
+              "source": "YouTube · Ezekiel Ohalloran",
+              "duration": "原站显示为准（未核实）",
+              "url": "https://www.youtube.com/watch?v=RYbnV-E-R0Y",
+              "embedUrl": "https://www.youtube.com/embed/RYbnV-E-R0Y?autoplay=0",
+              "uploadedOn": "2026-04-03",
+              "parts": ""
+            },
+            {
+              "id": "collection-NMmHClybpO8",
+              "title": "李录最新访谈【上】：持有比亚迪23年，真正的价值投资长什么样？",
+              "source": "YouTube · 语政观察",
+              "duration": "原站显示为准（未核实）",
+              "url": "https://www.youtube.com/watch?v=NMmHClybpO8",
+              "embedUrl": "https://www.youtube.com/embed/NMmHClybpO8?autoplay=0",
+              "uploadedOn": "2026-04-04",
+              "parts": ""
+            }
+          ]
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

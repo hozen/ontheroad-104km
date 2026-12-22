@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-01-09",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-01-09": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 01月09日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1Kx411Y7ay",
+          "type": "video",
+          "title": "[科技]乔布斯2007年iPhone发布会全程高清中文字幕",
+          "source": "B站 · gfzj",
+          "url": "https://www.bilibili.com/video/BV1Kx411Y7ay/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Kx411Y7ay&page=1&autoplay=0&danmaku=0",
+          "duration": "1:19:21",
+          "durationSeconds": 4761,
+          "category": "收藏回听 · 原活动公开日",
+          "selection": "known",
+          "originalPublishedDate": "2007-01-09",
+          "versionPublishedDate": "2017-06-12",
+          "recommendedDate": "2027-01-09",
+          "why": "同一场节目在收藏里有 2 个上传版本，这里只排最完整的一份（1:19:21）；其余版本折叠在卡片下方，随时可以换。",
+          "description": "乔布斯在 2007 年发布第一代 iPhone 的中文字幕版本。 回听依据：原活动公开日 2007-01-09；当前播放版本上线 2017-06-12。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "活动日期出处 ↗",
+              "url": "https://www.apple.com/newsroom/2017/01/iphone-at-ten-the-revolution-continues/"
+            },
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://www.apple.com/newsroom/2017/01/iphone-at-ten-the-revolution-continues/"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "原活动公开日",
+          "introduction": "乔布斯在 2007 年发布第一代 iPhone 的中文字幕版本。",
+          "themes": [
+            "design"
+          ],
+          "scheduleBasisDate": "2007-01-09",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "原活动公开日",
+            "basisDate": "2007-01-09",
+            "sourceUrl": "https://www.apple.com/newsroom/2017/01/iphone-at-ten-the-revolution-continues/",
+            "versionPublishedDate": "2017-06-12",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Kx411Y7ay",
+            "originalDateVerified": true
+          },
+          "alternateVersions": [
+            {
+              "id": "collection-BV1sW411975a",
+              "title": "Steve Jobs introduces the original iPhone at Macworld SF (2007)",
+              "source": "B站 · 咬一口巧克力冰淇淋",
+              "duration": "1:39:32",
+              "durationSeconds": 5972,
+              "url": "https://www.bilibili.com/video/BV1sW411975a/",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1sW411975a&page=1&autoplay=0&danmaku=0",
+              "uploadedOn": "2018-08-20",
+              "parts": ""
+            }
+          ]
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

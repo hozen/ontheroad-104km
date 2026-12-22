@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-10-23",
+    "preparedAt": "2026-10-26",
+    "historicalBackfill": true,
+    "editorialBasis": "Retrospective selection of pre-existing programs; no claim of original publication on the edition date"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-10-23": {
+      "editionType": "discovery-radio",
+      "label": "FRIDAY",
+      "theme": "人为什么愿意聚在一起",
+      "primaryTheme": "从身边的社区，走到宇宙的尺度",
+      "discoveryTheme": "合唱、成长与纪录片里的普通人",
+      "primary": [
+        {
+          "id": "64d861b566b350256a24a29a",
+          "type": "podcast",
+          "title": "32 社区冰箱：从免费食物到公共生活 ｜ 城市罐头 × 明日之路",
+          "source": "城市罐头",
+          "creator": "城市罐头",
+          "category": "社区与生活",
+          "selection": "discovery",
+          "description": "从社区冰箱的实践出发，聊免费食物如何带来陌生人之间的联系，重新想象日常公共生活。",
+          "why": "从社区冰箱的实践出发，聊免费食物如何带来陌生人之间的联系，重新想象日常公共生活。",
+          "duration": "98:38",
+          "durationSeconds": 5918,
+          "originalPublishedAt": "2023-08-13T04:21:22.000Z",
+          "originalPublishedDate": "2023-08-13",
+          "recommendedDate": "2026-10-23",
+          "compiledAt": "2026-10-26",
+          "url": "https://www.xiaoyuzhoufm.com/episode/64d861b566b350256a24a29a",
+          "audio": "https://media.xyzcdn.net/5ec82424418a84a04628f7a9/lvjMxIfo_AoSrmfeDCntvnSSxfrh.m4a",
+          "directAudio": true,
+          "evaluationBasis": "Publisher description and metadata; not full-episode listening review"
+        },
+        {
+          "id": "697baa592fc7f49d09f2ce30",
+          "type": "podcast",
+          "title": "ChatPhD028 天体物理学: 仰望星空的人，还会为地面上的小事烦恼吗",
+          "source": "ChatPhD",
+          "creator": "ChatPhD",
+          "category": "科学家的生活",
+          "selection": "discovery",
+          "description": "天体物理研究者聊远方的宇宙和眼前的烦恼，试试用另一种时间尺度看这一周。",
+          "why": "天体物理研究者聊远方的宇宙和眼前的烦恼，试试用另一种时间尺度看这一周。",
+          "duration": "36:58",
+          "durationSeconds": 2218,
+          "originalPublishedAt": "2026-01-29T23:00:00.000Z",
+          "originalPublishedDate": "2026-01-30",
+          "recommendedDate": "2026-10-23",
+          "compiledAt": "2026-10-26",
+          "url": "https://www.xiaoyuzhoufm.com/episode/697baa592fc7f49d09f2ce30",
+          "audio": "https://media.xyzcdn.net/65144289378c196399c5cfe5/lqMl_kYrUwsNdXMxE1uRS122J1TF.m4a",
+          "directAudio": true,
+          "evaluationBasis": "Publisher description and metadata; not full-episode listening review"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "6882f2b4a12f9ff06aecda7a",
+          "type": "podcast",
+          "title": "46 风起前的蒲公英：在城市边缘的童年里歌唱",
+          "source": "城市罐头",
+          "creator": "城市罐头 / 唐韬 / 刘张铂泷",
+          "category": "纪录片与社会",
+          "selection": "discovery",
+          "description": "《风起前的蒲公英》两位导演聊孩子、合唱与拍摄，让音乐通向平常不容易看见的成长处境。",
+          "why": "《风起前的蒲公英》两位导演聊孩子、合唱与拍摄，让音乐通向平常不容易看见的成长处境。",
+          "duration": "88:03",
+          "durationSeconds": 5283,
+          "originalPublishedAt": "2025-07-25T03:00:25.160Z",
+          "originalPublishedDate": "2025-07-25",
+          "recommendedDate": "2026-10-23",
+          "compiledAt": "2026-10-26",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6882f2b4a12f9ff06aecda7a",
+          "audio": "https://media.xyzcdn.net/5ec82424418a84a04628f7a9/luP4BRlB_AhVIBpz0mwQIpTHMuG5.m4a",
+          "directAudio": true,
+          "evaluationBasis": "Publisher description and metadata; not full-episode listening review"
+        }
+      ],
+      "compiledAt": "2026-10-26",
+      "dateNote": "OCT 23"
+    }
+  }
+}

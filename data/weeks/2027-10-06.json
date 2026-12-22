@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-10-06",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-10-06": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 10月06日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1Bx41137A8",
+          "type": "video",
+          "title": "Steve Jobs 发布会",
+          "source": "B站 · WithEric",
+          "url": "https://www.bilibili.com/video/BV1Bx41137A8/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Bx41137A8&page=1&autoplay=0&danmaku=0",
+          "duration": "1:24:29",
+          "durationSeconds": 5069,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2017-10-06",
+          "recommendedDate": "2027-10-06",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "苹果发布会合集，从 Macintosh 到 iPhone、iPad 等产品。 回听依据：当前播放版本真实上线日 2017-10-06；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Bx41137A8"
+            }
+          ],
+          "playlist": [
+            {
+              "page": 1,
+              "title": "1984 Steve Jobs introduces Macintosh_标清_标清",
+              "duration": "1:24:29",
+              "durationSeconds": 5069,
+              "url": "https://www.bilibili.com/video/BV1Bx41137A8/?p=1",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Bx41137A8&page=1&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 2,
+              "title": "1984年苹果发布Macintosh 中文字幕_高清",
+              "duration": "32:33",
+              "durationSeconds": 1953,
+              "url": "https://www.bilibili.com/video/BV1Bx41137A8/?p=2",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Bx41137A8&page=2&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 3,
+              "title": "1998年iMacG3发布会 中文字幕_高清",
+              "duration": "10:59",
+              "durationSeconds": 659,
+              "url": "https://www.bilibili.com/video/BV1Bx41137A8/?p=3",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Bx41137A8&page=3&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 4,
+              "title": "1999年iBook与AirPort发布会_高清",
+              "duration": "21:20",
+              "durationSeconds": 1280,
+              "url": "https://www.bilibili.com/video/BV1Bx41137A8/?p=4",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Bx41137A8&page=4&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 5,
+              "title": "2000年乔布斯发布PowerMac G4 Cube台式电脑_高清",
+              "duration": "7:31",
+              "durationSeconds": 451,
+              "url": "https://www.bilibili.com/video/BV1Bx41137A8/?p=5",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Bx41137A8&page=5&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 6,
+              "title": "乔布斯发布iPod Steve Jobs 2001_高清",
+              "duration": "50:10",
+              "durationSeconds": 3010,
+              "url": "https://www.bilibili.com/video/BV1Bx41137A8/?p=6",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Bx41137A8&page=6&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 7,
+              "title": "2005年第一代iPod nano 发布会中文字幕_高清",
+              "duration": "8:46",
+              "durationSeconds": 526,
+              "url": "https://www.bilibili.com/video/BV1Bx41137A8/?p=7",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Bx41137A8&page=7&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 8,
+              "title": "2007 iPhone发布会中文字幕_高清_标清",
+              "duration": "1:19:19",
+              "durationSeconds": 4759,
+              "url": "https://www.bilibili.com/video/BV1Bx41137A8/?p=8",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Bx41137A8&page=8&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 9,
+              "title": "2008年MacBook Air发布 中文字幕_高清",
+              "duration": "20:13",
+              "durationSeconds": 1213,
+              "url": "https://www.bilibili.com/video/BV1Bx41137A8/?p=9",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Bx41137A8&page=9&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 10,
+              "title": "2010 iPad发布会_标清_标清",
+              "duration": "1:32:35",
+              "durationSeconds": 5555,
+              "url": "https://www.bilibili.com/video/BV1Bx41137A8/?p=10",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Bx41137A8&page=10&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 11,
+              "title": "2010 iPhone4发布会中文字幕_高清_标清",
+              "duration": "59:26",
+              "durationSeconds": 3566,
+              "url": "https://www.bilibili.com/video/BV1Bx41137A8/?p=11",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Bx41137A8&page=11&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 12,
+              "title": "MacWorld02 iMacG4发布 中文字幕_高清",
+              "duration": "22:59",
+              "durationSeconds": 1379,
+              "url": "https://www.bilibili.com/video/BV1Bx41137A8/?p=12",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Bx41137A8&page=12&autoplay=0&danmaku=0"
+            }
+          ],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "苹果发布会合集，从 Macintosh 到 iPhone、iPad 等产品。",
+          "themes": [
+            "design",
+            "companies"
+          ],
+          "scheduleBasisDate": "2017-10-06",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2017-10-06",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Bx41137A8",
+            "versionPublishedDate": "2017-10-06",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Bx41137A8",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

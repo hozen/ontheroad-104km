@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-06",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-06": {
+      "editionType": "discovery-radio",
+      "theme": "收藏回听",
+      "primaryTheme": "",
+      "primary": [
+        {
+          "id": "collection-BV1ca4y1Q7cs",
+          "type": "video",
+          "title": "OpenAI DevDay 主题演讲 by Sam Altman【中英完整版】",
+          "source": "B站 · Web3天空之城",
+          "url": "https://www.bilibili.com/video/BV1ca4y1Q7cs/",
+          "linkLabel": "在B站打开完整视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1ca4y1Q7cs&page=1&autoplay=0&danmaku=0",
+          "duration": "未核实",
+          "durationSeconds": 2736,
+          "category": "活动同月同日",
+          "selection": "known",
+          "originalPublishedDate": "2023-11-06",
+          "versionPublishedDate": "2023-11-07",
+          "recommendedDate": "2026-11-06",
+          "why": "",
+          "description": "未完整收听",
+          "links": [
+            {
+              "label": "活动日期出处 ↗",
+              "url": "https://openai.com/index/announcing-openai-devday/"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "活动同月同日"
+        },
+        {
+          "id": "collection-O5xkgJaDwg0",
+          "type": "video",
+          "title": "Li Lu Lecture at Columbia Business School 2006",
+          "source": "YouTube · The value investing channel",
+          "url": "https://www.youtube.com/watch?v=O5xkgJaDwg0",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/O5xkgJaDwg0?autoplay=0",
+          "duration": "未核实",
+          "category": "编辑安排",
+          "selection": "known",
+          "recommendedDate": "2026-11-06",
+          "why": "",
+          "description": "未完整收听",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排",
+          "originalPublishedDateNote": "日期未核实"
+        },
+        {
+          "id": "collection-KAoC8pErmb0",
+          "type": "video",
+          "title": "The Chinese Warren Buffett: Billionaire Investing Legend Li Lu w/ Clay Finck (TIP636)",
+          "source": "YouTube · The Investor’s Podcast",
+          "url": "https://www.youtube.com/watch?v=KAoC8pErmb0",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/KAoC8pErmb0?autoplay=0",
+          "duration": "未核实",
+          "category": "编辑安排",
+          "selection": "known",
+          "recommendedDate": "2026-11-06",
+          "why": "",
+          "description": "解说/摘要，非本人访谈 · 未完整收听",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排",
+          "originalPublishedDateNote": "日期未核实"
+        },
+        {
+          "id": "podcast-humanity-ai-empire-20261103",
+          "type": "podcast",
+          "title": "The AI Empire: Value, Power, and the Race for Compute",
+          "source": "Humanity Working · 英语",
+          "category": "技术与资本",
+          "selection": "discovery",
+          "duration": "42:05",
+          "durationSeconds": 2525,
+          "originalPublishedAt": "2026-11-03T19:00:00Z",
+          "audio": "https://www.buzzsprout.com/1716393/episodes/20067970-the-ai-empire-value-power-and-the-race-for-compute.mp3",
+          "directAudio": true,
+          "url": "https://www.buzzsprout.com/1716393/episodes/20067970-the-ai-empire-value-power-and-the-race-for-compute",
+          "linkLabel": "节目页 ↗",
+          "why": "AI 算力竞赛背后的投入、权力与回报：技术热潮如何变成一门生意？",
+          "originalPublishedDateNote": "2026-11-03 · 19:00 UTC"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-10-28"
+    }
+  }
+}

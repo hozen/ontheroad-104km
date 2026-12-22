@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-25",
+    "preparedAt": "2026-11-27"
+  },
+  "week": {
+    "label": "104km radio"
+  },
+  "days": {
+    "2026-11-25": {
+      "editionType": "discovery-radio",
+      "theme": "还剩下什么",
+      "primaryTheme": "把市场当成自然现象来研究的人，靠什么保证自己不会先出局？",
+      "discoveryTheme": "当“被需要”被突然拿走，一个人还剩下什么本事？",
+      "primary": [
+        {
+          "id": "6b03752e490afb36cfc9a73a",
+          "title": "E259｜机械神教与反人性策略：华尔街量化巨头的AI之路",
+          "source": "硅谷101",
+          "durationSeconds": 9043,
+          "originalPublishedAt": "2026-11-22T23:00:00.000Z",
+          "audio": "https://media.xyzcdn.net/5e5c52c9418a84a04625e6cc/llOAH4xxKXExXqsYllso5gLhyGV2.mp3",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6b03752e490afb36cfc9a73a",
+          "type": "podcast",
+          "category": "技术与资本",
+          "duration": "150:43",
+          "originalPublishedDate": "2026-11-22",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-25",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "XTX Markets 与 DRW 的研究者讲量化怎么在毫秒之间赚价差、为什么“肉身苦弱，机械飞升”，以及他们坚持的“保证活下去比赚钱更重要”这条纪律。",
+          "selection": "known"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "6b0595a601b0ab432eddcc1f",
+          "title": "没戏拍、被遗忘……一部戏拍出了影视人归零后的出路｜日剧《有人刚好提起我吗》",
+          "source": "一个电影美术",
+          "durationSeconds": 2853,
+          "originalPublishedAt": "2026-11-24T13:55:35.193Z",
+          "audio": "https://media.xyzcdn.net/662676183857d2ae997ee7fc/loIpbnpEFWW-nFftHFREEHDmJGtT.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6b0595a601b0ab432eddcc1f",
+          "type": "podcast",
+          "category": "影视与创作",
+          "duration": "47:33",
+          "originalPublishedDate": "2026-11-24",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-25",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "美术海日罕讲宫藤官九郎的日剧《有人刚好提起我吗》：疫情后99%的人忘了他，演了一辈子的人连字幕里都没有名字——当“被需要”被拿走，还剩下什么？",
+          "selection": "discovery"
+        }
+      ]
+    }
+  }
+}

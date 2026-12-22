@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-12-21",
+    "preparedAt": "2026-11-08"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-12-21": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 12月21日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "0827e88a-bf98-11ef-9b81-a347d67ab4f6",
+          "type": "podcast",
+          "title": "493- Eventing",
+          "source": "InvestED Podcast · 英语",
+          "category": "历史节目回听",
+          "durationSeconds": 2416,
+          "duration": "40:16",
+          "originalPublishedDate": "2024-12-21",
+          "originalPublishedAt": "2024-12-21T13:26:58+00:00",
+          "dateBasis": "节目 RSS 发布时间（北京时间）同月同日回听",
+          "audio": "https://traffic.megaphone.fm/INVESTED2326149439.mp3?updated=1734787921",
+          "directAudio": true,
+          "url": "https://podcasts.apple.com/us/podcast/eventing/id1008452319?i=1000681229822",
+          "linkLabel": "原节目 ↗",
+          "why": "Phil 和 Danielle Town 讨论持有的公司发生事件时如何思考。",
+          "recommendedDate": "2026-12-21",
+          "movedFromDate": "2024-12-21",
+          "scheduleBasisDate": "2024-12-21",
+          "description": "原节目发布于 2024-12-21T13:26:58+00:00；从原日历 2024-12-21 迁入 2026-12-21 对应月日回听，原始音源及历史档案保留。"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

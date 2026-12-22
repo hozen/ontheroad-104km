@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-03-20",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-03-20": {
+      "editionType": "discovery-radio",
+      "theme": "收藏回听 · 03月20日",
+      "primaryTheme": "研究站收藏迁入 · 原视频与完整分集",
+      "primary": [
+        {
+          "id": "collection-BV1Cm4y1r76v",
+          "type": "video",
+          "title": "投资的智慧（李录2015年北大价值投资课演讲，芒挌传人的肺腑之言。）",
+          "source": "B站 · 老孙话投资聊养老",
+          "url": "https://www.bilibili.com/video/BV1Cm4y1r76v/",
+          "linkLabel": "在B站打开完整视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Cm4y1r76v&page=1&autoplay=0&danmaku=0",
+          "duration": "34:40",
+          "durationSeconds": 2080,
+          "category": "收藏回听 · 所收藏版本上传同日",
+          "selection": "known",
+          "originalPublishedDate": "2023-03-20",
+          "versionPublishedDate": "2023-03-20",
+          "recommendedDate": "2027-03-20",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "收藏迁入于 2026-10-28。保留原视频版本；没有完成全片收听。 2015 演讲的转述或配音版本，本人原声身份未确认。 原活动月日尚未确认；按此版本上传月日回听，不代表历史事件发生日。",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "所收藏版本上传同日"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-10-28"
+    }
+  }
+}

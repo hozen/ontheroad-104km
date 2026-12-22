@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-01",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-01": {
+      "editionType": "discovery-radio",
+      "theme": "收藏回听 · 11月01日",
+      "primaryTheme": "设计与日常",
+      "primary": [
+        {
+          "id": "collection-GKTrU3w4NVI",
+          "type": "video",
+          "title": "Steve Jobs talks about “simplicity in design”, IDCA, 1983",
+          "source": "YouTube · Steve Jobs Archive",
+          "url": "https://www.youtube.com/watch?v=GKTrU3w4NVI",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/GKTrU3w4NVI?autoplay=0",
+          "category": "设计与日常",
+          "selection": "known",
+          "recommendedDate": "2026-11-01",
+          "why": "乔布斯谈苹果如何把电脑做得更简单、好用，同时成为值得珍藏的设计品。",
+          "links": [],
+          "playlist": [],
+          "originalPublishedDateNote": "1983-06-15（现场） · 2025-03-06（视频发布）"
+        },
+        {
+          "id": "collection-Y-f1VtYU9nI",
+          "type": "video",
+          "title": "Apple Spent Millions Designing Boxes You’ll Throw Away",
+          "source": "YouTube · Edward Sturm",
+          "url": "https://www.youtube.com/watch?v=Y-f1VtYU9nI",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/Y-f1VtYU9nI?autoplay=0",
+          "category": "设计与日常",
+          "selection": "known",
+          "recommendedDate": "2026-11-01",
+          "why": "",
+          "links": [],
+          "playlist": []
+        },
+        {
+          "id": "podcast-tim-ferriss-seth-godin-20181101",
+          "type": "podcast",
+          "title": "#343: Seth Godin on How to Say “No,” Market Like a Professional, and Win at Life",
+          "source": "The Tim Ferriss Show · 英语",
+          "category": "营销与创意",
+          "selection": "discovery",
+          "duration": "1:44:00",
+          "durationSeconds": 6240,
+          "originalPublishedDate": "2018-11-01",
+          "originalPublishedAt": "2018-11-01",
+          "audio": "https://rss.art19.com/episodes/f90ab568-0eb2-4724-8b22-3d08685cf062.mp3",
+          "directAudio": true,
+          "url": "https://podcasts.apple.com/nz/podcast/343-seth-godin-on-how-to-say-no-market-like-a/id863897795?i=1000423013324",
+          "linkLabel": "Apple Podcasts 原节目 ↗",
+          "why": "11 月 1 日发布。Seth Godin 谈如何设边界、选择项目与找到最小可行受众。",
+          "links": [
+            {
+              "label": "Tim Ferriss 节目页与文字稿 ↗",
+              "url": "https://tim.blog/2018/11/05/the-tim-ferriss-show-transcripts-seth-godin/"
+            }
+          ],
+          "dateBasis": "原始节目发布日期"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-10-28"
+    }
+  }
+}

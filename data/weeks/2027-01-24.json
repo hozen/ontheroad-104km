@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-01-24",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-01-24": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 01月24日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1nW411B7BA",
+          "type": "video",
+          "title": "1984年乔布斯向世界展示第一台Mac【中字】",
+          "source": "B站 · indourt",
+          "url": "https://www.bilibili.com/video/BV1nW411B7BA/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1nW411B7BA&page=1&autoplay=0&danmaku=0",
+          "duration": "4:48",
+          "durationSeconds": 288,
+          "category": "收藏回听 · 原活动公开日",
+          "selection": "known",
+          "originalPublishedDate": "1984-01-24",
+          "versionPublishedDate": "2018-01-03",
+          "recommendedDate": "2027-01-24",
+          "why": "同一场节目在收藏里有 2 个上传版本，这里只排最完整的一份（4:48）；其余版本折叠在卡片下方，随时可以换。",
+          "description": "乔布斯于 1984 年展示 Macintosh 的片段。 回听依据：原活动公开日 1984-01-24；当前播放版本上线 2018-01-03。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "活动日期出处 ↗",
+              "url": "https://computerhistory.org/apple-timeline/"
+            },
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://computerhistory.org/apple-timeline/"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "原活动公开日",
+          "introduction": "乔布斯于 1984 年展示 Macintosh 的片段。",
+          "themes": [
+            "design"
+          ],
+          "scheduleBasisDate": "1984-01-24",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "原活动公开日",
+            "basisDate": "1984-01-24",
+            "sourceUrl": "https://computerhistory.org/apple-timeline/",
+            "versionPublishedDate": "2018-01-03",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nW411B7BA",
+            "originalDateVerified": true
+          },
+          "alternateVersions": [
+            {
+              "id": "collection-BV14t411h776",
+              "title": "【原始录像】Steve Jobs 1984年麦金托什(Macintosh)电脑发布会",
+              "source": "B站 · RealityCreator",
+              "duration": "5:11",
+              "durationSeconds": 311,
+              "url": "https://www.bilibili.com/video/BV14t411h776/",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV14t411h776&page=1&autoplay=0&danmaku=0",
+              "uploadedOn": "2019-01-16",
+              "parts": ""
+            }
+          ]
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

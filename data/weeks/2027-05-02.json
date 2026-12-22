@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-05-02",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-05-02": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 05月02日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1PmRjBoEG9",
+          "type": "video",
+          "title": "巴菲特1999年太阳谷演讲：判断未来最重要的三个因素",
+          "source": "B站 · 厚雪长坡的漫步者",
+          "url": "https://www.bilibili.com/video/BV1PmRjBoEG9/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1PmRjBoEG9&page=1&autoplay=0&danmaku=0",
+          "duration": "27:35",
+          "durationSeconds": 1655,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2026-05-02",
+          "recommendedDate": "2027-05-02",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "中文语音节目，围绕巴菲特 1999 年太阳谷演讲及判断未来。 回听依据：当前播放版本真实上线日 2026-05-02；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PmRjBoEG9"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "中文语音节目，围绕巴菲特 1999 年太阳谷演讲及判断未来。",
+          "themes": [
+            "investing"
+          ],
+          "scheduleBasisDate": "2026-05-02",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2026-05-02",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PmRjBoEG9",
+            "versionPublishedDate": "2026-05-02",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PmRjBoEG9",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        },
+        {
+          "id": "collection-BV1y5EY62EhU",
+          "type": "video",
+          "title": "2026伯克希尔股东大会（上半场）",
+          "source": "YouTube · CNBC Television",
+          "url": "https://www.youtube.com/watch?v=4VwLwtiuxVQ",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/4VwLwtiuxVQ?autoplay=0",
+          "duration": "2:25:24",
+          "durationSeconds": 8724,
+          "category": "收藏回听 · 原大会直播日",
+          "selection": "known",
+          "originalPublishedDate": "2026-05-02",
+          "versionPublishedDate": "2026-05-02",
+          "recommendedDate": "2027-05-02",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "按旧站索引恢复标题，改连 CNBC 发布的 2026 年伯克希尔股东大会完整上午场。英文原声，YouTube 播放需当前网络可访问。 回听依据：原大会直播日 2026-05-02；当前播放版本上线 2026-05-02。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "CNBC 官方大会归档 ↗",
+              "url": "https://buffett.cnbc.com/2026-berkshire-hathaway-annual-meeting/"
+            },
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://buffett.cnbc.com/2026-berkshire-hathaway-annual-meeting/"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "已更新对应播放源",
+          "dateBasis": "原大会直播日",
+          "introduction": "按旧站索引恢复标题，改连 CNBC 发布的 2026 年伯克希尔股东大会完整上午场。英文原声，YouTube 播放需当前网络可访问。",
+          "repairStatus": "resolved",
+          "verifiedAt": "2026-11-08",
+          "playbackTitle": "Berkshire’s 2026 annual shareholder meeting: Watch the full morning session",
+          "themes": [
+            "investing",
+            "companies"
+          ],
+          "scheduleBasisDate": "2026-05-02",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "原大会直播日",
+            "basisDate": "2026-05-02",
+            "sourceUrl": "https://buffett.cnbc.com/2026-berkshire-hathaway-annual-meeting/",
+            "versionPublishedDate": "2026-05-02",
+            "versionSourceUrl": "https://www.youtube.com/watch?v=4VwLwtiuxVQ",
+            "originalDateVerified": true
+          }
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

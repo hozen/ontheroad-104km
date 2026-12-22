@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-06-04",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-06-04": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 06月04日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1wU4y1j7PG",
+          "type": "video",
+          "title": "乔布斯1997年演讲",
+          "source": "B站 · lodding",
+          "url": "https://www.bilibili.com/video/BV1wU4y1j7PG/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1wU4y1j7PG&page=1&autoplay=0&danmaku=0",
+          "duration": "38:57",
+          "durationSeconds": 2337,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2021-06-04",
+          "recommendedDate": "2027-06-04",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "合集收录 1997 年 Macworld 和 WWDC 的乔布斯演讲。 回听依据：当前播放版本真实上线日 2021-06-04；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wU4y1j7PG"
+            }
+          ],
+          "playlist": [
+            {
+              "page": 1,
+              "title": "Apple.MacWorld,1997.(Steve.Jobs)",
+              "duration": "38:57",
+              "durationSeconds": 2337,
+              "url": "https://www.bilibili.com/video/BV1wU4y1j7PG/?p=1",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1wU4y1j7PG&page=1&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 2,
+              "title": "Apple.WWDC,1997.Keynote.Address",
+              "duration": "1:11:10",
+              "durationSeconds": 4270,
+              "url": "https://www.bilibili.com/video/BV1wU4y1j7PG/?p=2",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1wU4y1j7PG&page=2&autoplay=0&danmaku=0"
+            }
+          ],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "合集收录 1997 年 Macworld 和 WWDC 的乔布斯演讲。",
+          "themes": [
+            "business"
+          ],
+          "scheduleBasisDate": "2021-06-04",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2021-06-04",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wU4y1j7PG",
+            "versionPublishedDate": "2021-06-04",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wU4y1j7PG",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

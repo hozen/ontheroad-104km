@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-10-31",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-10-31": {
+      "editionType": "discovery-radio",
+      "theme": "收藏回听 · 10月31日",
+      "primaryTheme": "研究站收藏迁入 · 原视频与完整分集",
+      "primary": [
+        {
+          "id": "collection-xrhNIU-BLZw",
+          "type": "video",
+          "title": "Apple's Design Philosophy",
+          "source": "YouTube · Think Multiply",
+          "url": "https://www.youtube.com/watch?v=xrhNIU-BLZw",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/xrhNIU-BLZw?autoplay=0",
+          "duration": "原站显示为准（未核实）",
+          "category": "收藏回听 · 编辑安排",
+          "selection": "known",
+          "recommendedDate": "2026-10-31",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "收藏迁入于 2026-10-28。保留原视频版本；没有完成全片收听。 活动日与上传日尚未确认，本日为编辑安排，不作为“历史上的今天”。",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排",
+          "originalPublishedDateNote": "日期未核实"
+        },
+        {
+          "id": "collection-zOlRWg_iyWY",
+          "type": "video",
+          "title": "Steve Jobs • Calligraphy & Macintosh Computers",
+          "source": "YouTube · Coach Brock",
+          "url": "https://www.youtube.com/watch?v=zOlRWg_iyWY",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/zOlRWg_iyWY?autoplay=0",
+          "duration": "原站显示为准（未核实）",
+          "category": "收藏回听 · 编辑安排",
+          "selection": "known",
+          "recommendedDate": "2026-10-31",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "收藏迁入于 2026-10-28。保留原视频版本；没有完成全片收听。 活动日与上传日尚未确认，本日为编辑安排，不作为“历史上的今天”。",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排",
+          "originalPublishedDateNote": "日期未核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-10-28"
+    }
+  }
+}

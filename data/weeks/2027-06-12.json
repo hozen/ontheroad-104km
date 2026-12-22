@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-06-12",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-06-12": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 06月12日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1wv411j7Ux",
+          "type": "video",
+          "title": "乔布斯2005年斯坦福大学毕业演讲（高清，中英文字幕）",
+          "source": "B站 · 静笃书院",
+          "url": "https://www.bilibili.com/video/BV1wv411j7Ux/?p=1",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1wv411j7Ux&page=1&autoplay=0&danmaku=0",
+          "duration": "14:25",
+          "durationSeconds": 865,
+          "category": "收藏回听 · 原活动公开日",
+          "selection": "known",
+          "originalPublishedDate": "2005-06-12",
+          "versionPublishedDate": "2021-04-29",
+          "recommendedDate": "2027-06-12",
+          "why": "同一场节目在收藏里有 2 个上传版本，这里只排最完整的一份（14:25）；其余版本折叠在卡片下方，随时可以换。",
+          "description": "乔布斯在斯坦福毕业典礼分享人生经历与选择。 回听依据：原活动公开日 2005-06-12；当前播放版本上线 2021-04-29。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "活动日期出处 ↗",
+              "url": "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+            },
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "已校正研究主题并合并重复收藏",
+          "dateBasis": "原活动公开日",
+          "introduction": "乔布斯在斯坦福毕业典礼分享人生经历与选择。",
+          "playbackTitle": "乔布斯2005年斯坦福大学毕业演讲（高清，中英文字幕）",
+          "repairStatus": "resolved",
+          "verifiedAt": "2026-11-08",
+          "themes": [
+            "life"
+          ],
+          "scheduleBasisDate": "2005-06-12",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "原活动公开日",
+            "basisDate": "2005-06-12",
+            "sourceUrl": "https://news.stanford.edu/stories/2005/06/steve-jobs-2005-graduates-stay-hungry-stay-foolish",
+            "versionPublishedDate": "2021-04-29",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wv411j7Ux",
+            "originalDateVerified": true
+          },
+          "alternateVersions": [
+            {
+              "id": "collection-BV1T2YLeYE3g",
+              "title": "【油管5000w播放】乔布斯在斯坦福大学毕业典礼上的演讲！",
+              "source": "B站 · TED口语官方",
+              "duration": "14:25",
+              "durationSeconds": 865,
+              "url": "https://www.bilibili.com/video/BV1T2YLeYE3g/",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1T2YLeYE3g&page=1&autoplay=0&danmaku=0",
+              "uploadedOn": "2024-08-10",
+              "parts": ""
+            }
+          ]
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

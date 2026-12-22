@@ -1,0 +1,442 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-01-20",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-01-20": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 01月20日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1uYwLeWExF",
+          "type": "video",
+          "title": "巴菲特1994~2024年股东大会",
+          "source": "B站 · 大唐炼金师",
+          "url": "https://www.bilibili.com/video/BV1uYwLeWExF/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=1&autoplay=0&danmaku=0",
+          "duration": "17:35",
+          "durationSeconds": 1055,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2025-01-20",
+          "recommendedDate": "2027-01-20",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "伯克希尔股东大会合集，分集包括历年上午和下午场次。 回听依据：当前播放版本真实上线日 2025-01-20；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1uYwLeWExF"
+            }
+          ],
+          "playlist": [
+            {
+              "page": 1,
+              "title": "1994大会精华版",
+              "duration": "17:35",
+              "durationSeconds": 1055,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=1",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=1&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 2,
+              "title": "1995年 上午场",
+              "duration": "2:23:33",
+              "durationSeconds": 8613,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=2",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=2&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 3,
+              "title": "1995年 下午场",
+              "duration": "2:18:30",
+              "durationSeconds": 8310,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=3",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=3&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 4,
+              "title": "1996年 上午场",
+              "duration": "2:35:01",
+              "durationSeconds": 9301,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=4",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=4&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 5,
+              "title": "1996年 下午场",
+              "duration": "2:26:23",
+              "durationSeconds": 8783,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=5",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=5&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 6,
+              "title": "1997年 上午场",
+              "duration": "2:29:31",
+              "durationSeconds": 8971,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=6",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=6&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 7,
+              "title": "1997年 下午场",
+              "duration": "2:49:50",
+              "durationSeconds": 10190,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=7",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=7&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 8,
+              "title": "1998年 上午场",
+              "duration": "2:32:21",
+              "durationSeconds": 9141,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=8",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=8&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 9,
+              "title": "1998年 下午场",
+              "duration": "2:53:07",
+              "durationSeconds": 10387,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=9",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=9&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 10,
+              "title": "1999年 上午场",
+              "duration": "2:34:03",
+              "durationSeconds": 9243,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=10",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=10&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 11,
+              "title": "1999年 下午场",
+              "duration": "2:41:35",
+              "durationSeconds": 9695,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=11",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=11&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 12,
+              "title": "2000年 上午场",
+              "duration": "2:18:18",
+              "durationSeconds": 8298,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=12",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=12&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 13,
+              "title": "2000年 下午场",
+              "duration": "2:34:34",
+              "durationSeconds": 9274,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=13",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=13&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 14,
+              "title": "2001年 上午场",
+              "duration": "2:24:02",
+              "durationSeconds": 8642,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=14",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=14&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 15,
+              "title": "2001年 下午场",
+              "duration": "2:42:48",
+              "durationSeconds": 9768,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=15",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=15&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 16,
+              "title": "2002年 上午场",
+              "duration": "2:34:11",
+              "durationSeconds": 9251,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=16",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=16&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 17,
+              "title": "2002年 下午场",
+              "duration": "2:42:14",
+              "durationSeconds": 9734,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=17",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=17&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 18,
+              "title": "2003年 上午场",
+              "duration": "2:35:17",
+              "durationSeconds": 9317,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=18",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=18&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 19,
+              "title": "2003年 下午场",
+              "duration": "2:40:19",
+              "durationSeconds": 9619,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=19",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=19&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 20,
+              "title": "2004年 上午场",
+              "duration": "2:33:14",
+              "durationSeconds": 9194,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=20",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=20&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 21,
+              "title": "2004年 下午场",
+              "duration": "2:31:48",
+              "durationSeconds": 9108,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=21",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=21&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 22,
+              "title": "2005年 上午场",
+              "duration": "2:28:46",
+              "durationSeconds": 8926,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=22",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=22&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 23,
+              "title": "2005年 下午场",
+              "duration": "2:14:50",
+              "durationSeconds": 8090,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=23",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=23&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 24,
+              "title": "2006年 上午场",
+              "duration": "2:31:14",
+              "durationSeconds": 9074,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=24",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=24&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 25,
+              "title": "2006年 下午场",
+              "duration": "2:13:41",
+              "durationSeconds": 8021,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=25",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=25&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 26,
+              "title": "2007年 上午场",
+              "duration": "2:35:13",
+              "durationSeconds": 9313,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=26",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=26&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 27,
+              "title": "2007年 下午场",
+              "duration": "2:50:05",
+              "durationSeconds": 10205,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=27",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=27&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 28,
+              "title": "2008年 上午场",
+              "duration": "2:29:44",
+              "durationSeconds": 8984,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=28",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=28&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 29,
+              "title": "2008年 下午场",
+              "duration": "2:10:13",
+              "durationSeconds": 7813,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=29",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=29&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 30,
+              "title": "2009年 上半场",
+              "duration": "2:40:55",
+              "durationSeconds": 9655,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=30",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=30&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 31,
+              "title": "2009年 下午场",
+              "duration": "1:54:05",
+              "durationSeconds": 6845,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=31",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=31&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 32,
+              "title": "2010年 上午场",
+              "duration": "2:32:43",
+              "durationSeconds": 9163,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=32",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=32&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 33,
+              "title": "2010年 下午场",
+              "duration": "2:32:42",
+              "durationSeconds": 9162,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=33",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=33&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 34,
+              "title": "2011年 上午场",
+              "duration": "2:34:38",
+              "durationSeconds": 9278,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=34",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=34&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 35,
+              "title": "2011年 下午场",
+              "duration": "3:03:50",
+              "durationSeconds": 11030,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=35",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=35&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 36,
+              "title": "2012年 上午场",
+              "duration": "2:33:55",
+              "durationSeconds": 9235,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=36",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=36&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 37,
+              "title": "2012年 下午场",
+              "duration": "2:36:04",
+              "durationSeconds": 9364,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=37",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=37&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 38,
+              "title": "2013年 上午场",
+              "duration": "2:38:59",
+              "durationSeconds": 9539,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=38",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=38&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 39,
+              "title": "2013年 下午场",
+              "duration": "2:30:54",
+              "durationSeconds": 9054,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=39",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=39&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 40,
+              "title": "2014年 上午场",
+              "duration": "2:40:24",
+              "durationSeconds": 9624,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=40",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=40&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 41,
+              "title": "2014年 下午场",
+              "duration": "2:50:05",
+              "durationSeconds": 10205,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=41",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=41&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 42,
+              "title": "2015年 上午场",
+              "duration": "2:36:41",
+              "durationSeconds": 9401,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=42",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=42&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 43,
+              "title": "2015年 下午场",
+              "duration": "2:30:37",
+              "durationSeconds": 9037,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=43",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=43&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 44,
+              "title": "2016年 上午场",
+              "duration": "2:26:58",
+              "durationSeconds": 8818,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=44",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=44&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 45,
+              "title": "2016年 下午场",
+              "duration": "2:56:27",
+              "durationSeconds": 10587,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=45",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=45&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 46,
+              "title": "2017年 上午场",
+              "duration": "3:03:57",
+              "durationSeconds": 11037,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=46",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=46&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 47,
+              "title": "2017年 下午场",
+              "duration": "2:49:41",
+              "durationSeconds": 10181,
+              "url": "https://www.bilibili.com/video/BV1uYwLeWExF/?p=47",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uYwLeWExF&page=47&autoplay=0&danmaku=0"
+            }
+          ],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "伯克希尔股东大会合集，分集包括历年上午和下午场次。",
+          "themes": [
+            "investing",
+            "companies"
+          ],
+          "scheduleBasisDate": "2025-01-20",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2025-01-20",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1uYwLeWExF",
+            "versionPublishedDate": "2025-01-20",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1uYwLeWExF",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

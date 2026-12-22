@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-11-06",
+    "preparedAt": "2026-11-08"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-11-06": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 11月06日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1ca4y1Q7cs",
+          "type": "video",
+          "title": "OpenAI DevDay 主题演讲 by Sam Altman【中英完整版】",
+          "source": "B站 · Web3天空之城",
+          "url": "https://www.bilibili.com/video/BV1ca4y1Q7cs/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1ca4y1Q7cs&page=1&autoplay=0&danmaku=0",
+          "duration": "45:36",
+          "durationSeconds": 2736,
+          "category": "收藏回听 · 原活动公开日",
+          "selection": "known",
+          "originalPublishedDate": "2023-11-06",
+          "versionPublishedDate": "2023-11-07",
+          "recommendedDate": "2027-11-06",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "Sam Altman 在 OpenAI 首届开发者大会上介绍面向开发者的产品与工具。 回听依据：原活动公开日 2023-11-06；当前播放版本上线 2023-11-07。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "活动日期出处 ↗",
+              "url": "https://openai.com/index/announcing-openai-devday/"
+            },
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://openai.com/index/announcing-openai-devday/"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "原活动公开日",
+          "introduction": "Sam Altman 在 OpenAI 首届开发者大会上介绍面向开发者的产品与工具。",
+          "themes": [
+            "business",
+            "design"
+          ],
+          "scheduleBasisDate": "2023-11-06",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "原活动公开日",
+            "basisDate": "2023-11-06",
+            "sourceUrl": "https://openai.com/index/announcing-openai-devday/",
+            "versionPublishedDate": "2023-11-07",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ca4y1Q7cs",
+            "originalDateVerified": true
+          }
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

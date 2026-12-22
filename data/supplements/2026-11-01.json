@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-01",
+    "preparedAt": "2026-11-05"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-01": {
+      "editionType": "discovery-radio",
+      "theme": "本周补充节目",
+      "primaryTheme": "商业与科技",
+      "primary": [
+        {
+          "id": "allin-whoop-will-ahmed-20261029",
+          "type": "podcast",
+          "title": "WHOOP CEO, Will Ahmed: 50B Hours of Health Data, a 4 Million Member Data Moat, & the FDA Fight",
+          "source": "All-In · 英语",
+          "category": "商业与科技",
+          "selection": "discovery",
+          "duration": "56:00",
+          "durationSeconds": 3360,
+          "originalPublishedDate": "2026-10-29",
+          "url": "https://podcasts.apple.com/gb/podcast/whoop-ceo-will-ahmed-50b-hours-of-health-data-a/id1502871393?i=1000798784337",
+          "linkLabel": "Apple Podcasts 原节目 ↗",
+          "why": "WHOOP 创办人 Will Ahmed 谈订阅模式、海量健康数据、AI 健康教练，以及可穿戴设备与 FDA 的分歧。",
+          "dateBasis": "原始节目发布日期"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": []
+    }
+  }
+}

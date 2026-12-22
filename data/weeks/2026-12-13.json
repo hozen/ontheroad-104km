@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-12-13",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-12-13": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 12月13日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1GHm9BRE8M",
+          "type": "video",
+          "title": "[创业指导] 创业前你必须知道的事：Paul Graham 给你未来的孩子们的建议",
+          "source": "B站 · DC公开课-DarkChunk",
+          "url": "https://www.bilibili.com/video/BV1GHm9BRE8M/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1GHm9BRE8M&page=1&autoplay=0&danmaku=0",
+          "duration": "48:08",
+          "durationSeconds": 2888,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2025-12-13",
+          "recommendedDate": "2026-12-13",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "Paul Graham 讨论创业前需要了解的事情，以及创业中违背直觉的地方。 回听依据：当前播放版本真实上线日 2025-12-13；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GHm9BRE8M"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "Paul Graham 讨论创业前需要了解的事情，以及创业中违背直觉的地方。",
+          "themes": [
+            "business"
+          ],
+          "scheduleBasisDate": "2025-12-13",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2025-12-13",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GHm9BRE8M",
+            "versionPublishedDate": "2025-12-13",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GHm9BRE8M",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        },
+        {
+          "id": "collection-BV1yvBMYvEgq",
+          "type": "video",
+          "title": "中国“巴菲特”李录，深刻讲解价值投资，最精彩访谈！",
+          "source": "B站 · 复利财经理财科普",
+          "url": "https://www.bilibili.com/video/BV1yvBMYvEgq/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1yvBMYvEgq&page=1&autoplay=0&danmaku=0",
+          "duration": "45:20",
+          "durationSeconds": 2720,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2024-12-13",
+          "recommendedDate": "2026-12-13",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "李录谈价值投资的访谈版本。 回听依据：当前播放版本真实上线日 2024-12-13；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yvBMYvEgq"
+            }
+          ],
+          "playlist": [
+            {
+              "page": 1,
+              "title": "李录，深刻讲解价值投资",
+              "duration": "45:20",
+              "durationSeconds": 2720,
+              "url": "https://www.bilibili.com/video/BV1yvBMYvEgq/?p=1",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1yvBMYvEgq&page=1&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 2,
+              "title": "股票投资必备，省手续费技巧！",
+              "duration": "1:08",
+              "durationSeconds": 68,
+              "url": "https://www.bilibili.com/video/BV1yvBMYvEgq/?p=2",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1yvBMYvEgq&page=2&autoplay=0&danmaku=0"
+            }
+          ],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "李录谈价值投资的访谈版本。",
+          "themes": [
+            "investing"
+          ],
+          "scheduleBasisDate": "2024-12-13",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2024-12-13",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yvBMYvEgq",
+            "versionPublishedDate": "2024-12-13",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yvBMYvEgq",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-10-02",
+    "preparedAt": "2026-10-27",
+    "historicalBackfill": true,
+    "editorialBasis": "Retrospective holiday listening; later releases explicitly marked"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-10-02": {
+      "editionType": "discovery-radio",
+      "theme": "持有一家企业之前，先理解它",
+      "label": "2026-10-02",
+      "date": "2026-10-02",
+      "primaryTheme": "经营与工程：怎样识别能兑现承诺的组织？",
+      "discoveryTheme": "",
+      "primary": [
+        {
+          "id": "bili-BV1c9SSBPE7W",
+          "type": "video",
+          "title": "李录与比亚迪：23 年的持有，靠什么穿越周期？",
+          "source": "比亚迪对谈 · B站公开转载／学习路上一同进步",
+          "url": "https://www.bilibili.com/video/BV1c9SSBPE7W/",
+          "durationSeconds": 3487,
+          "duration": "58:07",
+          "originalPublishedDate": "2026-04-05",
+          "category": "本人原声 · 视频访谈",
+          "selection": "known",
+          "why": "先听他如何判断企业与经营者，再问：价格大跌时，什么证据会真正改变判断？",
+          "description": "4 月 3 日对谈的公开上下集，中文原声。上集 26:32，下集 31:35；合计 58:07。转载标题虽写“完整版”，简介另指完整节目，因此此处按公开节选标注。",
+          "linkLabel": "在 B 站看上集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1c9SSBPE7W&page=1&autoplay=0&danmaku=0",
+          "links": [
+            {
+              "label": "下集 · 31:35 ↗",
+              "url": "https://www.bilibili.com/video/BV1c9SSBPE7W/?p=2"
+            }
+          ]
+        }
+      ],
+      "discoveryPrograms": [],
+      "compiledAt": "2026-10-27",
+      "provenanceNote": "十一假期专题补编 · 每天一部，按自己的节奏回听。选用假期前已公开的原声资料。"
+    }
+  }
+}

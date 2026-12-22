@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-09-01",
+    "preparedAt": "2026-11-07"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-09-01": {
+      "editionType": "discovery-radio",
+      "theme": "播客资料补录 · 2026年11月7日整理",
+      "primaryTheme": "按节目发表日期归档，并非当日推荐",
+      "primary": [
+        {
+          "id": "987a3d0c-a547-11f1-907d-e7244a2569a6",
+          "type": "podcast",
+          "title": "Sarah Guo - Funding the Frontier - [Invest Like the Best, EP.489]",
+          "source": "Invest Like the Best with Patrick O'Shaughnessy · 英语",
+          "category": "播客资料补录",
+          "durationSeconds": 3586,
+          "duration": "59:46",
+          "originalPublishedDate": "2026-09-01",
+          "originalPublishedAt": "2026-09-01T08:00:00+00:00",
+          "dateBasis": "节目 RSS 发布时间，按北京时间归档；2026-11-07 整理",
+          "audio": "https://traffic.megaphone.fm/CLS7890997457.mp3",
+          "directAudio": true,
+          "url": "https://colossus.com/episode/no-priors-just-conviction/",
+          "linkLabel": "原节目 ↗",
+          "why": "Sarah Guo 讨论人工智能与风险投资。 按首次发布日期归档，2026年11月7日整理。"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": []
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-27",
+    "preparedAt": "2026-11-27"
+  },
+  "week": {
+    "label": "104km radio"
+  },
+  "days": {
+    "2026-11-27": {
+      "editionType": "discovery-radio",
+      "theme": "出发的人",
+      "primaryTheme": "一场几十人的长跑，怎么变成城市、品牌和普通人一起参与的大生意？",
+      "discoveryTheme": "去日本学手艺的人，出发前和回来后各想通了什么？",
+      "primary": [
+        {
+          "id": "6b05be2f01b0ab432eddeff4",
+          "title": "No.228 🏃🏻 马拉松：跑步大时代",
+          "source": "半拿铁 | 商业沉浮录",
+          "durationSeconds": 9586,
+          "originalPublishedAt": "2026-11-25T12:00:00.000Z",
+          "audio": "https://media.xyzcdn.net/62382c1103bea1ebfffa1c00/lrwfR0haJ7GTtjQoOMpJEFFth0GN.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6b05be2f01b0ab432eddeff4",
+          "type": "podcast",
+          "category": "商业史",
+          "duration": "159:46",
+          "originalPublishedDate": "2026-11-25",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-27",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "从有人坐汽车冲线、有人吃到闹肚子的早期马拉松讲到佳明的阵痛与转型、中国大众马拉松的十年：一场小比赛怎么长成一场大生意。",
+          "selection": "known"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "6b0802c0640854f0e6077be3",
+          "title": "第22期｜日本艺术求学之旅，我都遇到了哪些奇葩事儿？",
+          "source": "学术酿造",
+          "durationSeconds": 4581,
+          "originalPublishedAt": "2026-11-26T10:30:17.054Z",
+          "audio": "https://media.xyzcdn.net/69e2f9a78bd876a48e254a4a/ltdN658J-mA7MmbxYtFq20ZLZ_MB.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6b0802c0640854f0e6077be3",
+          "type": "podcast",
+          "category": "艺术与跨文化",
+          "duration": "76:21",
+          "originalPublishedDate": "2026-11-26",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-27",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "油画出身的王艺卓因为动漫与游戏去了日本，一住就是五年：语言学校、考学时遇到的人，还有一群平均六十岁、退休后重新走进画室的同学。",
+          "selection": "discovery"
+        }
+      ]
+    }
+  }
+}

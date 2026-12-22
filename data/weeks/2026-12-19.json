@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-12-19",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-12-19": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 12月19日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1KLqoBFE2z",
+          "type": "video",
+          "title": "巴菲特1999年在太阳谷的演讲（中文语音）",
+          "source": "B站 · 夏日不可冰语",
+          "url": "https://www.bilibili.com/video/BV1KLqoBFE2z/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1KLqoBFE2z&page=1&autoplay=0&danmaku=0",
+          "duration": "11:00",
+          "durationSeconds": 660,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2025-12-19",
+          "recommendedDate": "2026-12-19",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "巴菲特 1999 年太阳谷演讲的中文语音版本。 回听依据：当前播放版本真实上线日 2025-12-19；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KLqoBFE2z"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "巴菲特 1999 年太阳谷演讲的中文语音版本。",
+          "themes": [
+            "investing"
+          ],
+          "scheduleBasisDate": "2025-12-19",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2025-12-19",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KLqoBFE2z",
+            "versionPublishedDate": "2025-12-19",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KLqoBFE2z",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        },
+        {
+          "id": "collection-BV1jhqRB3E3H",
+          "type": "video",
+          "title": "股神巴菲特军师芒格：标普500名义上包含500家公司，实则由少数科技巨头主导。由于指数按市值加权，苹果、微软等7家公司，形成“标普7”现象。所谓“分散”形同虚设",
+          "source": "B站 · 亮亮滚雪球",
+          "url": "https://www.bilibili.com/video/BV1jhqRB3E3H/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jhqRB3E3H&page=1&autoplay=0&danmaku=0",
+          "duration": "3:29",
+          "durationSeconds": 209,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2025-12-19",
+          "recommendedDate": "2026-12-19",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "围绕标普 500 市值加权及科技股集中度的评论。 回听依据：当前播放版本真实上线日 2025-12-19；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jhqRB3E3H"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "围绕标普 500 市值加权及科技股集中度的评论。",
+          "themes": [
+            "investing"
+          ],
+          "scheduleBasisDate": "2025-12-19",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2025-12-19",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jhqRB3E3H",
+            "versionPublishedDate": "2025-12-19",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jhqRB3E3H",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

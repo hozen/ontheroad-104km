@@ -1,0 +1,7 @@
+_site/
+__pycache__/
+*.py[cod]
+.env*
+*.sqlite*
+*.db
+.browser-test/

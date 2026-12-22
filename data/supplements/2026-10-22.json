@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-10-22",
+    "preparedAt": "2026-10-26",
+    "historicalBackfill": true,
+    "editorialBasis": "Retrospective selection of pre-existing programs; no claim of original publication on the edition date"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-10-22": {
+      "editionType": "discovery-radio",
+      "label": "THURSDAY",
+      "theme": "给别人空间，也给关系时间",
+      "primaryTheme": "经营体验，也给人决定的空间",
+      "discoveryTheme": "创作不是一个人的独奏",
+      "primary": [
+        {
+          "id": "6aa7e79e492687f6aad9cdd1",
+          "type": "podcast",
+          "title": "Vol.64 好管理是「放大而非吞噬」主体性——下属为什么越管越像工具人？",
+          "source": "管理指北",
+          "creator": "盏盏 / 茂南",
+          "category": "管理与协作",
+          "selection": "known",
+          "description": "从管理者与下属的两种疲惫出发，讨论怎样给人决定空间，又保留清楚的责任边界。",
+          "why": "从管理者与下属的两种疲惫出发，讨论怎样给人决定空间，又保留清楚的责任边界。",
+          "duration": "29:04",
+          "durationSeconds": 1744,
+          "originalPublishedAt": "2026-09-14T12:29:39.274Z",
+          "originalPublishedDate": "2026-09-14",
+          "recommendedDate": "2026-10-22",
+          "compiledAt": "2026-10-26",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6aa7e79e492687f6aad9cdd1",
+          "audio": "https://media.xyzcdn.net/6582ab14bf3589e8940934fa/lkqRpDe7NeqSrWCGgL4Qo9mimUvZ.m4a",
+          "directAudio": true,
+          "evaluationBasis": "Publisher description and metadata; not full-episode listening review"
+        },
+        {
+          "id": "682d54c9457b22ce0dc2ecf0",
+          "type": "podcast",
+          "title": "No.151 ☕️ 星巴克：卖空间为什么是门值钱生意？",
+          "source": "半拿铁 | 商业沉浮录",
+          "creator": "刘飞 / 潇磊",
+          "category": "商业与文化",
+          "selection": "known",
+          "description": "沿舒尔茨的经历看星巴克如何经营空间与体验；这是一段商业史讲述，不是管理层访谈。",
+          "why": "沿舒尔茨的经历看星巴克如何经营空间与体验；这是一段商业史讲述，不是管理层访谈。",
+          "duration": "145:35",
+          "durationSeconds": 8735,
+          "originalPublishedAt": "2025-05-21T12:00:00.000Z",
+          "originalPublishedDate": "2025-05-21",
+          "recommendedDate": "2026-10-22",
+          "compiledAt": "2026-10-26",
+          "url": "https://www.xiaoyuzhoufm.com/episode/682d54c9457b22ce0dc2ecf0",
+          "audio": "https://media.xyzcdn.net/62382c1103bea1ebfffa1c00/ltkmskWefG4BqZZ_qfIMkrssxyy9.m4a",
+          "directAudio": true,
+          "evaluationBasis": "Publisher description and metadata; not full-episode listening review"
+        },
+        {
+          "id": "flightcast:01M53CGQ1FY66A1WPVXBRD1ZKG",
+          "type": "podcast",
+          "title": "President Zelenskyy: Peace Is A Huge Compromise, The Horrific Atrocities Of Russian War Crimes!",
+          "source": "The Diary Of A CEO with Steven Bartlett · 英语",
+          "category": "播客资料补录",
+          "durationSeconds": 6617,
+          "duration": "110:17",
+          "originalPublishedDate": "2026-10-22",
+          "originalPublishedAt": "2026-10-22T05:00:00+00:00",
+          "dateBasis": "节目 RSS 发布时间，按北京时间归档；2026-11-07 整理",
+          "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M53CGQ1FY66A1WPVXBRD1ZKG.mp3",
+          "directAudio": true,
+          "url": "https://podcasts.apple.com/us/podcast/president-zelenskyy-peace-is-a-huge-compromise/id1291423644?i=1000797565900&uo=4",
+          "linkLabel": "原节目 ↗",
+          "why": "乌克兰总统泽连斯基讨论战争与和平；节目呈现受访者观点。 按首次发布日期归档，2026年11月7日整理。"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "6a132d2f8b5c94538ea50d39",
+          "type": "podcast",
+          "title": "对话陈建骐：「歌手」音乐总监和「金曲奖」评审，哪个更烫手？",
+          "source": "入木一分",
+          "creator": "入木一分 / 陈建骐",
+          "category": "音乐制作",
+          "selection": "known",
+          "description": "陈建骐讲音乐总监与评审的实际取舍：判断一首歌和帮助别人把歌做好，为什么是两回事？",
+          "why": "陈建骐讲音乐总监与评审的实际取舍：判断一首歌和帮助别人把歌做好，为什么是两回事？",
+          "duration": "48:52",
+          "durationSeconds": 2932,
+          "originalPublishedAt": "2026-05-25T10:30:00.000Z",
+          "originalPublishedDate": "2026-05-25",
+          "recommendedDate": "2026-10-22",
+          "compiledAt": "2026-10-26",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6a132d2f8b5c94538ea50d39",
+          "audio": "https://media.xyzcdn.net/69e30e2bba0b250ecedf203e/lk6FWYyOTnHBRgo0E5lHMEtk-T5_.m4a",
+          "directAudio": true,
+          "evaluationBasis": "Publisher description and metadata; not full-episode listening review"
+        },
+        {
+          "id": "686349adbef90978ecbf3f43",
+          "type": "podcast",
+          "title": "01 当一个人把小时候的爱好，变为了终身事业…｜对话天文学家孙萌",
+          "source": "雪狮｜教育的100种可能性",
+          "creator": "雪狮 / 孙萌",
+          "category": "成长与科学",
+          "selection": "known",
+          "description": "天文学家孙萌回看小时候的爱好如何长成职业，给尚未确定方向的人一个具体的人生样本。",
+          "why": "天文学家孙萌回看小时候的爱好如何长成职业，给尚未确定方向的人一个具体的人生样本。",
+          "duration": "33:00",
+          "durationSeconds": 1980,
+          "originalPublishedAt": "2025-07-01T02:37:51.144Z",
+          "originalPublishedDate": "2025-07-01",
+          "recommendedDate": "2026-10-22",
+          "compiledAt": "2026-10-26",
+          "url": "https://www.xiaoyuzhoufm.com/episode/686349adbef90978ecbf3f43",
+          "audio": "https://media.xyzcdn.net/6852780fef2c9c24b8d2da0a/lj_QD6MKsHFausWJnf1SBAWWajxD.m4a",
+          "directAudio": true,
+          "evaluationBasis": "Publisher description and metadata; not full-episode listening review"
+        }
+      ],
+      "compiledAt": "2026-10-26",
+      "dateNote": "OCT 22"
+    }
+  }
+}

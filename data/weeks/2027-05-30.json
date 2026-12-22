@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-05-30",
+    "preparedAt": "2026-11-08"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-05-30": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 05月30日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1Ga4y1H7fZ",
+          "type": "video",
+          "title": "主题01 · 格雷厄姆-多德式的超级投资者 — 李录研究",
+          "source": "B站 · 月笙慢慢说",
+          "url": "https://www.bilibili.com/video/BV1JETYerEw4/?p=1",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1JETYerEw4&page=1&autoplay=0&danmaku=0",
+          "duration": "31:04",
+          "durationSeconds": 1864,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2024-05-30",
+          "recommendedDate": "2027-05-30",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "《格雷厄姆-多德式的超级投资者》演讲文字的中文讲读版本（31:04），含配乐；不是 1984 年现场原声录像。 回听依据：当前播放版本真实上线日 2024-05-30；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JETYerEw4"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "已更新对应播放源",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "《格雷厄姆-多德式的超级投资者》演讲文字的中文讲读版本（31:04），含配乐；不是 1984 年现场原声录像。",
+          "repairStatus": "resolved",
+          "verifiedAt": "2026-11-08",
+          "playbackTitle": "股神巴菲特最经典的演讲：30分钟看懂价值投资！",
+          "themes": [
+            "investing"
+          ],
+          "scheduleBasisDate": "2024-05-30",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2024-05-30",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JETYerEw4",
+            "versionPublishedDate": "2024-05-30",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JETYerEw4",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

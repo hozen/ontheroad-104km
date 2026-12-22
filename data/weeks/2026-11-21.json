@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-21",
+    "preparedAt": "2026-11-13"
+  },
+  "week": {
+    "label": "104km radio"
+  },
+  "days": {
+    "2026-11-21": {
+      "editionType": "discovery-radio",
+      "theme": "在当地做功课",
+      "primaryTheme": "订菜的人怎样和农户一起承担一季收成的风险？",
+      "discoveryTheme": "把女书做成电脑字体，怎么保住原来倾斜的字形？",
+      "primary": [
+        {
+          "id": "6ab4c731e742e36efcbab9ea",
+          "title": "老潘对话石嫣：普通人还能吃到一口好饭吗？",
+          "source": "老潘遇见未来100人",
+          "durationSeconds": 3969,
+          "originalPublishedAt": "2026-09-24T07:05:33.071Z",
+          "audio": "https://media.xyzcdn.net/696cdf52182f2daa4a0c410d/lixLhZ87iXSixkSMvWHHnxhEpife.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6ab4c731e742e36efcbab9ea",
+          "type": "podcast",
+          "category": "农业经营",
+          "duration": "66:09",
+          "originalPublishedDate": "2026-09-24",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-21",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "石嫣回顾在美国农场做了半年实习，回国后尝试社区支持农业，讲种植者与订菜的家庭如何分担一季收成的风险。",
+          "selection": "known"
+        },
+        {
+          "id": "83f8f9fa-87fd-11ee-8e43-f7d5c0679b97",
+          "type": "podcast",
+          "title": "微软 CEO 纳德拉谈 OpenAI 换帅风波",
+          "source": "On with Kara Swisher · Vox Media",
+          "category": "历史上的今天 · 英文原声",
+          "durationSeconds": 1682,
+          "duration": "28:02",
+          "originalPublishedAt": "2023-11-21T01:51:00Z",
+          "originalPublishedDate": "2023-11-21",
+          "publicationTimezone": "UTC",
+          "recommendedDate": "2026-11-21",
+          "scheduleBasisDate": "2023-11-21",
+          "dateBasis": "RSS 首发（UTC）",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP7313882604.mp3?updated=1700531782",
+          "audioFeedUrl": "https://feeds.megaphone.fm/VMP1684715893",
+          "directAudio": true,
+          "url": "https://nymag.com/intelligencer/2023/11/on-with-kara-swisher-satya-nadella-on-hiring-sam-altman.html",
+          "linkLabel": "打开原节目 ↗",
+          "why": "卡拉·斯威舍追问纳德拉：微软何时得知奥特曼被解职？这笔投资换来了哪些技术权利，又留下了哪些依赖？",
+          "publicationEvidence": {
+            "sourceUrl": "https://feeds.megaphone.fm/VMP1684715893",
+            "rssDurationSeconds": 1694,
+            "audioDurationBasis": "站内播放器当前音源"
+          },
+          "selection": "anniversary"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "68492bdf1c45a63232a16a49",
+          "title": "10 女书字体：跨学科、数字化，女性之间的隐秘文字如何登上国际舞台",
+          "source": "设计客",
+          "durationSeconds": 4592,
+          "originalPublishedAt": "2025-06-11T16:00:00.000Z",
+          "audio": "https://media.xyzcdn.net/6675743bc75701acdeaea0f2/ljJe9le8NUo_iGagFH--90jte4wy.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/68492bdf1c45a63232a16a49",
+          "type": "podcast",
+          "category": "字体与文化",
+          "duration": "76:32",
+          "originalPublishedDate": "2025-06-12",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-21",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "女书开源字体的两位主创从湖南江永的田野调查讲起，解释怎么在电脑字框里保住字形的斜度，又避免相邻笔画相撞。",
+          "selection": "discovery"
+        }
+      ]
+    }
+  }
+}

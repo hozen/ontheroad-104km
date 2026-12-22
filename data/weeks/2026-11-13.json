@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-13",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-13": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 11月13日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1MP4y1m7z4",
+          "type": "video",
+          "title": "苹果库克供应链策略，都是代工老板血泪历程！",
+          "source": "B站 · bili_473749101",
+          "url": "https://www.bilibili.com/video/BV1MP4y1m7z4/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1MP4y1m7z4&page=1&autoplay=0&danmaku=0",
+          "duration": "3:35",
+          "durationSeconds": 215,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2022-11-13",
+          "recommendedDate": "2026-11-13",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "评论视频，讨论库克时期苹果的供应链策略及代工厂商的处境。 回听依据：当前播放版本真实上线日 2022-11-13；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MP4y1m7z4"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "评论视频，讨论库克时期苹果的供应链策略及代工厂商的处境。",
+          "themes": [
+            "business",
+            "companies"
+          ],
+          "scheduleBasisDate": "2022-11-13",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2022-11-13",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MP4y1m7z4",
+            "versionPublishedDate": "2022-11-13",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MP4y1m7z4",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        },
+        {
+          "id": "collection-BV11LUTYdECj",
+          "type": "video",
+          "title": "乔布斯归来 | 1997年回归苹果 MacWorld演讲完整版",
+          "source": "B站 · Web3天空之城",
+          "url": "https://www.bilibili.com/video/BV11LUTYdECj/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV11LUTYdECj&page=1&autoplay=0&danmaku=0",
+          "duration": "33:09",
+          "durationSeconds": 1989,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2024-11-13",
+          "recommendedDate": "2026-11-13",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "乔布斯重返苹果后在 1997 年 Macworld 的演讲。 回听依据：当前播放版本真实上线日 2024-11-13；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV11LUTYdECj"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "乔布斯重返苹果后在 1997 年 Macworld 的演讲。",
+          "themes": [
+            "business"
+          ],
+          "scheduleBasisDate": "2024-11-13",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2024-11-13",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11LUTYdECj",
+            "versionPublishedDate": "2024-11-13",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11LUTYdECj",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-04-13",
+    "preparedAt": "2026-11-08"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-04-13": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 04月13日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-LWikhUVneYI",
+          "type": "video",
+          "title": "Li Lu On 2021 Investing, Value, China & More  - CBS Interview Summary",
+          "source": "YouTube · Value Investing with Sven Carlin, Ph.D.",
+          "url": "https://www.youtube.com/watch?v=LWikhUVneYI",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/LWikhUVneYI?autoplay=0",
+          "duration": "原站显示为准（未核实）",
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2021-04-13",
+          "recommendedDate": "2027-04-13",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "对李录 2021 年关于投资、价值与中国访谈的总结。 回听依据：当前播放版本真实上线日 2021-04-13；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://www.youtube.com/watch?v=LWikhUVneYI"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "对李录 2021 年关于投资、价值与中国访谈的总结。",
+          "themes": [
+            "investing"
+          ],
+          "scheduleBasisDate": "2021-04-13",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2021-04-13",
+            "sourceUrl": "https://www.youtube.com/watch?v=LWikhUVneYI",
+            "versionPublishedDate": "2021-04-13",
+            "versionSourceUrl": "https://www.youtube.com/watch?v=LWikhUVneYI",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

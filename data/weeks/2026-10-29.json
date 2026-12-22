@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-10-29",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-10-29": {
+      "editionType": "discovery-radio",
+      "theme": "舞台之外，路怎样走出来",
+      "primaryTheme": "热闹的演出与前沿的工作，背后怎样运转？",
+      "discoveryTheme": "作品和风景，都可以换一种目光",
+      "primary": [
+        {
+          "id": "6a2a4a1ddbccffcfa9c735af",
+          "type": "podcast",
+          "title": "谁定的演唱会价格？我们的门票钱去哪了？",
+          "source": "入木一分",
+          "creator": "Summer",
+          "category": "演出经营",
+          "selection": "known",
+          "description": "一张演唱会门票如何拆成场馆、制作、艺人和营销成本？听从业者把热闹的舞台还原成经营选择。",
+          "why": "一张演唱会门票如何拆成场馆、制作、艺人和营销成本？听从业者把热闹的舞台还原成经营选择。",
+          "duration": "52:50",
+          "durationSeconds": 3170,
+          "originalPublishedAt": "2026-06-11T11:31:29.432Z",
+          "originalPublishedDate": "2026-06-11",
+          "recommendedDate": "2026-10-29",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6a2a4a1ddbccffcfa9c735af",
+          "audio": "https://media.xyzcdn.net/69e30e2bba0b250ecedf203e/lgpBPf7YRqgDYDm2VRiVEMQ7E8a8.m4a",
+          "directAudio": true,
+          "verified": true,
+          "loginRequired": false
+        },
+        {
+          "id": "68da5c4e522b40626cd56127",
+          "type": "podcast",
+          "title": "02 小米00后算法工程师，高薪的快乐与烦恼｜对话具身智能算法工程师杨东晓",
+          "source": "雪狮｜教育的100种可能性",
+          "creator": "杨东晓 / 雪狮",
+          "category": "工程师的成长",
+          "selection": "known",
+          "description": "从机械专业走到机器人算法岗位：哪些课堂外的经历，真正进入了日后的工作？",
+          "why": "从机械专业走到机器人算法岗位：哪些课堂外的经历，真正进入了日后的工作？",
+          "duration": "21:08",
+          "durationSeconds": 1268,
+          "originalPublishedAt": "2025-09-29T10:36:27.151Z",
+          "originalPublishedDate": "2025-09-29",
+          "recommendedDate": "2026-10-29",
+          "url": "https://www.xiaoyuzhoufm.com/episode/68da5c4e522b40626cd56127",
+          "audio": "https://media.xyzcdn.net/6852780fef2c9c24b8d2da0a/lqH5rKm4mFb15EkYckR7ieXcIPxI.m4a",
+          "directAudio": true,
+          "verified": true,
+          "loginRequired": false
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "6a68ba22b581962ce2bcef62",
+          "type": "podcast",
+          "title": "EP04 ：从新星作者到职业编辑，日本漫画有多卷",
+          "source": "理想缓存",
+          "creator": "葵菇菇",
+          "category": "漫画创作",
+          "selection": "known",
+          "description": "从获得新人赏到成为编辑，她如何判断一位作者的长处，又如何让反馈变成持续创作的能力？",
+          "why": "从获得新人赏到成为编辑，她如何判断一位作者的长处，又如何让反馈变成持续创作的能力？",
+          "duration": "1:37:24",
+          "durationSeconds": 5844,
+          "originalPublishedAt": "2026-07-30T02:00:00.000Z",
+          "originalPublishedDate": "2026-07-30",
+          "recommendedDate": "2026-10-29",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6a68ba22b581962ce2bcef62",
+          "audio": "https://media.xyzcdn.net/68a6b8417f0b066cfce5b24a/lpb0V3fF1Yuhow-4ZabzRcW3HekK.m4a",
+          "directAudio": true,
+          "verified": true,
+          "loginRequired": false
+        },
+        {
+          "id": "662f676ff3ee6d4f8a8ce9fc",
+          "type": "podcast",
+          "title": "雪山之书：“愿每个走在自己路上的灵魂都步伐坚定”",
+          "source": "無处对谈",
+          "creator": "K / T",
+          "category": "山地与文化",
+          "selection": "discovery",
+          "description": "同一座雪山，为什么会有圣地与景区两种名字？从登山者和转山者的不同目光，重新理解风景。",
+          "why": "同一座雪山，为什么会有圣地与景区两种名字？从登山者和转山者的不同目光，重新理解风景。",
+          "duration": "40:25",
+          "durationSeconds": 2425,
+          "originalPublishedAt": "2024-04-29T09:25:02.289Z",
+          "originalPublishedDate": "2024-04-29",
+          "recommendedDate": "2026-10-29",
+          "url": "https://www.xiaoyuzhoufm.com/episode/662f676ff3ee6d4f8a8ce9fc",
+          "audio": "https://media.xyzcdn.net/luYGDNJ-IAlpkt3XYVvwX5aKJask.m4a",
+          "directAudio": true,
+          "verified": true,
+          "loginRequired": false
+        }
+      ]
+    }
+  }
+}

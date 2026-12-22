@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-04",
+    "preparedAt": "2026-11-05"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-04": {
+      "editionType": "discovery-radio",
+      "theme": "本周补充节目",
+      "primaryTheme": "商业与科技",
+      "primary": [
+        {
+          "id": "allin-anthropic-s1-20261030",
+          "type": "podcast",
+          "title": "Anthropic S-1 Shocker, Greatest Business Ever? Google Market Wipeout, Midterm Predictions",
+          "source": "All-In · 英语",
+          "category": "商业与科技",
+          "selection": "discovery",
+          "duration": "1:26:00",
+          "durationSeconds": 5160,
+          "originalPublishedDate": "2026-10-30",
+          "url": "https://podcasts.apple.com/us/podcast/anthropic-s-1-shocker-greatest-business-ever-googles/id1502871393?i=1000798972086",
+          "linkLabel": "Apple Podcasts 原节目 ↗",
+          "why": "四位主持人拆解 Anthropic 上市文件、AI 商业模式与安全争论，并讨论 Google 市值回落及美国中期选举。",
+          "dateBasis": "原始节目发布日期"
+        },
+        {
+          "id": "49530156-d7dc-11f1-b21c-fbd5cb900e1d",
+          "type": "podcast",
+          "title": "Martin Casado on Frontier Model Economics, AI's Slowdown, and the Cursor Deal - [Invest Like the Best, EP.498]",
+          "source": "Invest Like the Best with Patrick O'Shaughnessy · 英语",
+          "category": "播客资料补录",
+          "durationSeconds": 3913,
+          "duration": "65:13",
+          "originalPublishedDate": "2026-11-04",
+          "originalPublishedAt": "2026-11-04T09:00:00+00:00",
+          "dateBasis": "节目 RSS 发布时间，按北京时间归档；2026-11-07 整理",
+          "audio": "https://traffic.megaphone.fm/CLS7412616378.mp3",
+          "directAudio": true,
+          "url": "https://colossus.com/episode/the-productive-investor/",
+          "linkLabel": "原节目 ↗",
+          "why": "Martin Casado 讨论前沿模型、软件经济与风险投资。 按首次发布日期归档，2026年11月7日整理。"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": []
+    }
+  }
+}

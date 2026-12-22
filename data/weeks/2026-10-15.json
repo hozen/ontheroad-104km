@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-10-15",
+    "preparedAt": "2026-10-27",
+    "anniversaryOf": "1998-10-15",
+    "anniversaryDateBasis": "Event local date"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-10-15": {
+      "editionType": "discovery-radio",
+      "theme": "历史上的今天 · 收藏回听",
+      "primaryTheme": "重听当年的现场，找一个今天仍值得追问的问题",
+      "primary": [
+        {
+          "id": "anniversary-1998-10-15-BV1uv411t7ao-p1",
+          "type": "video",
+          "title": "历史上的今天 · 巴菲特：如果能买下同学未来收入的 10%，你选谁？",
+          "source": "佛罗里达大学演讲与问答 · 英语原声／中文字幕",
+          "url": "https://www.bilibili.com/video/BV1uv411t7ao/",
+          "linkLabel": "观看字幕原声版 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uv411t7ao&page=1&autoplay=0&danmaku=0",
+          "duration": "1:22:26",
+          "durationSeconds": 4946,
+          "category": "历史上的今天 · 1998-10-15",
+          "selection": "known",
+          "why": "从选择同学谈起，听巴菲特怎样把品格、习惯与判断力连到一起，再带回对企业的思考。",
+          "description": "来自李录 Research 收藏的 1998 年佛罗里达大学演讲与问答。按活动当地日期 10 月 15 日回听；本条为 82 分钟字幕版本，2020 年 12 月 28 日上传。",
+          "links": [
+            {
+              "label": "活动日期出处（基金股东报告）↗",
+              "url": "https://www.sec.gov/Archives/edgar/data/1160363/000111183013000266/fp0006858_ncsrs.htm"
+            }
+          ],
+          "recommendedDate": "2026-10-15",
+          "originalPublishedDateNote": "1998-10-15（活动当地日期；字幕版日期见说明）"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "compiledAt": "2026-10-27",
+      "provenanceNote": "1998-10-15 的现场，按同月同日补入 2026-10-15。"
+    }
+  }
+}

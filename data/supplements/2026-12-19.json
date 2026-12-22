@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-12-19",
+    "preparedAt": "2026-11-28"
+  },
+  "week": {
+    "label": "104km radio"
+  },
+  "days": {
+    "2026-12-19": {
+      "editionType": "discovery-radio",
+      "theme": "周末加餐：三个半小时的历史，和一句关于组织的提醒",
+      "primaryTheme": "把早期中国放回同时代横向比较里看：制度与技术的差别，比想象中小",
+      "discoveryTheme": "Nadella 讲怎么造出让人敢讲真话的组织文化",
+      "primary": [
+        {
+          "id": "collection-BV1UY411F7tA",
+          "type": "video",
+          "title": "【直播回放】三联·新知大会 第四季第四场 比较视野下的早期中国 | 李零、李峰、李新伟、戴向明、许宏",
+          "source": "B站 · 生活读书新知三联书店",
+          "url": "https://www.bilibili.com/video/BV1UY411F7tA/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1UY411F7tA&page=1&autoplay=0&danmaku=0",
+          "duration": "3:42:37",
+          "durationSeconds": 13357,
+          "category": "收藏回听 · 编辑安排",
+          "selection": "known",
+          "originalPublishedDate": "2022-05-21",
+          "recommendedDate": "2026-12-19",
+          "why": "三联·新知大会第四季第四场「比较视野下的早期中国」直播回放：李零、李峰、李新伟、戴向明、许宏五人同台，三个半小时不剪，适合周末慢慢听。",
+          "description": "三联·新知大会关于早期中国的直播回放，多位学者参与讨论。 本日为周末加餐的编辑安排，不作为“历史上的今天”；保留原视频版本，未完整收听。",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "主办方标注的原直播日"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "collection-6tyCydR30pg",
+          "type": "video",
+          "title": "Microsoft CEO Satya Nadella on creating a culture that fosters ideas",
+          "source": "YouTube · CBS Mornings",
+          "url": "https://www.youtube.com/watch?v=6tyCydR30pg",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/6tyCydR30pg?autoplay=0",
+          "duration": "原站显示为准（未核实）",
+          "category": "收藏回听 · 编辑安排",
+          "selection": "known",
+          "recommendedDate": "2026-12-19",
+          "why": "Microsoft CEO Satya Nadella on creating a culture that fosters ideas：产品之外，Microsoft 真正在改的东西是文化。",
+          "description": "微软 CEO Satya Nadella 谈如何营造鼓励想法的企业文化。 活动日与上传日尚未确认。本日为周末加餐的编辑安排，不作为“历史上的今天”；保留原视频版本，未完整收听。",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排",
+          "originalPublishedDateNote": "日期未核实"
+        }
+      ]
+    }
+  }
+}

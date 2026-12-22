@@ -1,0 +1,209 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-07-01",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-07-01": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 07月01日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1kw4m1e7gd",
+          "type": "video",
+          "title": "Y Combinator《创业|Startup School Winter 2020》中英字幕",
+          "source": "B站 · GPT中英字幕课程资源",
+          "url": "https://www.bilibili.com/video/BV1kw4m1e7gd/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kw4m1e7gd&page=1&autoplay=0&danmaku=0",
+          "duration": "21:14",
+          "durationSeconds": 1274,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2024-07-01",
+          "recommendedDate": "2027-07-01",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "YC 创业课程合集，涵盖创业想法评估、最小可行产品、用户访谈、定价与融资等主题。 回听依据：当前播放版本真实上线日 2024-07-01；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kw4m1e7gd"
+            }
+          ],
+          "playlist": [
+            {
+              "page": 1,
+              "title": "[01]Startup School W2020 Orientation.zh_en",
+              "duration": "21:14",
+              "durationSeconds": 1274,
+              "url": "https://www.bilibili.com/video/BV1kw4m1e7gd/?p=1",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kw4m1e7gd&page=1&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 2,
+              "title": "[02]Kevin Hale - How to Evaluate Startup Ideas.zh_en",
+              "duration": "26:38",
+              "durationSeconds": 1598,
+              "url": "https://www.bilibili.com/video/BV1kw4m1e7gd/?p=2",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kw4m1e7gd&page=2&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 3,
+              "title": "[03]Michael Seibel - How to Plan an MVP.zh_en",
+              "duration": "13:51",
+              "durationSeconds": 831,
+              "url": "https://www.bilibili.com/video/BV1kw4m1e7gd/?p=3",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kw4m1e7gd&page=3&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 4,
+              "title": "[04]Eric Migicovsky - How to Talk to Users.zh_en",
+              "duration": "31:37",
+              "durationSeconds": 1897,
+              "url": "https://www.bilibili.com/video/BV1kw4m1e7gd/?p=4",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kw4m1e7gd&page=4&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 5,
+              "title": "[05]Kat Mañalac - How to Launch (Again and Again).zh_en",
+              "duration": "19:51",
+              "durationSeconds": 1191,
+              "url": "https://www.bilibili.com/video/BV1kw4m1e7gd/?p=5",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kw4m1e7gd&page=5&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 6,
+              "title": "[06]Kevin Hale - Startup Pricing 101.zh_en",
+              "duration": "19:33",
+              "durationSeconds": 1173,
+              "url": "https://www.bilibili.com/video/BV1kw4m1e7gd/?p=6",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kw4m1e7gd&page=6&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 7,
+              "title": "[07]Adora Cheung - How to Set KPIs and Goals.zh_en",
+              "duration": "23:31",
+              "durationSeconds": 1411,
+              "url": "https://www.bilibili.com/video/BV1kw4m1e7gd/?p=7",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kw4m1e7gd&page=7&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 8,
+              "title": "[08]Gustaf Alströmer - Growth for Startups.zh_en",
+              "duration": "38:51",
+              "durationSeconds": 2331,
+              "url": "https://www.bilibili.com/video/BV1kw4m1e7gd/?p=8",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kw4m1e7gd&page=8&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 9,
+              "title": "[09]Kevin Hale - How to Improve Conversion Rates.zh_en",
+              "duration": "18:57",
+              "durationSeconds": 1137,
+              "url": "https://www.bilibili.com/video/BV1kw4m1e7gd/?p=9",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kw4m1e7gd&page=9&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 10,
+              "title": "[10]Jared Friedman - Advice for Hard-tech and Biotech Founders.zh_en",
+              "duration": "24:34",
+              "durationSeconds": 1474,
+              "url": "https://www.bilibili.com/video/BV1kw4m1e7gd/?p=10",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kw4m1e7gd&page=10&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 11,
+              "title": "[11]Kirsty Nathoo - Managing Startup Finances.zh_en",
+              "duration": "29:00",
+              "durationSeconds": 1740,
+              "url": "https://www.bilibili.com/video/BV1kw4m1e7gd/?p=11",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kw4m1e7gd&page=11&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 12,
+              "title": "[12]Carolynn Levy - Modern Startup Funding.zh_en",
+              "duration": "28:46",
+              "durationSeconds": 1726,
+              "url": "https://www.bilibili.com/video/BV1kw4m1e7gd/?p=12",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kw4m1e7gd&page=12&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 13,
+              "title": "[13]Kevin Hale - How to Work Together.zh_en",
+              "duration": "27:48",
+              "durationSeconds": 1668,
+              "url": "https://www.bilibili.com/video/BV1kw4m1e7gd/?p=13",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kw4m1e7gd&page=13&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 14,
+              "title": "[14]Adora Cheung - How to Prioritize Your Time.zh_en",
+              "duration": "16:33",
+              "durationSeconds": 993,
+              "url": "https://www.bilibili.com/video/BV1kw4m1e7gd/?p=14",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kw4m1e7gd&page=14&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 15,
+              "title": "[15]Dalton Caldwell - All About Pivoting.zh_en",
+              "duration": "27:55",
+              "durationSeconds": 1675,
+              "url": "https://www.bilibili.com/video/BV1kw4m1e7gd/?p=15",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kw4m1e7gd&page=15&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 16,
+              "title": "[16]Kevin Hale - How to Pitch Your Startup.zh_en",
+              "duration": "27:47",
+              "durationSeconds": 1667,
+              "url": "https://www.bilibili.com/video/BV1kw4m1e7gd/?p=16",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kw4m1e7gd&page=16&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 17,
+              "title": "[17]Tim Brady - Building Culture.zh_en",
+              "duration": "18:02",
+              "durationSeconds": 1082,
+              "url": "https://www.bilibili.com/video/BV1kw4m1e7gd/?p=17",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kw4m1e7gd&page=17&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 18,
+              "title": "[18]Geoff Ralston - Parting Advice.zh_en",
+              "duration": "15:24",
+              "durationSeconds": 924,
+              "url": "https://www.bilibili.com/video/BV1kw4m1e7gd/?p=18",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kw4m1e7gd&page=18&autoplay=0&danmaku=0"
+            }
+          ],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "YC 创业课程合集，涵盖创业想法评估、最小可行产品、用户访谈、定价与融资等主题。",
+          "themes": [
+            "business"
+          ],
+          "scheduleBasisDate": "2024-07-01",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2024-07-01",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kw4m1e7gd",
+            "versionPublishedDate": "2024-07-01",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kw4m1e7gd",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

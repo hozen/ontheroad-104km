@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-07-25",
+    "preparedAt": "2026-11-08"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-07-25": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 07月25日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV15J411z7s8",
+          "type": "video",
+          "title": "如何评估你的Idea是个好的创业想法 - Kevin Hale@YC",
+          "source": "B站 · MuggleDao",
+          "url": "https://www.bilibili.com/video/BV15J411z7s8/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV15J411z7s8&page=1&autoplay=0&danmaku=0",
+          "duration": "26:38",
+          "durationSeconds": 1598,
+          "category": "收藏回听 · 原发布者首发日",
+          "selection": "known",
+          "originalPublishedDate": "2019-07-25",
+          "versionPublishedDate": "2019-12-01",
+          "recommendedDate": "2027-07-25",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "YC 合伙人 Kevin Hale 讲解如何评估一个创业想法。 回听依据：原发布者首发日 2019-07-25；当前播放版本上线 2019-12-01。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://www.youtube.com/watch?v=DOtCl5PU8F0"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "原发布者首发日",
+          "introduction": "YC 合伙人 Kevin Hale 讲解如何评估一个创业想法。",
+          "themes": [
+            "business"
+          ],
+          "scheduleBasisDate": "2019-07-25",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "原发布者首发日",
+            "basisDate": "2019-07-25",
+            "sourceUrl": "https://www.youtube.com/watch?v=DOtCl5PU8F0",
+            "versionPublishedDate": "2019-12-01",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15J411z7s8",
+            "originalDateVerified": true
+          }
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-10-23",
+    "preparedAt": "2026-11-08"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-10-23": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 10月23日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1Kx411W7ay",
+          "type": "video",
+          "title": "iPod 发布 — 乔布斯研究",
+          "source": "B站 · WithEric",
+          "url": "https://www.bilibili.com/video/BV1Bx41137A8/?p=6",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Bx41137A8&page=6&autoplay=0&danmaku=0",
+          "duration": "50:10",
+          "durationSeconds": 3010,
+          "category": "收藏回听 · 原活动公开日",
+          "selection": "known",
+          "originalPublishedDate": "2001-10-23",
+          "versionPublishedDate": "2017-10-06",
+          "recommendedDate": "2027-10-23",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "2001 年乔布斯介绍首代 iPod。播放源定位到发布会合集第 6 集（50:10）。 回听依据：原活动公开日 2001-10-23；当前播放版本上线 2017-10-06。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://www.apple.com/newsroom/2001/10/23Apple-Presents-iPod/"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "已更新对应播放源",
+          "dateBasis": "原活动公开日",
+          "introduction": "2001 年乔布斯介绍首代 iPod。播放源定位到发布会合集第 6 集（50:10）。",
+          "repairStatus": "resolved",
+          "verifiedAt": "2026-11-08",
+          "playbackTitle": "乔布斯发布iPod Steve Jobs 2001_高清",
+          "themes": [
+            "design"
+          ],
+          "scheduleBasisDate": "2001-10-23",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "原活动公开日",
+            "basisDate": "2001-10-23",
+            "sourceUrl": "https://www.apple.com/newsroom/2001/10/23Apple-Presents-iPod/",
+            "versionPublishedDate": "2017-10-06",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Bx41137A8",
+            "originalDateVerified": true
+          }
+        },
+        {
+          "id": "collection-BV1vz9DBTERq",
+          "type": "video",
+          "title": "李录2015北大演讲《价值投资在中国的展望》（完整版带字幕）",
+          "source": "B站 · 与复利同行",
+          "url": "https://www.bilibili.com/video/BV1vz9DBTERq/?p=1",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1vz9DBTERq&page=1&autoplay=0&danmaku=0",
+          "duration": "1:36:00",
+          "durationSeconds": 5760,
+          "category": "收藏回听 · 原演讲日（后期版本另列）",
+          "selection": "known",
+          "originalPublishedDate": "2015-10-23",
+          "versionPublishedDate": "2026-04-29",
+          "recommendedDate": "2027-10-23",
+          "why": "同一场节目在收藏里有 3 个上传版本，这里只排最完整的一份（1:36:00）；其余版本折叠在卡片下方，随时可以换。",
+          "description": "李录 2015 年北大《价值投资在中国的展望》，字幕版本。 回听依据：原演讲日（后期版本另列） 2015-10-23；当前播放版本上线 2026-04-29。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://www.gsm.pku.edu.cn/__local/1/B9/DE/B2900A0A228626C724F76B03671_A796FC11_729F6.pdf"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "已校正研究主题并合并重复收藏",
+          "dateBasis": "原演讲日（后期版本另列）",
+          "introduction": "李录 2015 年北大《价值投资在中国的展望》，字幕版本。",
+          "playbackTitle": "李录2015北大演讲《价值投资在中国的展望》（完整版带字幕）",
+          "repairStatus": "resolved",
+          "verifiedAt": "2026-11-08",
+          "themes": [
+            "investing",
+            "china"
+          ],
+          "scheduleBasisDate": "2015-10-23",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "原演讲日（后期版本另列）",
+            "basisDate": "2015-10-23",
+            "sourceUrl": "https://www.gsm.pku.edu.cn/__local/1/B9/DE/B2900A0A228626C724F76B03671_A796FC11_729F6.pdf",
+            "versionPublishedDate": "2026-04-29",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vz9DBTERq",
+            "originalDateVerified": true
+          },
+          "alternateVersions": [
+            {
+              "id": "collection-BV1LpP6zeEXP",
+              "title": "李录： 价值投资在中国的展望（2015年在北京大学的演讲）",
+              "source": "B站 · 夏日不可冰语",
+              "duration": "1:25:35",
+              "durationSeconds": 5135,
+              "url": "https://www.bilibili.com/video/BV1LpP6zeEXP/",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1LpP6zeEXP&page=1&autoplay=0&danmaku=0",
+              "uploadedOn": "2026-03-05",
+              "parts": ""
+            },
+            {
+              "id": "collection-BV1Cm4y1r76v",
+              "title": "投资的智慧（李录2015年北大价值投资课演讲，芒挌传人的肺腑之言。）",
+              "source": "B站 · 老孙话投资聊养老",
+              "duration": "34:40",
+              "durationSeconds": 2080,
+              "url": "https://www.bilibili.com/video/BV1Cm4y1r76v/",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Cm4y1r76v&page=1&autoplay=0&danmaku=0",
+              "uploadedOn": "2023-03-20",
+              "parts": ""
+            }
+          ]
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

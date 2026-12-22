@@ -1,0 +1,167 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-12",
+    "preparedAt": "2026-11-07",
+    "enrichedAt": "2026-11-08",
+    "seriesScheduledAt": "2026-11-08",
+    "finalizedAt": "2026-11-11"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-12": {
+      "editionType": "discovery-radio",
+      "theme": "留住面对面的东西",
+      "primaryTheme": "一家戏剧书店怎样靠垂直选书和活动经营？",
+      "discoveryTheme": "怎样用一段口述或一张照片，留住平常容易忽略的细节？",
+      "primary": [
+        {
+          "id": "6a09a39e1b7bd502954ebd85",
+          "type": "podcast",
+          "title": "第2期｜算法时代稀缺的线下空间：在“无用对话”中邂逅真实的生活",
+          "source": "学术酿造",
+          "category": "书店经营",
+          "durationSeconds": 2816,
+          "duration": "46:56",
+          "originalPublishedAt": "2026-05-17T11:38:51.648Z",
+          "originalPublishedDate": "2026-05-17",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-12",
+          "audio": "https://media.xyzcdn.net/69e2f9a78bd876a48e254a4a/lm_esL6YRVpmdUIg6xiEj5giDFjF.m4a",
+          "directAudio": true,
+          "url": "https://www.xiaoyuzhoufm.com/episode/6a09a39e1b7bd502954ebd85",
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "书店经营者谈戏剧主题选书、剧本围读与线下空间的经营选择。"
+        },
+        {
+          "id": "5e280faf418a84a0461fbaac",
+          "type": "podcast",
+          "title": "E299.一个考古工作者眼里的「盗墓笔记」",
+          "source": "故事FM",
+          "creator": "孙璐 / 寇爱哲",
+          "category": "考古与推理",
+          "selection": "discovery",
+          "why": "考古为什么更像解谜，而不是寻宝？孙璐从小时候喜欢福尔摩斯讲起，解释零星线索怎样支持对过去的推理。 考古工作者本人讲述，2019年旧集；嘉宾年龄和职务为原节目时点。",
+          "description": "考古工作者本人讲述，2019年旧集；嘉宾年龄和职务为原节目时点。",
+          "durationSeconds": 1753,
+          "duration": "29:13",
+          "originalPublishedAt": "2019-12-06T10:39:36.000Z",
+          "originalPublishedDate": "2019-12-06",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-12",
+          "url": "https://www.xiaoyuzhoufm.com/episode/5e280faf418a84a0461fbaac",
+          "linkLabel": "在小宇宙收听 ↗",
+          "audio": "https://media.xyzcdn.net/lkO4iGJnVy5NdXF9URcr57yYR_v7.m4a",
+          "directAudio": true,
+          "loginRequired": false
+        },
+        {
+          "id": "public-xuzidong-modern-2016-04",
+          "type": "video",
+          "title": "许子东讲中国现代文学4 周作人与周树人兄弟迥异的文学路",
+          "source": "YouTube · yinsong8_com（公开课存档）",
+          "creator": "许子东",
+          "category": "系列续听 · 公开课第4/12讲",
+          "selection": "known",
+          "seriesId": "xuzidong-modern-public-2016",
+          "seriesOrder": 4,
+          "seriesTotal": 12,
+          "url": "https://www.youtube.com/watch?v=m7f6NSs4RUg",
+          "embedUrl": "https://www.youtube.com/embed/m7f6NSs4RUg?autoplay=0",
+          "linkLabel": "打开YouTube本讲 ↗",
+          "why": "同为周氏兄弟，为什么走出了迥异的文学道路？",
+          "description": "许子东本人课堂原声。2016年岭南大学公开课堂的第三方存档，与看理想付费118讲不是同一套。画面较低清，单讲约1—2小时；可暂停后继续。 YouTube与B站均提供原站入口；B站可能提示普通账号登录。",
+          "durationSeconds": 4386,
+          "duration": "1:13:06",
+          "recommendedDate": "2026-11-12",
+          "dateBasis": "用户指定从2026-11-09起每天一讲",
+          "loginRequired": false,
+          "access": "public-video-no-paid-course",
+          "links": [
+            {
+              "label": "完整排期 · 12讲 ↗",
+              "url": "series-xuzidong.html"
+            },
+            {
+              "label": "← 上一讲 · 2026-11-11",
+              "url": "?archive=2026-11-11&date=2026-11-11"
+            },
+            {
+              "label": "下一讲 · 2026-11-13 →",
+              "url": "?archive=2026-11-13&date=2026-11-13"
+            },
+            {
+              "label": "B站备用 · 同一讲 ↗",
+              "url": "https://www.bilibili.com/video/BV1Lx41117ds/?p=4"
+            }
+          ],
+          "backupVersionPublishedDate": "2017-02-28",
+          "durationSource": "B站相同课堂存档的秒级时长",
+          "originalPublishedDateNote": "2016年9—12月课堂（具体讲授日未核实）"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "68f7aee5456ffec65ee25d2b",
+          "type": "podcast",
+          "title": "Vol17.当食物开口“说话”，我们如何记录它？",
+          "source": "边读边吃",
+          "category": "食物与记忆",
+          "durationSeconds": 5540,
+          "duration": "92:20",
+          "originalPublishedAt": "2025-10-21T16:23:40.790Z",
+          "originalPublishedDate": "2025-10-22",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-12",
+          "audio": "https://media.xyzcdn.net/662f379e31d62b16896eff7e/lggnDYk1MtFuXid5y5g16VGJXumS.m4a",
+          "directAudio": true,
+          "url": "https://www.xiaoyuzhoufm.com/episode/68f7aee5456ffec65ee25d2b",
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "食物口述史策划者讨论如何记录生产者、厨师与餐桌上的经验。"
+        },
+        {
+          "id": "6a71b1a4ab3a91c24a0fa61c",
+          "type": "podcast",
+          "title": "【扫街专辑1】“好照片是走出来的”｜在中山路，与摄影师朋友来一场扫街创作",
+          "source": "不止拍照",
+          "category": "创作者访谈 · 街头摄影",
+          "selection": "known",
+          "durationSeconds": 1967,
+          "duration": "32:47",
+          "originalPublishedAt": "2026-08-04T09:46:34.170Z",
+          "originalPublishedDate": "2026-08-04",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-12",
+          "audio": "https://media.xyzcdn.net/661cb07c1d7a901fd449b1d6/ll4Fx-i1iZWgy96pS_7Fdj02oshr.m4a",
+          "directAudio": true,
+          "url": "https://www.xiaoyuzhoufm.com/episode/6a71b1a4ab3a91c24a0fa61c",
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "沉默和摄影师 Sam 在厦门中山路边走边拍，再复盘同一面晾晒的墙如何用广角交代环境、用长焦留下细节。"
+        },
+        {
+          "id": "anniversary-2014-11-12-esa-327806",
+          "type": "video",
+          "title": "菲莱着陆彗星：任务状态与首张下降影像",
+          "source": "欧洲航天局 ESA · 任务控制中心现场原声",
+          "category": "历史上的今天 · 航天现场",
+          "selection": "discovery",
+          "durationSeconds": 168,
+          "duration": "2:48",
+          "originalPublishedDate": "2014-11-12",
+          "publicationTimezone": "Europe/Berlin",
+          "eventDate": "2014-11-12",
+          "dateBasis": "德国当地活动日及 ESA 发布日",
+          "recommendedDate": "2026-11-12",
+          "url": "https://www.esa.int/ESA_Multimedia/Videos/2014/11/Philae_touchdown_lander_status_and_first_descent_image",
+          "linkLabel": "在欧洲航天局观看 ↗",
+          "mediaUrl": "https://media.esa.int/legacy/delivery/public/videos/2014/11/037/343001/video-thumb__343001__web/orig-1411_037_AR_EN.mp4",
+          "why": "等了七小时，地面团队先拿到了哪些证据？听现场通报怎样解释回传信号和首张下降影像。",
+          "temporalNote": "英语原声 · 官方直播节选 · 2分48秒。地面于德国当地时间 17:03 收到首次着陆确认信号。"
+        }
+      ]
+    }
+  }
+}

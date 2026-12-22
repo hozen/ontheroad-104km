@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-12-02",
+    "preparedAt": "2026-11-30"
+  },
+  "week": {
+    "label": "104km radio"
+  },
+  "days": {
+    "2026-12-02": {
+      "editionType": "discovery-radio",
+      "theme": "品味能不能当饭吃",
+      "primaryTheme": "中等成本、类型各异的项目，怎么还能稳定赚钱？",
+      "discoveryTheme": "一件漆器为什么会在展期里慢慢变样？AI 都会画画了，为什么还要亲手做东西？",
+      "primary": [
+        {
+          "id": "6b06f2c61381ce1df87f78a6",
+          "title": "Vol.283 游戏行业的A24应该长什么样？",
+          "source": "商业就是这样",
+          "durationSeconds": 5043,
+          "originalPublishedAt": "2026-11-25T23:00:00.000Z",
+          "audio": "https://media.xyzcdn.net/6022a180ef5fdaddc30bb101/lnnMAHOaL_Dac9xCjC6G9xkd_8C5.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6b06f2c61381ce1df87f78a6",
+          "type": "podcast",
+          "category": "内容产业",
+          "duration": "84:03",
+          "originalPublishedDate": "2026-11-25",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-12-02",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "Kepler Interactive 联合创始人 Richie 被媒体称作“游戏业的 A24”：做的都是中等成本、风格强烈的项目，却拿到顶级回报。他讲品味和方法论到底哪个重要，以及 3A、2A 这些说法背后真实的成本结构。",
+          "selection": "known"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "6b0c1f308006ecbdc5fd541e",
+          "title": "第23期 | 魅感的大漆：一幅作品，为什么会随着时间改变？",
+          "source": "学术酿造",
+          "durationSeconds": 3524,
+          "originalPublishedAt": "2026-11-29T12:53:28.465Z",
+          "audio": "https://media.xyzcdn.net/69e2f9a78bd876a48e254a4a/lucRx1ofzdMZlEaMsI4LbL83VrFV.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6b0c1f308006ecbdc5fd541e",
+          "type": "podcast",
+          "category": "工艺与材料",
+          "duration": "58:44",
+          "originalPublishedDate": "2026-11-29",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-12-02",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "从一滴生漆讲起：漆农为什么趁天没亮进山割漆、大漆为什么要在湿热环境里干、红与黑是怎么留下来的。厦门大学漆艺教师张思艺还讲了她那件《消失的人群》——漆色随时间变化，画里的人影在展期里一点点隐去。",
+          "selection": "discovery"
+        },
+        {
+          "id": "6b083dbdd234c4df10086d35",
+          "title": "老潘对话Rosanne（罗德岛设计学院荣休校长）：动手本身就是一种思考",
+          "source": "老潘遇见未来100人",
+          "durationSeconds": 3192,
+          "originalPublishedAt": "2026-11-26T14:15:58.669Z",
+          "audio": "https://media.xyzcdn.net/696cdf52182f2daa4a0c410d/lpH-GbPxzJVNjC4Y8fInFp6cB4hv.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6b083dbdd234c4df10086d35",
+          "type": "podcast",
+          "category": "设计教育",
+          "duration": "53:12",
+          "originalPublishedDate": "2026-11-26",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-12-02",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "罗德岛设计学院荣休校长 Rosanne 当校长时也没离开工作室：她说创作像呼吸，动手的过程本身在推动思考。她也讲评图为什么允许学生说“我不知道，让我想想”，以及怎么读懂一个孩子在鼓前坐一小时这件事。",
+          "selection": "known"
+        }
+      ]
+    }
+  }
+}

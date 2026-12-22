@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-12-01",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-12-01": {
+      "editionType": "discovery-radio",
+      "theme": "收藏回听 · 12月01日",
+      "primaryTheme": "研究站收藏迁入 · 原视频与完整分集",
+      "primary": [
+        {
+          "id": "collection-BV15J411z7s8",
+          "type": "video",
+          "title": "如何评估你的Idea是个好的创业想法 - Kevin Hale@YC",
+          "source": "B站 · MuggleDao",
+          "url": "https://www.bilibili.com/video/BV15J411z7s8/",
+          "linkLabel": "在B站打开完整视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV15J411z7s8&page=1&autoplay=0&danmaku=0",
+          "duration": "26:38",
+          "durationSeconds": 1598,
+          "category": "收藏回听 · 所收藏版本上传同日",
+          "selection": "known",
+          "originalPublishedDate": "2019-12-01",
+          "versionPublishedDate": "2019-12-01",
+          "recommendedDate": "2026-12-01",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "收藏迁入于 2026-10-28。保留原视频版本；没有完成全片收听。 原活动月日尚未确认；按此版本上传月日回听，不代表历史事件发生日。",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "所收藏版本上传同日"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-10-28"
+    }
+  }
+}

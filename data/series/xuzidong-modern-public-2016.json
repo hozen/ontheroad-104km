@@ -1,0 +1,566 @@
+{
+  "title": "许子东 · 中国现代文学公开课",
+  "startDate": "2026-11-09",
+  "endDate": "2026-11-20",
+  "lectureCount": 12,
+  "durationSeconds": 80823,
+  "provenanceUrl": "https://scholars.ln.edu.hk/en/publications/许子东现代文学课/",
+  "sourceUrl": "https://www.bilibili.com/video/BV1Lx41117ds/",
+  "schedule": [
+    {
+      "date": "2026-11-09",
+      "archive": "2026-11-09",
+      "path": "data/supplements/2026-11-09.json",
+      "id": "public-xuzidong-modern-2016-01",
+      "type": "video",
+      "title": "许子东讲中国现代文学1 胡适与陈独秀 岭南大学中文课",
+      "source": "YouTube · yinsong8_com（公开课存档）",
+      "creator": "许子东",
+      "category": "系列续听 · 公开课第1/12讲",
+      "selection": "known",
+      "seriesId": "xuzidong-modern-public-2016",
+      "seriesOrder": 1,
+      "seriesTotal": 12,
+      "url": "https://www.youtube.com/watch?v=rGGGtnU0XcI",
+      "embedUrl": "https://www.youtube.com/embed/rGGGtnU0XcI?autoplay=0",
+      "linkLabel": "打开YouTube本讲 ↗",
+      "why": "从胡适与陈独秀进入五四文学革命：新文学为什么要改变语言，又想改变什么？",
+      "description": "许子东本人课堂原声。2016年岭南大学公开课堂的第三方存档，与看理想付费118讲不是同一套。画面较低清，单讲约1—2小时；可暂停后继续。 YouTube与B站均提供原站入口；B站可能提示普通账号登录。",
+      "durationSeconds": 7019,
+      "duration": "1:56:59",
+      "recommendedDate": "2026-11-09",
+      "dateBasis": "用户指定从2026-11-09起每天一讲",
+      "loginRequired": false,
+      "access": "public-video-no-paid-course",
+      "links": [
+        {
+          "label": "完整排期 · 12讲 ↗",
+          "url": "series-xuzidong.html"
+        },
+        {
+          "label": "下一讲 · 2026-11-10 →",
+          "url": "?archive=2026-11-10&date=2026-11-10"
+        },
+        {
+          "label": "B站备用 · 同一讲 ↗",
+          "url": "https://www.bilibili.com/video/BV1Lx41117ds/?p=1"
+        }
+      ],
+      "backupVersionPublishedDate": "2017-02-28",
+      "durationSource": "B站相同课堂存档的秒级时长",
+      "originalPublishedDateNote": "2016年9—12月课堂（具体讲授日未核实）"
+    },
+    {
+      "date": "2026-11-10",
+      "archive": "2026-11-10",
+      "path": "data/supplements/2026-11-10.json",
+      "id": "public-xuzidong-modern-2016-02",
+      "type": "video",
+      "title": "许子东讲中国现代文学2 鲁迅是狂人还是阿Q",
+      "source": "YouTube · yinsong8_com（公开课存档）",
+      "creator": "许子东",
+      "category": "系列续听 · 公开课第2/12讲",
+      "selection": "known",
+      "seriesId": "xuzidong-modern-public-2016",
+      "seriesOrder": 2,
+      "seriesTotal": 12,
+      "url": "https://www.youtube.com/watch?v=090eujN2uwU",
+      "embedUrl": "https://www.youtube.com/embed/090eujN2uwU?autoplay=0",
+      "linkLabel": "打开YouTube本讲 ↗",
+      "why": "鲁迅笔下的狂人与阿Q，是两种人物，还是看待社会的两种角度？",
+      "description": "许子东本人课堂原声。2016年岭南大学公开课堂的第三方存档，与看理想付费118讲不是同一套。画面较低清，单讲约1—2小时；可暂停后继续。 YouTube与B站均提供原站入口；B站可能提示普通账号登录。",
+      "durationSeconds": 6902,
+      "duration": "1:55:02",
+      "recommendedDate": "2026-11-10",
+      "dateBasis": "用户指定从2026-11-09起每天一讲",
+      "loginRequired": false,
+      "access": "public-video-no-paid-course",
+      "links": [
+        {
+          "label": "完整排期 · 12讲 ↗",
+          "url": "series-xuzidong.html"
+        },
+        {
+          "label": "← 上一讲 · 2026-11-09",
+          "url": "?archive=2026-11-09&date=2026-11-09"
+        },
+        {
+          "label": "下一讲 · 2026-11-11 →",
+          "url": "?archive=2026-11-11&date=2026-11-11"
+        },
+        {
+          "label": "B站备用 · 同一讲 ↗",
+          "url": "https://www.bilibili.com/video/BV1Lx41117ds/?p=2"
+        }
+      ],
+      "backupVersionPublishedDate": "2017-02-28",
+      "durationSource": "B站相同课堂存档的秒级时长",
+      "originalPublishedDateNote": "2016年9—12月课堂（具体讲授日未核实）"
+    },
+    {
+      "date": "2026-11-11",
+      "archive": "2026-11-11",
+      "path": "data/supplements/2026-11-11.json",
+      "id": "public-xuzidong-modern-2016-03",
+      "type": "video",
+      "title": "许子东讲中国现代文学3 鲁迅对中国现代文学的影响",
+      "source": "YouTube · yinsong8_com（公开课存档）",
+      "creator": "许子东",
+      "category": "系列续听 · 公开课第3/12讲",
+      "selection": "known",
+      "seriesId": "xuzidong-modern-public-2016",
+      "seriesOrder": 3,
+      "seriesTotal": 12,
+      "url": "https://www.youtube.com/watch?v=WjwwThwTofg",
+      "embedUrl": "https://www.youtube.com/embed/WjwwThwTofg?autoplay=0",
+      "linkLabel": "打开YouTube本讲 ↗",
+      "why": "鲁迅怎样影响后来者？接着上一讲，看他的文学位置如何形成。",
+      "description": "许子东本人课堂原声。2016年岭南大学公开课堂的第三方存档，与看理想付费118讲不是同一套。画面较低清，单讲约1—2小时；可暂停后继续。 YouTube与B站均提供原站入口；B站可能提示普通账号登录。",
+      "durationSeconds": 5942,
+      "duration": "1:39:02",
+      "recommendedDate": "2026-11-11",
+      "dateBasis": "用户指定从2026-11-09起每天一讲",
+      "loginRequired": false,
+      "access": "public-video-no-paid-course",
+      "links": [
+        {
+          "label": "完整排期 · 12讲 ↗",
+          "url": "series-xuzidong.html"
+        },
+        {
+          "label": "← 上一讲 · 2026-11-10",
+          "url": "?archive=2026-11-10&date=2026-11-10"
+        },
+        {
+          "label": "下一讲 · 2026-11-12 →",
+          "url": "?archive=2026-11-12&date=2026-11-12"
+        },
+        {
+          "label": "B站备用 · 同一讲 ↗",
+          "url": "https://www.bilibili.com/video/BV1Lx41117ds/?p=3"
+        }
+      ],
+      "backupVersionPublishedDate": "2017-02-28",
+      "durationSource": "B站相同课堂存档的秒级时长",
+      "originalPublishedDateNote": "2016年9—12月课堂（具体讲授日未核实）"
+    },
+    {
+      "date": "2026-11-12",
+      "archive": "2026-11-12",
+      "path": "data/supplements/2026-11-12.json",
+      "id": "public-xuzidong-modern-2016-04",
+      "type": "video",
+      "title": "许子东讲中国现代文学4 周作人与周树人兄弟迥异的文学路",
+      "source": "YouTube · yinsong8_com（公开课存档）",
+      "creator": "许子东",
+      "category": "系列续听 · 公开课第4/12讲",
+      "selection": "known",
+      "seriesId": "xuzidong-modern-public-2016",
+      "seriesOrder": 4,
+      "seriesTotal": 12,
+      "url": "https://www.youtube.com/watch?v=m7f6NSs4RUg",
+      "embedUrl": "https://www.youtube.com/embed/m7f6NSs4RUg?autoplay=0",
+      "linkLabel": "打开YouTube本讲 ↗",
+      "why": "同为周氏兄弟，为什么走出了迥异的文学道路？",
+      "description": "许子东本人课堂原声。2016年岭南大学公开课堂的第三方存档，与看理想付费118讲不是同一套。画面较低清，单讲约1—2小时；可暂停后继续。 YouTube与B站均提供原站入口；B站可能提示普通账号登录。",
+      "durationSeconds": 4386,
+      "duration": "1:13:06",
+      "recommendedDate": "2026-11-12",
+      "dateBasis": "用户指定从2026-11-09起每天一讲",
+      "loginRequired": false,
+      "access": "public-video-no-paid-course",
+      "links": [
+        {
+          "label": "完整排期 · 12讲 ↗",
+          "url": "series-xuzidong.html"
+        },
+        {
+          "label": "← 上一讲 · 2026-11-11",
+          "url": "?archive=2026-11-11&date=2026-11-11"
+        },
+        {
+          "label": "下一讲 · 2026-11-13 →",
+          "url": "?archive=2026-11-13&date=2026-11-13"
+        },
+        {
+          "label": "B站备用 · 同一讲 ↗",
+          "url": "https://www.bilibili.com/video/BV1Lx41117ds/?p=4"
+        }
+      ],
+      "backupVersionPublishedDate": "2017-02-28",
+      "durationSource": "B站相同课堂存档的秒级时长",
+      "originalPublishedDateNote": "2016年9—12月课堂（具体讲授日未核实）"
+    },
+    {
+      "date": "2026-11-13",
+      "archive": "2026-11-13",
+      "path": "data/supplements/2026-11-13.json",
+      "id": "public-xuzidong-modern-2016-05",
+      "type": "video",
+      "title": "许子东讲中国现代文学5 文学研究会与创造社 郁达夫的传奇人生",
+      "source": "YouTube · yinsong8_com（公开课存档）",
+      "creator": "许子东",
+      "category": "系列续听 · 公开课第5/12讲",
+      "selection": "known",
+      "seriesId": "xuzidong-modern-public-2016",
+      "seriesOrder": 5,
+      "seriesTotal": 12,
+      "url": "https://www.youtube.com/watch?v=b1TpXj7VFoQ",
+      "embedUrl": "https://www.youtube.com/embed/b1TpXj7VFoQ?autoplay=0",
+      "linkLabel": "打开YouTube本讲 ↗",
+      "why": "从文学研究会和创造社的分野，听郁达夫把个人经验带进文学的方式。",
+      "description": "许子东本人课堂原声。2016年岭南大学公开课堂的第三方存档，与看理想付费118讲不是同一套。画面较低清，单讲约1—2小时；可暂停后继续。 YouTube与B站均提供原站入口；B站可能提示普通账号登录。",
+      "durationSeconds": 7220,
+      "duration": "2:00:20",
+      "recommendedDate": "2026-11-13",
+      "dateBasis": "用户指定从2026-11-09起每天一讲",
+      "loginRequired": false,
+      "access": "public-video-no-paid-course",
+      "links": [
+        {
+          "label": "完整排期 · 12讲 ↗",
+          "url": "series-xuzidong.html"
+        },
+        {
+          "label": "← 上一讲 · 2026-11-12",
+          "url": "?archive=2026-11-12&date=2026-11-12"
+        },
+        {
+          "label": "下一讲 · 2026-11-14 →",
+          "url": "?archive=2026-11-14&date=2026-11-14"
+        },
+        {
+          "label": "B站备用 · 同一讲 ↗",
+          "url": "https://www.bilibili.com/video/BV1Lx41117ds/?p=5"
+        }
+      ],
+      "backupVersionPublishedDate": "2017-02-28",
+      "durationSource": "B站相同课堂存档的秒级时长",
+      "originalPublishedDateNote": "2016年9—12月课堂（具体讲授日未核实）"
+    },
+    {
+      "date": "2026-11-14",
+      "archive": "2026-11-14",
+      "path": "data/supplements/2026-11-14.json",
+      "id": "public-xuzidong-modern-2016-06",
+      "type": "video",
+      "title": "许子东讲中国现代文学6 解读莎菲女士与丁玲",
+      "source": "YouTube · yinsong8_com（公开课存档）",
+      "creator": "许子东",
+      "category": "系列续听 · 公开课第6/12讲",
+      "selection": "known",
+      "seriesId": "xuzidong-modern-public-2016",
+      "seriesOrder": 6,
+      "seriesTotal": 12,
+      "url": "https://www.youtube.com/watch?v=1tStpnQxZiQ",
+      "embedUrl": "https://www.youtube.com/embed/1tStpnQxZiQ?autoplay=0",
+      "linkLabel": "打开YouTube本讲 ↗",
+      "why": "围绕莎菲女士与丁玲，看女性经验怎样进入现代文学的叙述。",
+      "description": "许子东本人课堂原声。2016年岭南大学公开课堂的第三方存档，与看理想付费118讲不是同一套。画面较低清，单讲约1—2小时；可暂停后继续。 YouTube与B站均提供原站入口；B站可能提示普通账号登录。",
+      "durationSeconds": 6900,
+      "duration": "1:55:00",
+      "recommendedDate": "2026-11-14",
+      "dateBasis": "用户指定从2026-11-09起每天一讲",
+      "loginRequired": false,
+      "access": "public-video-no-paid-course",
+      "links": [
+        {
+          "label": "完整排期 · 12讲 ↗",
+          "url": "series-xuzidong.html"
+        },
+        {
+          "label": "← 上一讲 · 2026-11-13",
+          "url": "?archive=2026-11-13&date=2026-11-13"
+        },
+        {
+          "label": "下一讲 · 2026-11-15 →",
+          "url": "?archive=2026-11-15&date=2026-11-15"
+        },
+        {
+          "label": "B站备用 · 同一讲 ↗",
+          "url": "https://www.bilibili.com/video/BV1Lx41117ds/?p=6"
+        }
+      ],
+      "backupVersionPublishedDate": "2017-02-28",
+      "durationSource": "B站相同课堂存档的秒级时长",
+      "originalPublishedDateNote": "2016年9—12月课堂（具体讲授日未核实）"
+    },
+    {
+      "date": "2026-11-15",
+      "archive": "2026-11-15",
+      "path": "data/supplements/2026-11-15.json",
+      "id": "public-xuzidong-modern-2016-07",
+      "type": "video",
+      "title": "许子东讲中国现代文学7 五四时期新诗发展的几个阶段",
+      "source": "YouTube · yinsong8_com（公开课存档）",
+      "creator": "许子东",
+      "category": "系列续听 · 公开课第7/12讲",
+      "selection": "known",
+      "seriesId": "xuzidong-modern-public-2016",
+      "seriesOrder": 7,
+      "seriesTotal": 12,
+      "url": "https://www.youtube.com/watch?v=6---pgNuteI",
+      "embedUrl": "https://www.youtube.com/embed/6---pgNuteI?autoplay=0",
+      "linkLabel": "打开YouTube本讲 ↗",
+      "why": "离开小说，听五四新诗怎样探索新的语言、形式与表达。",
+      "description": "许子东本人课堂原声。2016年岭南大学公开课堂的第三方存档，与看理想付费118讲不是同一套。画面较低清，单讲约1—2小时；可暂停后继续。 YouTube与B站均提供原站入口；B站可能提示普通账号登录。",
+      "durationSeconds": 7322,
+      "duration": "2:02:02",
+      "recommendedDate": "2026-11-15",
+      "dateBasis": "用户指定从2026-11-09起每天一讲",
+      "loginRequired": false,
+      "access": "public-video-no-paid-course",
+      "links": [
+        {
+          "label": "完整排期 · 12讲 ↗",
+          "url": "series-xuzidong.html"
+        },
+        {
+          "label": "← 上一讲 · 2026-11-14",
+          "url": "?archive=2026-11-14&date=2026-11-14"
+        },
+        {
+          "label": "下一讲 · 2026-11-16 →",
+          "url": "?archive=2026-11-16&date=2026-11-16"
+        },
+        {
+          "label": "B站备用 · 同一讲 ↗",
+          "url": "https://www.bilibili.com/video/BV1Lx41117ds/?p=7"
+        }
+      ],
+      "backupVersionPublishedDate": "2017-02-28",
+      "durationSource": "B站相同课堂存档的秒级时长",
+      "originalPublishedDateNote": "2016年9—12月课堂（具体讲授日未核实）"
+    },
+    {
+      "date": "2026-11-16",
+      "archive": "2026-11-16",
+      "path": "data/weeks/2026-11-16.json",
+      "id": "public-xuzidong-modern-2016-08",
+      "type": "video",
+      "title": "许子东讲中国现代文学8 文学与政治之间的矛盾",
+      "source": "YouTube · yinsong8_com（公开课存档）",
+      "creator": "许子东",
+      "category": "系列续听 · 公开课第8/12讲",
+      "selection": "known",
+      "seriesId": "xuzidong-modern-public-2016",
+      "seriesOrder": 8,
+      "seriesTotal": 12,
+      "url": "https://www.youtube.com/watch?v=zdrxocaxyA8",
+      "embedUrl": "https://www.youtube.com/embed/zdrxocaxyA8?autoplay=0",
+      "linkLabel": "打开YouTube本讲 ↗",
+      "why": "从茅盾看文学与政治的牵引：作家怎样面对两者之间的张力？",
+      "description": "许子东本人课堂原声。2016年岭南大学公开课堂的第三方存档，与看理想付费118讲不是同一套。画面较低清，单讲约1—2小时；可暂停后继续。 YouTube与B站均提供原站入口；B站可能提示普通账号登录。",
+      "durationSeconds": 6918,
+      "duration": "1:55:18",
+      "recommendedDate": "2026-11-16",
+      "dateBasis": "用户指定从2026-11-09起每天一讲",
+      "loginRequired": false,
+      "access": "public-video-no-paid-course",
+      "links": [
+        {
+          "label": "完整排期 · 12讲 ↗",
+          "url": "series-xuzidong.html"
+        },
+        {
+          "label": "← 上一讲 · 2026-11-15",
+          "url": "?archive=2026-11-15&date=2026-11-15"
+        },
+        {
+          "label": "下一讲 · 2026-11-17 →",
+          "url": "?archive=2026-11-17&date=2026-11-17"
+        },
+        {
+          "label": "B站备用 · 同一讲 ↗",
+          "url": "https://www.bilibili.com/video/BV1Lx41117ds/?p=8"
+        }
+      ],
+      "backupVersionPublishedDate": "2017-02-28",
+      "durationSource": "B站相同课堂存档的秒级时长",
+      "originalPublishedDateNote": "2016年9—12月课堂（具体讲授日未核实）"
+    },
+    {
+      "date": "2026-11-17",
+      "archive": "2026-11-17",
+      "path": "data/weeks/2026-11-17.json",
+      "id": "public-xuzidong-modern-2016-09",
+      "type": "video",
+      "title": "许子东讲中国现代文学9 曹禺与中国现代戏剧的发展",
+      "source": "YouTube · yinsong8_com（公开课存档）",
+      "creator": "许子东",
+      "category": "系列续听 · 公开课第9/12讲",
+      "selection": "known",
+      "seriesId": "xuzidong-modern-public-2016",
+      "seriesOrder": 9,
+      "seriesTotal": 12,
+      "url": "https://www.youtube.com/watch?v=vvZhN0L4tZc",
+      "embedUrl": "https://www.youtube.com/embed/vvZhN0L4tZc?autoplay=0",
+      "linkLabel": "打开YouTube本讲 ↗",
+      "why": "从曹禺进入现代戏剧，比较人物命运在舞台上怎样展开。",
+      "description": "许子东本人课堂原声。2016年岭南大学公开课堂的第三方存档，与看理想付费118讲不是同一套。画面较低清，单讲约1—2小时；可暂停后继续。 YouTube与B站均提供原站入口；B站可能提示普通账号登录。",
+      "durationSeconds": 7175,
+      "duration": "1:59:35",
+      "recommendedDate": "2026-11-17",
+      "dateBasis": "用户指定从2026-11-09起每天一讲",
+      "loginRequired": false,
+      "access": "public-video-no-paid-course",
+      "links": [
+        {
+          "label": "完整排期 · 12讲 ↗",
+          "url": "series-xuzidong.html"
+        },
+        {
+          "label": "← 上一讲 · 2026-11-16",
+          "url": "?archive=2026-11-16&date=2026-11-16"
+        },
+        {
+          "label": "下一讲 · 2026-11-18 →",
+          "url": "?archive=2026-11-18&date=2026-11-18"
+        },
+        {
+          "label": "B站备用 · 同一讲 ↗",
+          "url": "https://www.bilibili.com/video/BV1Lx41117ds/?p=9"
+        }
+      ],
+      "backupVersionPublishedDate": "2017-02-28",
+      "durationSource": "B站相同课堂存档的秒级时长",
+      "originalPublishedDateNote": "2016年9—12月课堂（具体讲授日未核实）"
+    },
+    {
+      "date": "2026-11-18",
+      "archive": "2026-11-18",
+      "path": "data/weeks/2026-11-18.json",
+      "id": "public-xuzidong-modern-2016-10",
+      "type": "video",
+      "title": "许子东讲中国现代文学10 老舍，巴金的生平与创作之路",
+      "source": "YouTube · yinsong8_com（公开课存档）",
+      "creator": "许子东",
+      "category": "系列续听 · 公开课第10/12讲",
+      "selection": "known",
+      "seriesId": "xuzidong-modern-public-2016",
+      "seriesOrder": 10,
+      "seriesTotal": 12,
+      "url": "https://www.youtube.com/watch?v=Dr9BiRCA8Hs",
+      "embedUrl": "https://www.youtube.com/embed/Dr9BiRCA8Hs?autoplay=0",
+      "linkLabel": "打开YouTube本讲 ↗",
+      "why": "把老舍与巴金放在一起，看生平经验与作品之间怎样相互照见。",
+      "description": "许子东本人课堂原声。2016年岭南大学公开课堂的第三方存档，与看理想付费118讲不是同一套。画面较低清，单讲约1—2小时；可暂停后继续。 YouTube与B站均提供原站入口；B站可能提示普通账号登录。",
+      "durationSeconds": 7398,
+      "duration": "2:03:18",
+      "recommendedDate": "2026-11-18",
+      "dateBasis": "用户指定从2026-11-09起每天一讲",
+      "loginRequired": false,
+      "access": "public-video-no-paid-course",
+      "links": [
+        {
+          "label": "完整排期 · 12讲 ↗",
+          "url": "series-xuzidong.html"
+        },
+        {
+          "label": "← 上一讲 · 2026-11-17",
+          "url": "?archive=2026-11-17&date=2026-11-17"
+        },
+        {
+          "label": "下一讲 · 2026-11-19 →",
+          "url": "?archive=2026-11-19&date=2026-11-19"
+        },
+        {
+          "label": "B站备用 · 同一讲 ↗",
+          "url": "https://www.bilibili.com/video/BV1Lx41117ds/?p=10"
+        }
+      ],
+      "backupVersionPublishedDate": "2017-02-28",
+      "durationSource": "B站相同课堂存档的秒级时长",
+      "originalPublishedDateNote": "2016年9—12月课堂（具体讲授日未核实）"
+    },
+    {
+      "date": "2026-11-19",
+      "archive": "2026-11-19",
+      "path": "data/supplements/2026-11-19.json",
+      "id": "public-xuzidong-modern-2016-11",
+      "type": "video",
+      "title": "许子东讲中国现代文学11 沈从文与三十年代反动文艺",
+      "source": "YouTube · yinsong8_com（公开课存档）",
+      "creator": "许子东",
+      "category": "系列续听 · 公开课第11/12讲",
+      "selection": "known",
+      "seriesId": "xuzidong-modern-public-2016",
+      "seriesOrder": 11,
+      "seriesTotal": 12,
+      "url": "https://www.youtube.com/watch?v=mYzsCWOqieg",
+      "embedUrl": "https://www.youtube.com/embed/mYzsCWOqieg?autoplay=0",
+      "linkLabel": "打开YouTube本讲 ↗",
+      "why": "沿着沈从文的作品，听“反动”作为反潮流而动的文学选择。",
+      "description": "许子东本人课堂原声。2016年岭南大学公开课堂的第三方存档，与看理想付费118讲不是同一套。画面较低清，单讲约1—2小时；可暂停后继续。 YouTube与B站均提供原站入口；B站可能提示普通账号登录。",
+      "durationSeconds": 6981,
+      "duration": "1:56:21",
+      "recommendedDate": "2026-11-19",
+      "dateBasis": "用户指定从2026-11-09起每天一讲",
+      "loginRequired": false,
+      "access": "public-video-no-paid-course",
+      "links": [
+        {
+          "label": "完整排期 · 12讲 ↗",
+          "url": "series-xuzidong.html"
+        },
+        {
+          "label": "← 上一讲 · 2026-11-18",
+          "url": "?archive=2026-11-18&date=2026-11-18"
+        },
+        {
+          "label": "下一讲 · 2026-11-20 →",
+          "url": "?archive=2026-11-20&date=2026-11-20"
+        },
+        {
+          "label": "B站备用 · 同一讲 ↗",
+          "url": "https://www.bilibili.com/video/BV1Lx41117ds/?p=11"
+        }
+      ],
+      "backupVersionPublishedDate": "2017-02-28",
+      "durationSource": "B站相同课堂存档的秒级时长",
+      "originalPublishedDateNote": "2016年9—12月课堂（具体讲授日未核实）"
+    },
+    {
+      "date": "2026-11-20",
+      "archive": "2026-11-20",
+      "path": "data/weeks/2026-11-20.json",
+      "id": "public-xuzidong-modern-2016-12",
+      "type": "video",
+      "title": "许子东讲中国现代文学12 张爱玲与中国文学",
+      "source": "YouTube · yinsong8_com（公开课存档）",
+      "creator": "许子东",
+      "category": "系列续听 · 公开课第12/12讲",
+      "selection": "known",
+      "seriesId": "xuzidong-modern-public-2016",
+      "seriesOrder": 12,
+      "seriesTotal": 12,
+      "url": "https://www.youtube.com/watch?v=juE9QJYKPjc",
+      "linkLabel": "打开YouTube本讲 ↗",
+      "why": "以张爱玲收束这段现代文学课堂，再回看她与五四文学传统的关系。 本讲请点下方原站入口播放。",
+      "description": "许子东本人课堂原声。2016年岭南大学公开课堂的第三方存档，与看理想付费118讲不是同一套。画面较低清，单讲约1—2小时；可暂停后继续。 YouTube与B站均提供原站入口；B站可能提示普通账号登录。",
+      "durationSeconds": 6660,
+      "duration": "1:51:00",
+      "recommendedDate": "2026-11-20",
+      "dateBasis": "用户指定从2026-11-09起每天一讲",
+      "loginRequired": false,
+      "access": "public-video-no-paid-course",
+      "links": [
+        {
+          "label": "完整排期 · 12讲 ↗",
+          "url": "series-xuzidong.html"
+        },
+        {
+          "label": "← 上一讲 · 2026-11-19",
+          "url": "?archive=2026-11-19&date=2026-11-19"
+        },
+        {
+          "label": "B站备用 · 同一讲 ↗",
+          "url": "https://www.bilibili.com/video/BV1Lx41117ds/?p=12"
+        }
+      ],
+      "backupVersionPublishedDate": "2017-02-28",
+      "durationSource": "B站相同课堂存档的秒级时长",
+      "originalPublishedDateNote": "2016年9—12月课堂（具体讲授日未核实）"
+    }
+  ]
+}

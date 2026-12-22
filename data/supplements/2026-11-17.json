@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-17",
+    "preparedAt": "2026-11-13"
+  },
+  "week": {
+    "label": "104km radio"
+  },
+  "days": {
+    "2026-11-17": {
+      "editionType": "discovery-radio",
+      "theme": "各有各的位置",
+      "primaryTheme": "雷雨挡住航路，空管员先跟谁商量？",
+      "discoveryTheme": "客家花朝戏怎样走进当代剧场？",
+      "primary": [
+        {
+          "id": "687861cba12f9ff06a8f1e0e",
+          "title": "幺玖：解密！台风、雷雨、延误，为什么受伤的总是广深珠？",
+          "source": "雷达看到 RadarcontATC",
+          "durationSeconds": 1500,
+          "originalPublishedAt": "2025-07-17T02:37:29.378Z",
+          "audio": "https://media.xyzcdn.net/67b8446e8671d63e9246014d/lhe6Ry7uwQxFpG2RKrjK0hcAIa6C.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/687861cba12f9ff06a8f1e0e",
+          "type": "podcast",
+          "category": "航空运行",
+          "duration": "25:00",
+          "originalPublishedDate": "2025-07-17",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-17",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "大湾区空管员从珠三角雷雨与机场分布讲起，解释遇到雷雨时，相邻管制区怎样协调航班绕飞。",
+          "selection": "discovery"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "69d5225fb977fb2c4757246f",
+          "title": "001 自由是复杂的：《这是我们降落的地方》创作回顾",
+          "source": "演后谈",
+          "durationSeconds": 2723,
+          "originalPublishedAt": "2026-04-07T15:53:55.048Z",
+          "audio": "https://media.xyzcdn.net/691ab8b006cac20076cbfdb4/lgvW0KLLnvXrfleldhWvOR-ifIjh.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/69d5225fb977fb2c4757246f",
+          "type": "podcast",
+          "category": "非虚构剧场",
+          "duration": "45:23",
+          "originalPublishedDate": "2026-04-07",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-17",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "导演黄冰和戏剧构作孙也佳回看两轮演出，从排练即兴聊到怎样和三位年轻戏曲演员一起，把客家花朝戏放进当代剧场。",
+          "selection": "known"
+        }
+      ]
+    }
+  }
+}

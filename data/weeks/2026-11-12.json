@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-12",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-12": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 11月12日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1UhC7BTEYB",
+          "type": "video",
+          "title": "沃伦·巴菲特：2003年在母校内布拉斯加大学的演讲",
+          "source": "B站 · 留余1908",
+          "url": "https://www.bilibili.com/video/BV1UhC7BTEYB/",
+          "linkLabel": "在 B 站观看原视频 ↗",
+          "embedUrl": "",
+          "duration": "1:19:39",
+          "durationSeconds": 4779,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2025-11-12",
+          "recommendedDate": "2026-11-12",
+          "why": "巴菲特为什么把读懂财报比作学一门语言？他在母校谈了会计如何帮助人理解企业。",
+          "description": "2003 年在内布拉斯加大学的演讲与学生问答。原 B 站视频上传于 2025-11-12，本期按该版本的上传月日回听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UhC7BTEYB"
+            },
+            {
+              "label": "原声节目出处 ↗",
+              "url": "https://podcasts.apple.com/ie/podcast/rare-warren-buffett-speech-on-investing-and-life-2003/id1578724996?i=1000586022172"
+            },
+            {
+              "label": "内布拉斯加大学活动记录 ↗",
+              "url": "https://govdocs.nebraska.gov/epubs/U2700/P002-2003.pdf"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "巴菲特 2003 年母校内布拉斯加大学演讲的另一版本。",
+          "themes": [
+            "investing"
+          ],
+          "scheduleBasisDate": "2025-11-12",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2025-11-12",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UhC7BTEYB",
+            "versionPublishedDate": "2025-11-12",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UhC7BTEYB",
+            "originalDateVerified": false
+          },
+          "audio": "https://anchor.fm/s/656eea78/podcast/play/57404310/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-8-11%2F285141921-44100-2-a4e71a2357fff.mp3",
+          "temporalNote": "站内可听同场英语原声（1:19:38），也可在 B 站观看原视频（1:19:39）。",
+          "audioEdition": {
+            "id": "c64df975-6952-47a5-b310-054b5343f3bc",
+            "source": "Motivation 2 Invest",
+            "publishedAt": "2022-11-13T18:38:01Z",
+            "durationSeconds": 4778,
+            "url": "https://podcasts.apple.com/ie/podcast/rare-warren-buffett-speech-on-investing-and-life-2003/id1578724996?i=1000586022172",
+            "feedUrl": "https://anchor.fm/s/656eea78/podcast/rss"
+          },
+          "playbackRepair": {
+            "checkedAt": "2026-11-11"
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

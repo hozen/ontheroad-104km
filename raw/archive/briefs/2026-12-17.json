@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-17",
+  "theme": "从客户的选择到舞台的创造",
+  "items": [
+    {
+      "title": "What Customers Really Value—and Why Leaders Keep Getting It Wrong",
+      "sourceUrl": "https://podcasts.apple.com/us/podcast/what-customers-really-value-and-why-leaders-keep/id392348547?i=1000800985793",
+      "type": "podcast",
+      "source": "HBR IdeaCast",
+      "rights": "link-only",
+      "section": "primary",
+      "id": "apple:1000800985793"
+    },
+    {
+      "title": "The future of Vietnam’s coffee",
+      "sourceUrl": "https://podcasts.apple.com/us/podcast/the-future-of-vietnams-coffee/id262026947?i=1000806755777",
+      "type": "podcast",
+      "source": "BBC Learning English / 6 Minute English",
+      "rights": "link-only",
+      "section": "primary",
+      "id": "apple:1000806755777"
+    },
+    {
+      "title": "S4 E2: MAMMA MIA! with Kyle Cox, Charlie Garton and Eddie Turner",
+      "sourceUrl": "https://podcasts.apple.com/gb/podcast/s4-e2-mamma-mia-with-kyle-cox-charlie-garton-and-eddie-turner/id1722276256?i=1000797622747",
+      "type": "podcast",
+      "source": "The Delfont Mackintosh Theatres Podcast",
+      "rights": "link-only",
+      "section": "primary",
+      "id": "apple:1000797622747"
+    }
+  ]
+}

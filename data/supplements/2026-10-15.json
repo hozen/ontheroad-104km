@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-10-15",
+    "preparedAt": "2026-11-07"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-10-15": {
+      "editionType": "discovery-radio",
+      "theme": "播客资料补录 · 2026年11月7日整理",
+      "primaryTheme": "按节目发表日期归档，并非当日推荐",
+      "primary": [
+        {
+          "id": "flightcast:01M4782E2HS3CAH5B71G0KB9KB",
+          "type": "podcast",
+          "title": "Phone Addiction Scientist: Doing This Gives You An Hour Back Every Day! | Dr Sahar Yousef",
+          "source": "The Diary Of A CEO with Steven Bartlett · 英语",
+          "category": "播客资料补录",
+          "durationSeconds": 8032,
+          "duration": "133:52",
+          "originalPublishedDate": "2026-10-15",
+          "originalPublishedAt": "2026-10-15T05:00:00+00:00",
+          "dateBasis": "节目 RSS 发布时间，按北京时间归档；2026-11-07 整理",
+          "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M4782E2HS3CAH5B71G0KB9KB.mp3",
+          "directAudio": true,
+          "url": "https://podcasts.apple.com/us/podcast/phone-addiction-scientist-doing-this-gives-you-an/id1291423644?i=1000796433193&uo=4",
+          "linkLabel": "原节目 ↗",
+          "why": "Sahar Yousef 讨论手机使用与注意力。 按首次发布日期归档，2026年11月7日整理。"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": []
+    }
+  }
+}

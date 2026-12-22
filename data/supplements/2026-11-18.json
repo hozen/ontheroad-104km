@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-18",
+    "preparedAt": "2026-11-13"
+  },
+  "week": {
+    "label": "104km radio"
+  },
+  "days": {
+    "2026-11-18": {
+      "editionType": "discovery-radio",
+      "theme": "空气里的线索",
+      "primaryTheme": "为什么天气预报说会下雨，你所在的街区却没下？",
+      "discoveryTheme": "一股闻过的气味，怎样变成一支有名字的香水？",
+      "primary": [
+        {
+          "id": "690ca11cd99642be96c88fa0",
+          "title": "气候失序的世界里，我们如何试着读懂天气？",
+          "source": "精选奇遇记",
+          "durationSeconds": 2548,
+          "originalPublishedAt": "2025-11-06T22:00:00.000Z",
+          "audio": "https://media.xyzcdn.net/672080aebad346ebe638b50d/lsFgILN2sh2pgTtCvhdw2BsgvwN6.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/690ca11cd99642be96c88fa0",
+          "type": "podcast",
+          "category": "天气观察",
+          "duration": "42:28",
+          "originalPublishedDate": "2025-11-07",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-18",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "大气科学博士生科普航从自制气象站讲到天气预报为何有时感觉不准，并用花期错乱说明身边可观察的变化。",
+          "selection": "discovery"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "67b1f3b005a90dfd0dd6e2a4",
+          "title": "Vol.17 独立调香师的自我修养，当香水千篇一律，他把爱好变成职业",
+          "source": "液态电波",
+          "durationSeconds": 2663,
+          "originalPublishedAt": "2025-02-16T14:54:31.883Z",
+          "audio": "https://media.xyzcdn.net/65a6b1beec3538f0d2b54008/lpVP6ILGqYl3lOb81QbYHsHN42hX.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/67b1f3b005a90dfd0dd6e2a4",
+          "type": "podcast",
+          "category": "独立调香",
+          "duration": "44:23",
+          "originalPublishedDate": "2025-02-16",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-18",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "独立调香师狐狸回顾从香水爱好者到创立个人品牌的经历，并谈到《季风情话》等三个风格不同的系列。",
+          "selection": "known"
+        }
+      ]
+    }
+  }
+}

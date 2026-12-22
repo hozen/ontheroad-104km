@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-10-27",
+    "edition": "discovery-radio",
+    "preparedAt": "2026-10-26",
+    "theme": "好作品是怎么做出来的"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-10-27": {
+      "editionType": "discovery-radio",
+      "label": "TUESDAY",
+      "theme": "好作品是怎么做出来的",
+      "primaryTheme": "从工程到设计：想法如何成为作品",
+      "discoveryTheme": "听见幕后：电影、音乐与自然",
+      "primary": [
+        {
+          "id": "686a208a93fd2d72b8c0e93b",
+          "type": "podcast",
+          "title": "杨硕：妙动科技，特斯拉Optimus，CMU，大疆，无人机，人形机器人",
+          "source": "WhynotTV Podcast",
+          "creator": "何泰然 / 杨硕",
+          "category": "科技与工程",
+          "selection": "known",
+          "description": "从大疆飞控、CMU 研究到机器人创业，听杨硕讲自己的工程道路。",
+          "why": "从大疆飞控、CMU 研究到机器人创业，听杨硕讲自己的工程道路。",
+          "duration": "89:41",
+          "durationSeconds": 5381,
+          "durationEvidence": "Publisher episode metadata; browser playback verification recorded separately",
+          "originalPublishedAt": "2025-07-06T07:28:42.861Z",
+          "originalPublishedDate": "2025-07-06",
+          "recommendedDate": "2026-10-27",
+          "url": "https://www.xiaoyuzhoufm.com/episode/686a208a93fd2d72b8c0e93b",
+          "audio": "https://media.xyzcdn.net/686a1832222ae2de21fea940/ln3n5Ijpa6q1v4No7mcqp1E84puX.m4a",
+          "directAudio": true,
+          "verified": true,
+          "loginRequired": false,
+          "evaluationBasis": "Publisher description and metadata, not a full-episode listening review"
+        },
+        {
+          "id": "68b80ec25faf368659d4ca9d",
+          "type": "podcast",
+          "title": "008. 无印良品MUJI口中的远方，是一场都市幻象又何妨？",
+          "source": "余光Post",
+          "creator": "余光Post",
+          "category": "品牌与设计",
+          "selection": "discovery",
+          "description": "从设计美学到商业取舍，重新认识无印良品的品牌故事。",
+          "why": "从设计美学到商业取舍，重新认识无印良品的品牌故事。",
+          "duration": "42:09",
+          "durationSeconds": 2529,
+          "durationEvidence": "Publisher episode metadata; browser playback verification recorded separately",
+          "originalPublishedAt": "2025-09-04T00:31:28.294Z",
+          "originalPublishedDate": "2025-09-04",
+          "recommendedDate": "2026-10-27",
+          "url": "https://www.xiaoyuzhoufm.com/episode/68b80ec25faf368659d4ca9d",
+          "audio": "https://media.xyzcdn.net/681c83a7bc513c8ef4844ef6/lpJPhbSZliRfCaTdRPhZW4hXG82f.m4a",
+          "directAudio": true,
+          "verified": true,
+          "loginRequired": false,
+          "evaluationBasis": "Publisher description and metadata, not a full-episode listening review"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "5e280fa8418a84a0461f95c1",
+          "type": "podcast",
+          "title": "Vol.114 录音师职业揭秘",
+          "source": "电影不无聊",
+          "creator": "电影不无聊 / 漪漪",
+          "category": "电影创作",
+          "selection": "known",
+          "description": "参与《推拿》《闯入者》的录音师漪漪，讲电影声音的制作与工作趣闻。",
+          "why": "参与《推拿》《闯入者》的录音师漪漪，讲电影声音的制作与工作趣闻。",
+          "duration": "72:00",
+          "durationSeconds": 4320,
+          "durationEvidence": "Publisher episode metadata; browser playback verification recorded separately",
+          "originalPublishedAt": "2015-05-31T16:03:55.000Z",
+          "originalPublishedDate": "2015-06-01",
+          "recommendedDate": "2026-10-27",
+          "url": "https://www.xiaoyuzhoufm.com/episode/5e280fa8418a84a0461f95c1",
+          "audio": "https://media.xyzcdn.net/ltC0SeOCqwvQ2umeab5IbJNjJVZs.m4a",
+          "directAudio": true,
+          "verified": true,
+          "loginRequired": false,
+          "evaluationBasis": "Publisher description and metadata, not a full-episode listening review"
+        },
+        {
+          "id": "68aa9ad5293471fed427a7fe",
+          "type": "podcast",
+          "title": "005 | 座头鲸之歌",
+          "source": "听起来不错！",
+          "creator": "迪卡普里鑫",
+          "category": "生物声学与音乐史",
+          "selection": "discovery",
+          "description": "从一段海洋录音到一张唱片，听鲸歌如何走进音乐与公众视野。",
+          "why": "从一段海洋录音到一张唱片，听鲸歌如何走进音乐与公众视野。",
+          "duration": "44:31",
+          "durationSeconds": 2671,
+          "durationEvidence": "Publisher episode metadata; browser playback verification recorded separately",
+          "originalPublishedAt": "2025-08-24T04:54:55.029Z",
+          "originalPublishedDate": "2025-08-24",
+          "recommendedDate": "2026-10-27",
+          "url": "https://www.xiaoyuzhoufm.com/episode/68aa9ad5293471fed427a7fe",
+          "audio": "https://media.xyzcdn.net/678a8c969b619eecc7bf6c1f/loxA2ZOo9peeDBrFISnReB--OQ8h.m4a",
+          "directAudio": true,
+          "verified": true,
+          "loginRequired": false,
+          "evaluationBasis": "Publisher description and metadata, not a full-episode listening review"
+        }
+      ],
+      "dateNote": "OCT 27"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-12-04",
+    "preparedAt": "2026-11-30"
+  },
+  "week": {
+    "label": "104km radio"
+  },
+  "days": {
+    "2026-12-04": {
+      "editionType": "discovery-radio",
+      "theme": "名字与位置",
+      "primaryTheme": "一个病名，怎么影响 1.7 亿人怎么被看待、怎么求助？",
+      "discoveryTheme": "在两个国家工作的年轻人，怎么谈各自的处境？",
+      "primary": [
+        {
+          "id": "6af56c823caef3b52f54a61d",
+          "title": "从多囊到PMOS —— 一个名字如何困住、也可能松动1.7亿女性的处境",
+          "source": "解困",
+          "durationSeconds": 3781,
+          "originalPublishedAt": "2026-11-12T07:44:46.141Z",
+          "audio": "https://media.xyzcdn.net/637a32ac8aca86a6d2f3d56c/lu925zf80O1JNcc1rUdcBJyR-6yK.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6af56c823caef3b52f54a61d",
+          "type": "podcast",
+          "category": "医学与社会",
+          "duration": "63:01",
+          "originalPublishedDate": "2026-11-12",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-12-04",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "2026 年 5 月，多囊卵巢综合征（PCOS）正式更名为多内分泌代谢卵巢综合征（PMOS）。患者、医学研究者、媒体传播三个视角一起谈：一个名字怎样把疾病误读到生殖问题上，改名之后对 1.7 亿人的处境又真的松动多少。",
+          "selection": "discovery"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "6b082d99d234c4df10084f14",
+          "title": "EP29:聊一聊中澳青年对话 - 对谈Michelle和Yifan",
+          "source": "她如是说ThusSheSpoke",
+          "durationSeconds": 4143,
+          "originalPublishedAt": "2026-11-26T13:14:08.907Z",
+          "audio": "https://media.xyzcdn.net/69200540b07f7a61deaf9cde/lq__08dWg7NlljuNnBkZbXyCQCLB.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6b082d99d234c4df10084f14",
+          "type": "podcast",
+          "category": "跨文化职场",
+          "duration": "69:03",
+          "originalPublishedDate": "2026-11-26",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-12-04",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "中澳青年对话每年从两国挑 30 位 25 到 40 岁的职业中期人士交流，已经办了十六年。两位参与者 Michelle 与 Yifan 讲这个二轨机制里到底聊什么，以及一个在悉尼做 AI 创业、一个做大健康客户经理的人，怎么看待跨文化职场里的位置。",
+          "selection": "discovery"
+        }
+      ]
+    }
+  }
+}

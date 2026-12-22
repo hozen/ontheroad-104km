@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-06",
+    "preparedAt": "2026-11-05"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-06": {
+      "editionType": "discovery-radio",
+      "theme": "苏州山外，听见山里",
+      "primaryTheme": "出发前听山路，回来再看园林里的山水。",
+      "discoveryTheme": "从一个听树人的经历，到一棵树的声音。",
+      "primary": [
+        {
+          "id": "6a0bd7ade1eb34a939ab222b",
+          "type": "podcast",
+          "title": "【No.29】去山野“找虐”，去自由“撒野”——无锡苏州徒步线路测评",
+          "source": "旅事不爽",
+          "creator": "小红秘书 / 丽晶 / 昊哥",
+          "category": "苏锡山路 · 出发前",
+          "selection": "known",
+          "why": "去程首选：三位徒步者聊乌石古道、常熟虞山和五峰山的难度、风景与踩坑。把别人的实走经历，变成自己选择节奏的参照；节目含危险路段经历，不作路线导航。",
+          "description": "2026 年 5 月的经验分享，不能代替当天开放、天气与路况信息。尚未确定具体目的山，不假定本次走节目里的路线。",
+          "duration": "1:03:46",
+          "durationSeconds": 3826,
+          "originalPublishedAt": "2026-05-19T03:56:38.034Z",
+          "originalPublishedDate": "2026-05-19",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-06",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6a0bd7ade1eb34a939ab222b",
+          "audio": "https://media.xyzcdn.net/66d7bb0ad1ac091080b791ed/ls_7vwWRz3sVYvTo0GV0dh-s5j_C.m4a",
+          "directAudio": true,
+          "loginRequired": false
+        },
+        {
+          "id": "67e4bcc1af5840b3339abdb4",
+          "type": "podcast",
+          "title": "由苏州园林看中国古典园林的基本文化品格",
+          "source": "上栋下宇",
+          "creator": "林SIR",
+          "category": "苏州园林 · 短听",
+          "selection": "known",
+          "why": "回程短听：古建摄影与研究者林SIR从苏州园林讲营建理念。刚从真山回来，再想一想：为什么人还想在庭院里造出另一片山水？",
+          "description": "创作者讲述，非建筑师访谈；不要求额外安排园林游览。",
+          "duration": "20:56",
+          "durationSeconds": 1256,
+          "originalPublishedAt": "2025-03-27T03:24:37.047Z",
+          "originalPublishedDate": "2025-03-27",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-06",
+          "url": "https://www.xiaoyuzhoufm.com/episode/67e4bcc1af5840b3339abdb4",
+          "audio": "https://media.xyzcdn.net/67e3ec8868978fae0e41ba60/liKMOvO8WEd56Giy0QqqAFrq6MEv.m4a",
+          "directAudio": true,
+          "loginRequired": false
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "6a685c7b56a3f3491ba63b1b",
+          "type": "podcast",
+          "title": "全职「听树人」：我和我追求的人生，总重13克。",
+          "source": "趁热交换",
+          "creator": "袁西 West / 趁热交换",
+          "category": "创作者本人 · 听见山林",
+          "selection": "known",
+          "why": "声音采集者袁西本人聊第一次听树为何只收获蚊子包，以及女儿怎样把他带进这份工作。08:09 听榉树，23:13 听创作缘起；标题“13克”是嘉宾的比喻。",
+          "description": "在浙江录制的自然声音采集者访谈，并非苏州当地录音。标题中的说法不作为科学事实。",
+          "duration": "48:36",
+          "durationSeconds": 2916,
+          "originalPublishedAt": "2026-07-28T11:07:49.170Z",
+          "originalPublishedDate": "2026-07-28",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-06",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6a685c7b56a3f3491ba63b1b",
+          "audio": "https://media.xyzcdn.net/64e5c5803fa4090b740be864/lq8QFz0ZVQ3fjVvT3omsxuxbvefE.m4a",
+          "directAudio": true,
+          "loginRequired": false
+        },
+        {
+          "id": "6a77357dc4079d62c57f56ec",
+          "type": "podcast",
+          "title": "022 | 一棵树，听起来什么样？",
+          "source": "听起来不错！",
+          "creator": "迪卡普里鑫",
+          "category": "声音艺术 · 换一种观察",
+          "selection": "discovery",
+          "why": "25分钟探索项：从树叶一路听到树根，比较接触式麦克风、地听器怎样改变耳朵里的森林。03:00 可直接进入树叶段；下山后再听，想想今天漏掉了什么声音。",
+          "description": "创作者研究、解说与声音编排作品，非被介绍录音师的本人访谈。选择的是免费正片，不是另售的近两小时纯声音番外。",
+          "duration": "25:05",
+          "durationSeconds": 1505,
+          "originalPublishedAt": "2026-08-09T12:30:00.000Z",
+          "originalPublishedDate": "2026-08-09",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-06",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6a77357dc4079d62c57f56ec",
+          "audio": "https://media.xyzcdn.net/678a8c969b619eecc7bf6c1f/ljw48UGDkg-L7026B_VWsW2WJgwa.m4a",
+          "directAudio": true,
+          "loginRequired": false
+        }
+      ],
+      "compiledAt": "2026-11-05",
+      "provenanceNote": "11月6日新增四集，供往返途中任选；原有收藏与已排期节目保留。"
+    }
+  }
+}

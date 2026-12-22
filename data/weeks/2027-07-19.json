@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-07-19",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-07-19": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 07月19日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1zg4y1z7JT",
+          "type": "video",
+          "title": "【川叔翻译】2000年MacWorld乔布斯发布G4 Cube电脑",
+          "source": "B站 · 木木竖竖竖",
+          "url": "https://www.bilibili.com/video/BV1zg4y1z7JT/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1zg4y1z7JT&page=1&autoplay=0&danmaku=0",
+          "duration": "7:32",
+          "durationSeconds": 452,
+          "category": "收藏回听 · 原活动公开日",
+          "selection": "known",
+          "originalPublishedDate": "2000-07-19",
+          "versionPublishedDate": "2020-05-01",
+          "recommendedDate": "2027-07-19",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "乔布斯在 2000 年 Macworld 展示 Power Mac G4 Cube。 回听依据：原活动公开日 2000-07-19；当前播放版本上线 2020-05-01。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "活动日期出处 ↗",
+              "url": "https://www.apple.com/newsroom/2000/07/19Apple-Introduces-Revolutionary/"
+            },
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://www.apple.com/newsroom/2000/07/19Apple-Introduces-Revolutionary/"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "原活动公开日",
+          "introduction": "乔布斯在 2000 年 Macworld 展示 Power Mac G4 Cube。",
+          "themes": [
+            "design"
+          ],
+          "scheduleBasisDate": "2000-07-19",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "原活动公开日",
+            "basisDate": "2000-07-19",
+            "sourceUrl": "https://www.apple.com/newsroom/2000/07/19Apple-Introduces-Revolutionary/",
+            "versionPublishedDate": "2020-05-01",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zg4y1z7JT",
+            "originalDateVerified": true
+          }
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

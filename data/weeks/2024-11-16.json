@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2024-11-16",
+    "preparedAt": "2026-11-07"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2024-11-16": {
+      "editionType": "discovery-radio",
+      "theme": "播客资料补录 · 2026年11月7日整理",
+      "primaryTheme": "按节目发表日期归档，并非当日推荐",
+      "primary": [
+        {
+          "id": "9f38a600-a36a-11ef-83b5-6384f8ebacfa",
+          "type": "podcast",
+          "title": "488- Either Way I Win",
+          "source": "InvestED Podcast · 英语",
+          "category": "播客资料补录",
+          "durationSeconds": 462,
+          "duration": "7:42",
+          "originalPublishedDate": "2024-11-16",
+          "originalPublishedAt": "2024-11-16T02:37:19+00:00",
+          "dateBasis": "节目 RSS 发布时间，按北京时间归档；2026-11-07 整理",
+          "audio": "https://traffic.megaphone.fm/INVESTED2130757817.mp3?updated=1731724956",
+          "directAudio": true,
+          "url": "https://podcasts.apple.com/us/podcast/either-way-i-win/id1008452319?i=1000677141938&uo=4",
+          "linkLabel": "原节目 ↗",
+          "why": "Danielle Town 讨论如何面对不同结果。 按首次发布日期归档，2026年11月7日整理。"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": []
+    }
+  }
+}

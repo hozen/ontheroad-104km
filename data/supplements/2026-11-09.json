@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-09",
+    "preparedAt": "2026-11-07",
+    "enrichedAt": "2026-11-08",
+    "seriesScheduledAt": "2026-11-08",
+    "footballAddedAt": "2026-11-08"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-09": {
+      "editionType": "discovery-radio",
+      "theme": "价格与表达",
+      "primaryTheme": "客户说会买，和真正付费之间差在哪？",
+      "discoveryTheme": "画画从哪里开始，才不会被技巧门槛挡住？",
+      "primary": [
+        {
+          "id": "6a4e17b02e335a35a81013dd",
+          "type": "podcast",
+          "title": "Vol.219 大连造船厂队：工人足球的铁血荣光",
+          "source": "不懂球",
+          "category": "中国足球 · 大连的足球记忆",
+          "selection": "discovery",
+          "durationSeconds": 3448,
+          "duration": "57:28",
+          "originalPublishedAt": "2026-07-08T10:24:45.348Z",
+          "originalPublishedDate": "2026-07-08",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-09",
+          "audio": "https://media.xyzcdn.net/61b81f4e80b6bc0ab3cda82b/lojkeD4UzWJN8mq04YPs3XRDIOke.m4a",
+          "directAudio": true,
+          "url": "https://www.xiaoyuzhoufm.com/episode/6a4e17b02e335a35a81013dd",
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "11月8日中超末轮，大连3比1胜天津，山东3比2胜成都；大连与成都同积52分，凭相互战绩夺冠。两场同时牵动冠军，接着听主播回望大连造船厂队：一座城市的足球热情从哪里来？本节目发表于夺冠之前，并非当日赛事复盘。",
+          "description": "主播讲述大连足球历史，回顾造船厂队的工人足球与时代变迁。赛事比分参考澎湃新闻2026年11月8日报道。",
+          "links": [
+            {
+              "label": "末轮比赛报道 ↗",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34432757"
+            }
+          ]
+        },
+        {
+          "id": "6924d70eda6ad8bb6cf1e815",
+          "type": "podcast",
+          "title": "68. 定价的学问：消费者说会买？那可不一定！",
+          "source": "商业有厘头",
+          "category": "消费定价",
+          "durationSeconds": 3282,
+          "duration": "54:42",
+          "originalPublishedAt": "2025-11-24T22:00:00.000Z",
+          "originalPublishedDate": "2025-11-25",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-09",
+          "audio": "https://jt.ximalaya.com//GKwRIMAM-hKlAZV48wQ7bQp0.m4a?channel=rss&album_id=76165097&track_id=934344523&uid=559264902&jt=https://aod.cos.tx.xmcdn.com/storages/57dc-audiofreehighqps/B4/D8/GKwRIMAM-hKlAZV48wQ7bQp0.m4a",
+          "directAudio": true,
+          "url": "https://www.xiaoyuzhoufm.com/episode/6924d70eda6ad8bb6cf1e815",
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "主播与嘉宾讨论调查答案和实际购买之间的落差，以及价格如何影响选择。"
+        },
+        {
+          "id": "public-xuzidong-modern-2016-01",
+          "type": "video",
+          "title": "许子东讲中国现代文学1 胡适与陈独秀 岭南大学中文课",
+          "source": "YouTube · yinsong8_com（公开课存档）",
+          "creator": "许子东",
+          "category": "系列续听 · 公开课第1/12讲",
+          "selection": "known",
+          "seriesId": "xuzidong-modern-public-2016",
+          "seriesOrder": 1,
+          "seriesTotal": 12,
+          "url": "https://www.youtube.com/watch?v=rGGGtnU0XcI",
+          "embedUrl": "https://www.youtube.com/embed/rGGGtnU0XcI?autoplay=0",
+          "linkLabel": "打开YouTube本讲 ↗",
+          "why": "从胡适与陈独秀进入五四文学革命：新文学为什么要改变语言，又想改变什么？",
+          "description": "许子东本人课堂原声。2016年岭南大学公开课堂的第三方存档，与看理想付费118讲不是同一套。画面较低清，单讲约1—2小时；可暂停后继续。 YouTube与B站均提供原站入口；B站可能提示普通账号登录。",
+          "durationSeconds": 7019,
+          "duration": "1:56:59",
+          "recommendedDate": "2026-11-09",
+          "dateBasis": "用户指定从2026-11-09起每天一讲",
+          "loginRequired": false,
+          "access": "public-video-no-paid-course",
+          "links": [
+            {
+              "label": "完整排期 · 12讲 ↗",
+              "url": "series-xuzidong.html"
+            },
+            {
+              "label": "下一讲 · 2026-11-10 →",
+              "url": "?archive=2026-11-10&date=2026-11-10"
+            },
+            {
+              "label": "B站备用 · 同一讲 ↗",
+              "url": "https://www.bilibili.com/video/BV1Lx41117ds/?p=1"
+            }
+          ],
+          "backupVersionPublishedDate": "2017-02-28",
+          "durationSource": "B站相同课堂存档的秒级时长",
+          "originalPublishedDateNote": "2016年9—12月课堂（具体讲授日未核实）"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "6a240b0a7444b572223465b3",
+          "type": "podcast",
+          "title": "001.普通人为什么需要创作？",
+          "source": "野由",
+          "category": "日常创作",
+          "durationSeconds": 4221,
+          "duration": "70:21",
+          "originalPublishedAt": "2026-06-06T12:07:05.669Z",
+          "originalPublishedDate": "2026-06-06",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-09",
+          "audio": "https://media.xyzcdn.net/69f0cc0139bdd1087b6111a5/lnjI0vxmCGU1L9D8ehBB8Fle6g2g.m4a",
+          "directAudio": true,
+          "url": "https://www.xiaoyuzhoufm.com/episode/6a240b0a7444b572223465b3",
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "几位画画的朋友分享从临摹到写生，如何把“画得不像”变成自己的表达。"
+        },
+        {
+          "id": "63b5a12596276498ecd709ed",
+          "type": "podcast",
+          "title": "Ep.74 拟音师的世界：世间万物都在说话",
+          "source": "姐姐说",
+          "creator": "笑晨 / 姐姐说",
+          "category": "声音与职业",
+          "selection": "known",
+          "why": "如果数字音效已经很多，为什么电影还需要拟音师？听笑晨讲从跨城拜师到剧场现场拟音，留意“先学做饭”的入门要求。 拟音师本人访谈；从物件声音进入另一种创作方式。",
+          "description": "拟音师本人访谈；从物件声音进入另一种创作方式。",
+          "durationSeconds": 2980,
+          "duration": "49:40",
+          "originalPublishedAt": "2023-01-04T15:01:42.000Z",
+          "originalPublishedDate": "2023-01-04",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-09",
+          "url": "https://www.xiaoyuzhoufm.com/episode/63b5a12596276498ecd709ed",
+          "linkLabel": "在小宇宙收听 ↗",
+          "audio": "https://tk.wavpub.com/WPDL_WsZjErQeNuBtZuvUBtkEZbJcuVaXHHHafuuQYTeKSYeLrSRvxWPRgyUHJr-fd.mp3",
+          "directAudio": true,
+          "loginRequired": false
+        }
+      ]
+    }
+  }
+}

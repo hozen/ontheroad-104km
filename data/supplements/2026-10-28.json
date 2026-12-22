@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-10-28",
+    "preparedAt": "2026-10-27",
+    "anniversaryOf": "2025-10-28",
+    "anniversaryDateBasis": "Official event local date"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-10-28": {
+      "editionType": "discovery-radio",
+      "theme": "历史上的今天 · 2025 → 2026",
+      "primaryTheme": "从一年前的公开承诺，观察判断怎样接受时间检验",
+      "primary": [
+        {
+          "id": "openai-live-20251028",
+          "type": "video",
+          "title": "历史上的今天 · Sam Altman：一年之前，怎样谈 AI 的下一步？",
+          "source": "OpenAI 官方频道 · 英语原声",
+          "url": "https://www.youtube.com/watch?v=ngDCxlZcecw",
+          "linkLabel": "观看官方完整回放 ↗",
+          "duration": "1:02:15",
+          "durationSeconds": 3735,
+          "category": "历史上的今天 · 2025 年 10 月 28 日",
+          "selection": "discovery",
+          "why": "把研究目标、资金投入和组织治理放在一起听：一年前提出的目标，哪些可以用今天的证据检验？",
+          "description": "Sam Altman、Jakub Pachocki 与 Wojciech Zaremba 的公开直播问答。按官方记录的活动当地日期 2025 年 10 月 28 日选入；回放于次日上传。回听当年的研究、产品与治理目标，不预设预测已经实现。YouTube 如要求登录，请进入原站观看。 官方禁止站外嵌入，请用下方按钮进入 YouTube 原站。",
+          "links": [
+            {
+              "label": "官方活动日期与回放出处 ↗",
+              "url": "https://openai.com/index/built-to-benefit-everyone/"
+            }
+          ],
+          "originalPublishedDateNote": "活动 2025-10-28（当地）；YouTube 回放 2025-10-29"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "compiledAt": "2026-10-27",
+      "provenanceNote": "同月同日回听 · 活动当地日期 2025-10-28；追加到 2026-10-28 清单。原有节目保留，自由选择，不必全部听完。"
+    }
+  }
+}

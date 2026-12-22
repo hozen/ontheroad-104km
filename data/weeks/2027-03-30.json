@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-03-30",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-03-30": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 03月30日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV12MZBYNEnb",
+          "type": "video",
+          "title": "1991年乔布斯 NeXT 内部视频 | 1991 Steve Jobs on marketing strategy (NeXT internal video)",
+          "source": "B站 · 三十岁了还没去过美国",
+          "url": "https://www.bilibili.com/video/BV12MZBYNEnb/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV12MZBYNEnb&page=1&autoplay=0&danmaku=0",
+          "duration": "18:12",
+          "durationSeconds": 1092,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2025-03-30",
+          "recommendedDate": "2027-03-30",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "1991 年 NeXT 内部视频，乔布斯讨论营销策略。 回听依据：当前播放版本真实上线日 2025-03-30；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV12MZBYNEnb"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "1991 年 NeXT 内部视频，乔布斯讨论营销策略。",
+          "themes": [
+            "business",
+            "marketing"
+          ],
+          "scheduleBasisDate": "2025-03-30",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2025-03-30",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12MZBYNEnb",
+            "versionPublishedDate": "2025-03-30",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12MZBYNEnb",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        },
+        {
+          "id": "collection-BV1by4y1t7G4",
+          "type": "video",
+          "title": "2017-2021年查理·芒格Daily Journal 股东大会",
+          "source": "B站 · 昵称可用李涛",
+          "url": "https://www.bilibili.com/video/BV1by4y1t7G4/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1by4y1t7G4&page=1&autoplay=0&danmaku=0",
+          "duration": "1:59:05",
+          "durationSeconds": 7145,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2021-03-30",
+          "recommendedDate": "2027-03-30",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "2017 至 2021 年 Daily Journal 股东大会合集。 回听依据：当前播放版本真实上线日 2021-03-30；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1by4y1t7G4"
+            }
+          ],
+          "playlist": [
+            {
+              "page": 1,
+              "title": "查理芒格2021年Daily Journal股东大会中文字幕",
+              "duration": "1:59:05",
+              "durationSeconds": 7145,
+              "url": "https://www.bilibili.com/video/BV1by4y1t7G4/?p=1",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1by4y1t7G4&page=1&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 2,
+              "title": "查理·芒格2021年Daily Journal 股东大会",
+              "duration": "1:59:05",
+              "durationSeconds": 7145,
+              "url": "https://www.bilibili.com/video/BV1by4y1t7G4/?p=2",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1by4y1t7G4&page=2&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 3,
+              "title": "查理·芒格2020年Daily Journal 股东大会",
+              "duration": "2:06:46",
+              "durationSeconds": 7606,
+              "url": "https://www.bilibili.com/video/BV1by4y1t7G4/?p=3",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1by4y1t7G4&page=3&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 4,
+              "title": "查理·芒格2019年Daily Journal股东大会",
+              "duration": "1:59:57",
+              "durationSeconds": 7197,
+              "url": "https://www.bilibili.com/video/BV1by4y1t7G4/?p=4",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1by4y1t7G4&page=4&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 5,
+              "title": "查理·芒格2017年Daily Journal股东大会",
+              "duration": "2:06:09",
+              "durationSeconds": 7569,
+              "url": "https://www.bilibili.com/video/BV1by4y1t7G4/?p=5",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1by4y1t7G4&page=5&autoplay=0&danmaku=0"
+            }
+          ],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "2017 至 2021 年 Daily Journal 股东大会合集。",
+          "themes": [
+            "investing"
+          ],
+          "scheduleBasisDate": "2021-03-30",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2021-03-30",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1by4y1t7G4",
+            "versionPublishedDate": "2021-03-30",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1by4y1t7G4",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

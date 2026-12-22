@@ -1,0 +1,218 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-02-11",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-02-11": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 02月11日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1dmcsznEBA",
+          "type": "video",
+          "title": "1994年-2025年巴菲特股东大会中文原声持续更新",
+          "source": "B站 · 商业评论家一单某人",
+          "url": "https://www.bilibili.com/video/BV1dmcsznEBA/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dmcsznEBA&page=1&autoplay=0&danmaku=0",
+          "duration": "2:26:20",
+          "durationSeconds": 8780,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2026-02-11",
+          "recommendedDate": "2027-02-11",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "巴菲特股东大会中文配音合集，另收录部分演讲及评论。 回听依据：当前播放版本真实上线日 2026-02-11；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dmcsznEBA"
+            }
+          ],
+          "playlist": [
+            {
+              "page": 1,
+              "title": "1994年巴菲特股东大会中文原声",
+              "duration": "2:26:20",
+              "durationSeconds": 8780,
+              "url": "https://www.bilibili.com/video/BV1dmcsznEBA/?p=1",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dmcsznEBA&page=1&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 2,
+              "title": "1995年巴菲特股东大会沃伦中文原声",
+              "duration": "2:05:29",
+              "durationSeconds": 7529,
+              "url": "https://www.bilibili.com/video/BV1dmcsznEBA/?p=2",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dmcsznEBA&page=2&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 3,
+              "title": "1996年巴菲特股东大会沃伦中文原声",
+              "duration": "2:04:23",
+              "durationSeconds": 7463,
+              "url": "https://www.bilibili.com/video/BV1dmcsznEBA/?p=3",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dmcsznEBA&page=3&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 4,
+              "title": "1997年巴菲特股东大会沃伦中文原声",
+              "duration": "2:55:10",
+              "durationSeconds": 10510,
+              "url": "https://www.bilibili.com/video/BV1dmcsznEBA/?p=4",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dmcsznEBA&page=4&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 5,
+              "title": "1998年巴菲特股东大会沃伦中文原声",
+              "duration": "2:41:22",
+              "durationSeconds": 9682,
+              "url": "https://www.bilibili.com/video/BV1dmcsznEBA/?p=5",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dmcsznEBA&page=5&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 6,
+              "title": "1999年巴菲特股东大会沃伦中文原声",
+              "duration": "2:48:06",
+              "durationSeconds": 10086,
+              "url": "https://www.bilibili.com/video/BV1dmcsznEBA/?p=6",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dmcsznEBA&page=6&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 7,
+              "title": "2000年巴菲特股东大会沃伦中文原声",
+              "duration": "4:55:22",
+              "durationSeconds": 17722,
+              "url": "https://www.bilibili.com/video/BV1dmcsznEBA/?p=7",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dmcsznEBA&page=7&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 8,
+              "title": "2001年巴菲特股东大会沃伦中文原声",
+              "duration": "5:14:18",
+              "durationSeconds": 18858,
+              "url": "https://www.bilibili.com/video/BV1dmcsznEBA/?p=8",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dmcsznEBA&page=8&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 9,
+              "title": "2002年巴菲特股东大会沃伦中文原声",
+              "duration": "5:08:27",
+              "durationSeconds": 18507,
+              "url": "https://www.bilibili.com/video/BV1dmcsznEBA/?p=9",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dmcsznEBA&page=9&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 10,
+              "title": "2003年巴菲特股东大会沃伦中文原声",
+              "duration": "4:17:58",
+              "durationSeconds": 15478,
+              "url": "https://www.bilibili.com/video/BV1dmcsznEBA/?p=10",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dmcsznEBA&page=10&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 11,
+              "title": "2004年巴菲特股东大会沃伦中文原声",
+              "duration": "4:30:45",
+              "durationSeconds": 16245,
+              "url": "https://www.bilibili.com/video/BV1dmcsznEBA/?p=11",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dmcsznEBA&page=11&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 12,
+              "title": "2005年巴菲特股东大会沃伦中文原声",
+              "duration": "3:58:45",
+              "durationSeconds": 14325,
+              "url": "https://www.bilibili.com/video/BV1dmcsznEBA/?p=12",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dmcsznEBA&page=12&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 13,
+              "title": "2006年巴菲特股东大会沃伦中文原声",
+              "duration": "3:58:24",
+              "durationSeconds": 14304,
+              "url": "https://www.bilibili.com/video/BV1dmcsznEBA/?p=13",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dmcsznEBA&page=13&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 14,
+              "title": "2007年巴菲特股东大会沃伦中文原声",
+              "duration": "4:05:40",
+              "durationSeconds": 14740,
+              "url": "https://www.bilibili.com/video/BV1dmcsznEBA/?p=14",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dmcsznEBA&page=14&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 15,
+              "title": "2008年巴菲特股东大会沃伦中文原声",
+              "duration": "2:21:34",
+              "durationSeconds": 8494,
+              "url": "https://www.bilibili.com/video/BV1dmcsznEBA/?p=15",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dmcsznEBA&page=15&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 16,
+              "title": "讲透商业底层巴菲特佛罗里达大学演讲沃伦中文原声",
+              "duration": "1:04:24",
+              "durationSeconds": 3864,
+              "url": "https://www.bilibili.com/video/BV1dmcsznEBA/?p=16",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dmcsznEBA&page=16&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 17,
+              "title": "95岁巴菲特谈特斯拉亚马逊和谷歌",
+              "duration": "21:55",
+              "durationSeconds": 1315,
+              "url": "https://www.bilibili.com/video/BV1dmcsznEBA/?p=17",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dmcsznEBA&page=17&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 18,
+              "title": "芒格谈为什么努力一生最终还是输",
+              "duration": "41:20",
+              "durationSeconds": 2480,
+              "url": "https://www.bilibili.com/video/BV1dmcsznEBA/?p=18",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dmcsznEBA&page=18&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 19,
+              "title": "芒格谈为什么新兴行业能改变世界的行业未必能让你赚到钱",
+              "duration": "32:57",
+              "durationSeconds": 1977,
+              "url": "https://www.bilibili.com/video/BV1dmcsznEBA/?p=19",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dmcsznEBA&page=19&autoplay=0&danmaku=0"
+            }
+          ],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "巴菲特股东大会中文配音合集，另收录部分演讲及评论。",
+          "themes": [
+            "investing",
+            "companies"
+          ],
+          "scheduleBasisDate": "2026-02-11",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2026-02-11",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dmcsznEBA",
+            "versionPublishedDate": "2026-02-11",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dmcsznEBA",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

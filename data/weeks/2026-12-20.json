@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-12-20",
+    "preparedAt": "2026-12-20"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-12-20": {
+      "editionType": "discovery-radio",
+      "theme": "竞争优势与城市记忆",
+      "primaryTheme": "如何识别可持续的优势",
+      "discoveryTheme": "英国文化与科学短听",
+      "primary": [
+        {
+          "id": "6a4f2bb32e335a35a81074dc",
+          "type": "podcast",
+          "title": "什么才是真正的好生意？茅台深度拆解，护城河分析，AI投研 ft. 老脸",
+          "source": "非线性增长",
+          "creator": "非线性增长 / 老脸",
+          "language": "zh",
+          "category": "商业模式与资本效率",
+          "durationSeconds": 4629,
+          "duration": "1:17:09",
+          "originalPublishedAt": "2026-07-09T05:09:01+00:00",
+          "originalPublishedDate": "2026-07-09",
+          "recommendedDate": "2026-12-20",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6a4f2bb32e335a35a81074dc",
+          "linkLabel": "原节目 ↗",
+          "audio": "https://media.xyzcdn.net/698785443fe0b83ce25d0b46/llg8ax_7o905FPaa2MKy_p4kviiX.m4a",
+          "directAudio": false,
+          "why": "将品牌、规模、转换成本、特许与资本效率放在同一框架里，用具体企业说明比较优势的来源。把嘉宾框架当作待验证的假设，不是投资结论；注意节目赞助及潜在持仓利益冲突。",
+          "selectionBasis": "近期讨论",
+          "description": "小宇宙播客「非线性增长」2026-07-09 发布，以茅台为例拆解护城河、品牌与资本效率；公开音频来自小宇宙单集页。未完整收听。",
+          "links": [],
+          "dateBasis": "原始发布"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "xyz:699bcbe04e8f18df12a14ef9",
+          "type": "podcast",
+          "title": "6: 误入时光隧道，穿越千年的英国之旅",
+          "source": "游荡日志 WanderLog.FM",
+          "creator": "乐天 / 橄榄",
+          "language": "zh",
+          "category": "英国历史与艺术",
+          "durationSeconds": 3764,
+          "duration": "1:02:44",
+          "originalPublishedAt": "2026-02-23T03:29:35+00:00",
+          "originalPublishedDate": "2026-02-23",
+          "recommendedDate": "2026-12-20",
+          "url": "https://wanderlog.fm/@WanderLogFM/episodes/6-time-travel-through-uk-history",
+          "linkLabel": "原节目 ↗",
+          "audio": "https://wanderlog.fm/audio/@WanderLogFM/6-time-travel-through-uk-history.mp3",
+          "directAudio": true,
+          "why": "以旅行者视角将古罗马、诺曼历史与博物馆串联，特别适合从透纳的画作理解英国工业时代的城市记忆。",
+          "selectionBasis": "日程/探索",
+          "description": "WanderLog.FM 第 6 期，2026-02-23 发布，用一条时间线串起英格兰千年历史。音源来自发行方公开 RSS；未完整收听。",
+          "links": [
+            {
+              "label": "原节目页 ↗",
+              "url": "https://wanderlog.fm/@WanderLogFM/episodes/6-time-travel-through-uk-history"
+            }
+          ],
+          "dateBasis": "原始发布"
+        },
+        {
+          "id": "apple:1000807751661",
+          "type": "podcast",
+          "title": "2027 science to watch, plus 2026's biggest stories",
+          "source": "NPR Short Wave",
+          "creator": "Regina G. Barber / NPR science reporters",
+          "language": "en",
+          "category": "短英语与科学",
+          "durationSeconds": 887,
+          "duration": "14:47",
+          "originalPublishedAt": "2026-12-16T08:00:00+00:00",
+          "originalPublishedDate": "2026-12-16",
+          "recommendedDate": "2026-12-20",
+          "url": "https://podcasts.apple.com/us/podcast/2027-science-to-watch-plus-2026s-biggest-stories/id1482575855?i=1000807751661",
+          "linkLabel": "原节目 ↗",
+          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/2e6a43a3-007e-4608-a13d-5253582e5a4f/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=2e6a43a3-007e-4608-a13d-5253582e5a4f&feed=F0qJcgXZ&t=podcast&e=nx-s1-6069919&p=510351&d=887&size=14193520",
+          "directAudio": true,
+          "why": "年末科学记者回顾今年的发现并展望下一年，听自然英文而非考试练习。",
+          "selectionBasis": "探索",
+          "description": "NPR Short Wave 2026-12-16 发布，NPR 科学记者回顾 2026 并展望 2027。音源来自 NPR 官方 RSS；未完整收听。",
+          "links": [
+            {
+              "label": "NPR 节目页 ↗",
+              "url": "https://www.npr.org/2026/12/16/nx-s1-6069919/science-stories-2026-ai-el-nino-outbreak"
+            }
+          ],
+          "dateBasis": "原始发布"
+        }
+      ]
+    }
+  }
+}

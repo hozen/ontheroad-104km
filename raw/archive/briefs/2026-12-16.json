@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-16",
+  "theme": "从原声理解世界：效率、判断与语言",
+  "items": [
+    {
+      "title": "36th Annual Graham & Dodd Event with Li Lu '96, Founder and Chairman of Himalaya Capital",
+      "sourceUrl": "https://www.youtube.com/watch?v=YRhnX_JAbC8",
+      "type": "video",
+      "source": "Columbia Business School",
+      "rights": "link-only",
+      "section": "primary",
+      "id": "youtube:YRhnX_JAbC8"
+    },
+    {
+      "title": "Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]",
+      "sourceUrl": "https://podcasts.apple.com/tw/podcast/ben-asher-spector-inside-the-ai-lab-teaching-models/id1154105909?i=1000806775373",
+      "type": "podcast",
+      "source": "Invest Like the Best / Colossus",
+      "rights": "link-only",
+      "section": "primary",
+      "id": "apple:1000806775373"
+    },
+    {
+      "title": "Why are we all so stressed?",
+      "sourceUrl": "https://podcasts.apple.com/us/podcast/why-are-we-all-so-stressed/id262026947?i=1000763226550",
+      "type": "podcast",
+      "source": "BBC Learning English / 6 Minute English",
+      "rights": "link-only",
+      "section": "primary",
+      "id": "apple:1000763226550"
+    },
+    {
+      "title": "Rosetta Stone",
+      "sourceUrl": "https://podcasts.apple.com/us/podcast/rosetta-stone/id351096296?i=1000083450495",
+      "type": "podcast",
+      "source": "BBC / A History of the World in 100 Objects",
+      "rights": "link-only",
+      "section": "primary",
+      "id": "apple:1000083450495"
+    }
+  ]
+}

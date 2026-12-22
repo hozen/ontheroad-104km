@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-10-04",
+    "preparedAt": "2026-10-27",
+    "historicalBackfill": true,
+    "editorialBasis": "Retrospective holiday listening; later releases explicitly marked"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-10-04": {
+      "editionType": "discovery-radio",
+      "theme": "把注意力从价格移回人生",
+      "label": "2026-10-04",
+      "date": "2026-10-04",
+      "primaryTheme": "文明与个人：有哪些进步，值得保持乐观？",
+      "discoveryTheme": "",
+      "primary": [
+        {
+          "id": "cnbc-7000324837",
+          "type": "video",
+          "title": "芒格最后一次 CNBC 访谈：错误、文明与人生难关",
+          "source": "CNBC · Becky Quick 对谈 Charlie Munger",
+          "url": "https://buffett.cnbc.com/video/2023/12/05/charlie-mungers-final-cnbc-interview.html",
+          "durationSeconds": 6277,
+          "duration": "1:44:37",
+          "category": "本人原声 · 视频访谈",
+          "selection": "known",
+          "why": "除了投资，听他怎样看文明的进步、自己本可以做得更好的地方，以及人生最困难的时刻。",
+          "description": "2023 年 11 月 14 日录制，英语本人原声，官方加长版 1:44:37。点下方按钮进入 CNBC 原生播放器，可暂停和拖动进度。适合分两次看。",
+          "linkLabel": "在 CNBC 看原访谈 ↗",
+          "originalPublishedDateNote": "2023-12-05（加长版页面）"
+        }
+      ],
+      "discoveryPrograms": [],
+      "compiledAt": "2026-10-27",
+      "provenanceNote": "十一假期专题补编 · 每天一部，按自己的节奏回听。选用假期前已公开的原声资料。"
+    }
+  }
+}

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>On the Road · 104KM</title>
+  <link rel="stylesheet" href="css/styles.css?v=20261216-english-radio">
+<style>.collection-playlist{display:block;max-width:100%;width:100%;padding:12px;margin:10px 0;background:#1b2028;color:#eee;border:1px solid #555;border-radius:8px}.playlist-label{display:block;min-width:0}.discovery-item{min-width:0}</style></head>
+<body>
+
+<noscript>
+  <div style="background:#b91c1c;color:#fff;padding:16px 24px;font-family:sans-serif;text-align:center;">
+    104km requires JavaScript. Please enable JavaScript in your browser settings.
+  </div>
+</noscript>
+
+<!-- PHASE 3C: Archive banner (shown only in archive mode) -->
+<div class="archive-banner" id="archive-banner" style="display:none">
+  Viewing archived week of <span id="archive-date-label"></span>
+</div>
+
+<div class="page-wrapper">
+
+  <!-- =====================================================
+       HEADER — all layouts
+       ===================================================== -->
+  <!-- PHASE 3C: Weekly theme bar (live weeks only) -->
+  <div class="week-theme" id="week-theme" style="display:none">
+    THIS WEEK: <span id="week-theme-text"></span>
+  </div>
+
+  <header class="site-header">
+    <!-- Brand block links back to the latest homepage from every page/archive view -->
+    <a class="header-brand brand-home-link" href="./" aria-label="返回 104km 电台首页" title="返回 104km 电台首页">
+      <div class="brand-name">104KM</div>
+      <div class="brand-tagline">On the Road</div>
+    </a>
+
+    <div class="header-center">
+      <div class="header-day" id="header-day">—</div>
+      <div class="header-week" id="header-week">—</div>
+    </div>
+
+    <nav class="header-nav">
+      <span class="preview-date-label" id="preview-date-label">PREVIEW</span>
+      <button class="nav-arrow" id="nav-prev" aria-label="Previous week" disabled>‹</button>
+      <button class="nav-arrow" id="nav-next" aria-label="Next week" disabled>›</button>
+      <button class="radio-play" id="radio-play" aria-label="Play 中国之声" title="Play 中国之声 · CNR1" onclick="toggleRadioPanel()">
+        <span class="radio-icon-play">▶</span><span class="radio-icon-pause">⏸</span>
+        <span class="radio-label">中国之声</span>
+        <span class="radio-pulse"></span>
+      </button>
+      <button class="radio-english" id="radio-english" type="button" aria-label="英文广播与短新闻" aria-expanded="false" aria-controls="radio-directory" title="英文广播与短新闻（官方站外入口）">
+        <span class="radio-english-icon" aria-hidden="true">🌐</span><span class="radio-english-label">英文广播</span>
+      </button>
+
+    </nav>
+  </header>
+
+  <!-- =====================================================
+       APP — three layouts, CSS shows only one at a time
+       ===================================================== -->
+  <div id="app">
+
+    <!-- NO DEBUG BAR - responsive fail-safe is pure CSS -->
+
+    <!-- ===== CAR MODE ===== -->
+    <div class="car-layout">
+      <div class="car-main">
+        <div class="car-now" id="now-render"></div>
+        <div class="car-bottom">
+          <div class="car-next-col" id="next-render"></div>
+          <div class="car-discovery-col" id="discovery-today-render"></div>
+        </div>
+        <div class="car-later" id="later-render"></div>
+        <div class="car-discovery-world">
+          <div class="discovery-world-title">发现更多</div>
+          <div class="discovery-cards-grid" id="discovery-world-render"></div>
+        </div>
+      </div>
+      <!-- Radio station panel -->
+      <div class="radio-station-panel" id="radio-station-panel" style="display:none">
+        <div class="radio-panel-header">
+          <span>📻 广播</span>
+          <button class="radio-panel-close" onclick="window.__104km_closeRadioPanel()" aria-label="关闭">×</button>
+        </div>
+        <div class="radio-panel-stations" id="radio-panel-stations"></div>
+        <div class="radio-panel-player" id="radio-panel-player"></div>
+      </div>
+    </div><!-- end car-layout -->
+
+    <!-- ===== PHONE MODE ===== -->
+    <div class="phone-layout">
+      <div class="phone-main">
+        <section id="phone-now-render"></section>
+        <section id="phone-next-render"></section>
+        <section id="phone-discovery-today-render"></section>
+        <section id="phone-later-render"></section>
+        <section class="phone-discovery-world">
+          <div class="discovery-world-title">发现更多</div>
+          <div class="discovery-cards-grid" id="phone-discovery-world-render"></div>
+        </section>
+      </div>
+      <!-- Radio station panel -->
+      <div class="radio-station-panel" id="radio-station-panel-phone" style="display:none">
+        <div class="radio-panel-header">
+          <span>📻 广播</span>
+          <button class="radio-panel-close" onclick="window.__104km_closeRadioPanel()" aria-label="关闭">×</button>
+        </div>
+        <div class="radio-panel-stations" id="radio-panel-stations-phone"></div>
+        <div class="radio-panel-player" id="radio-panel-player-phone"></div>
+      </div>
+    </div><!-- end phone-layout -->
+
+    <!-- ===== DESKTOP / iPAD ===== -->
+    <div class="desktop-layout">
+      <div class="desktop-grid">
+        <div class="desktop-now-col">
+          <div class="desktop-section-header">NOW</div>
+          <div id="desktop-now-render"></div>
+        </div>
+        <div class="desktop-later-col">
+          <div class="desktop-section-header">LATER</div>
+          <div id="desktop-later-render"></div>
+        </div>
+        <div class="desktop-discovery-col">
+          <div class="desktop-section-header">频道二</div>
+          <div id="desktop-discovery-today-render"></div>
+        </div>
+        <div class="desktop-discovery-world">
+          <div class="discovery-world-title">发现更多</div>
+          <div class="discovery-cards-grid" id="desktop-discovery-world-render"></div>
+        </div>
+      </div>
+    </div><!-- end desktop-layout -->
+
+  </div><!-- end #app -->
+
+</div><!-- end .page-wrapper -->
+
+<script src="js/components.js?v=20261105-external-play"></script>
+<script src="js/discovery-edition.js?v=20261129-alternates"></script>
+<script src="js/edition-history.js?v=20261105-supplements"></script>
+<script src="js/site-config.js"></script>
+<script src="js/app.js?v=20261216-english-radio"></script>
+</body>
+</html>

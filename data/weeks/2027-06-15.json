@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-06-15",
+    "preparedAt": "2026-11-08"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-06-15": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 06月15日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-GKTrU3w4NVI",
+          "type": "video",
+          "title": "Steve Jobs talks about “simplicity in design”, IDCA, 1983",
+          "source": "YouTube · Steve Jobs Archive",
+          "url": "https://www.youtube.com/watch?v=GKTrU3w4NVI",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/GKTrU3w4NVI?autoplay=0",
+          "duration": "原站显示为准（未核实）",
+          "category": "收藏回听 · 原活动公开日",
+          "selection": "known",
+          "originalPublishedDate": "1983-06-15",
+          "versionPublishedDate": "2025-03-06",
+          "recommendedDate": "2027-06-15",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "乔布斯在 1983 年国际设计会议上谈设计中的简洁。 回听依据：原活动公开日 1983-06-15；当前播放版本上线 2025-03-06。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://archiveaspen.org/collection/steve-jobs-1983-idca-conference-speech/"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "原活动公开日",
+          "introduction": "乔布斯在 1983 年国际设计会议上谈设计中的简洁。",
+          "themes": [
+            "design"
+          ],
+          "scheduleBasisDate": "1983-06-15",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "原活动公开日",
+            "basisDate": "1983-06-15",
+            "sourceUrl": "https://archiveaspen.org/collection/steve-jobs-1983-idca-conference-speech/",
+            "versionPublishedDate": "2025-03-06",
+            "versionSourceUrl": "https://www.youtube.com/watch?v=GKTrU3w4NVI",
+            "originalDateVerified": true
+          }
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

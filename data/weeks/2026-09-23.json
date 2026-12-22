@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-09-23",
+    "preparedAt": "2026-10-27",
+    "anniversaryOf": "2014-09-23",
+    "anniversaryDateBasis": "Event local date"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-09-23": {
+      "editionType": "discovery-radio",
+      "theme": "历史上的今天 · 收藏回听",
+      "primaryTheme": "重听当年的现场，找一个今天仍值得追问的问题",
+      "primary": [
+        {
+          "id": "anniversary-2014-09-23-BV1cb421n7mP-p1",
+          "type": "video",
+          "title": "历史上的今天 · Sam Altman 与 Dustin Moskovitz：为什么要创业？",
+          "source": "斯坦福 CS183B 第一课 · 英语原声／中英字幕",
+          "url": "https://www.bilibili.com/video/BV1cb421n7mP/?p=1",
+          "linkLabel": "观看字幕原声版 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cb421n7mP&page=1&autoplay=0&danmaku=0",
+          "duration": "43:53",
+          "durationSeconds": 2633,
+          "category": "历史上的今天 · 2014-09-23",
+          "selection": "discovery",
+          "why": "如果产品只让少数人非常喜欢，是否比让很多人觉得还行更有价值？从创业动机与产品判断开始听。",
+          "description": "Jobs Research 的创业课收藏，第 1 集；不是整套课程的总时长。课程于 2014 年 9 月 23 日开讲，按活动当地日期同日回听。字幕合集发布于 2024 年 6 月 29 日，当前分集于 2025 年 9 月更新；字幕属于后期版本。",
+          "links": [
+            {
+              "label": "YC 原始课堂录像 ↗",
+              "url": "https://www.youtube.com/watch?v=CBYhVcO4WgI"
+            }
+          ],
+          "recommendedDate": "2026-09-23",
+          "originalPublishedDateNote": "2014-09-23（活动当地日期；字幕版日期见说明）"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "compiledAt": "2026-10-27",
+      "provenanceNote": "2014-09-23 的现场，按同月同日补入 2026-09-23。"
+    }
+  }
+}

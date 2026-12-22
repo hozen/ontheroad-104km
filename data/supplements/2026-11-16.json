@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-16",
+    "preparedAt": "2026-11-08",
+    "expandedAt": "2026-11-13"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-16": {
+      "editionType": "discovery-radio",
+      "theme": "从店里学来的事",
+      "primaryTheme": "帆布袋定制订单又小又急，工厂怎么接？",
+      "primary": [
+        {
+          "id": "6a57a6a7a4972c496dfc6b7d",
+          "title": "67 现在做电商还有机会吗？复盘普通人如何从0起步，在1688做出年营收千万的好生意",
+          "source": "中国好生意",
+          "durationSeconds": 3083,
+          "originalPublishedAt": "2026-07-15T15:58:40.846Z",
+          "audio": "https://media.xyzcdn.net/62a44d14273a9f1de2a38c24/loXsIQS78uxI0Mp7bKMb5sn6v1IF.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6a57a6a7a4972c496dfc6b7d",
+          "type": "podcast",
+          "category": "定制生意",
+          "duration": "51:23",
+          "originalPublishedDate": "2026-07-15",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-16",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "陈文国从做自行车喇叭改做帆布袋，把裁切、印刷和缝纫串起来，才接得住小批量、短交期的定制单。",
+          "selection": "known"
+        },
+        {
+          "id": "9f38a600-a36a-11ef-83b5-6384f8ebacfa",
+          "type": "podcast",
+          "title": "488- Either Way I Win",
+          "source": "InvestED Podcast · 英语",
+          "category": "历史节目回听",
+          "durationSeconds": 462,
+          "duration": "7:42",
+          "originalPublishedDate": "2024-11-16",
+          "originalPublishedAt": "2024-11-16T02:37:19+00:00",
+          "dateBasis": "节目 RSS 发布时间（北京时间）同月同日回听",
+          "audio": "https://traffic.megaphone.fm/INVESTED2130757817.mp3?updated=1731724956",
+          "directAudio": true,
+          "url": "https://podcasts.apple.com/us/podcast/either-way-i-win/id1008452319?i=1000677141938&uo=4",
+          "linkLabel": "原节目 ↗",
+          "why": "Danielle Town 讨论如何面对不同结果。",
+          "recommendedDate": "2026-11-16",
+          "movedFromDate": "2024-11-16",
+          "scheduleBasisDate": "2024-11-16",
+          "description": "原节目发布于 2024-11-16T02:37:19+00:00；从原日历 2024-11-16 迁入 2026-11-16 对应月日回听，原始音源及历史档案保留。"
+        }
+      ],
+      "discoveryTheme": "开过奶茶店的人，会做出怎样的经营游戏？",
+      "discoveryPrograms": [
+        {
+          "id": "64db3e0880c9ec4c5f52c57c",
+          "title": "因为一杯奶茶，我从大厂离职后开始做独游",
+          "source": "游戏制造者",
+          "durationSeconds": 3924,
+          "originalPublishedAt": "2023-08-15T08:57:42.905Z",
+          "audio": "https://media.xyzcdn.net/ljKggOY5BRJxWJHmrcOuMmuTw_XB.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/64db3e0880c9ec4c5f52c57c",
+          "type": "podcast",
+          "category": "独立游戏",
+          "duration": "65:24",
+          "originalPublishedDate": "2023-08-15",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-16",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "暴走孔明离开游戏行业开了三年奶茶店，关店后和熊熊制作《杯杯倒满》。25:31 聊实体门店的经验如何变成游戏机制。",
+          "selection": "known"
+        }
+      ],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

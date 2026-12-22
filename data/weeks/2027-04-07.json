@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-04-07",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-04-07": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 04月07日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1n8R2Y3EVv",
+          "type": "video",
+          "title": "李录北大光华演讲：深度解析价值投资在中国的理解与应用。看完受益无穷！",
+          "source": "B站 · 价投复利研习社",
+          "url": "https://www.bilibili.com/video/BV1n8R2Y3EVv/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1n8R2Y3EVv&page=1&autoplay=0&danmaku=0",
+          "duration": "2:22:13",
+          "durationSeconds": 8533,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2025-04-07",
+          "recommendedDate": "2027-04-07",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "李录北大演讲，讨论中国与价值投资。 回听依据：当前播放版本真实上线日 2025-04-07；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1n8R2Y3EVv"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "李录北大演讲，讨论中国与价值投资。",
+          "themes": [
+            "investing",
+            "china"
+          ],
+          "scheduleBasisDate": "2025-04-07",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2025-04-07",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1n8R2Y3EVv",
+            "versionPublishedDate": "2025-04-07",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1n8R2Y3EVv",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

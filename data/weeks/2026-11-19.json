@@ -1,0 +1,449 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-19",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-19": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 11月19日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1es411W7uv",
+          "type": "video",
+          "title": "「经典」苹果 apple 80年代视频合集",
+          "source": "B站 · Apple资讯集",
+          "url": "https://www.bilibili.com/video/BV1es411W7uv/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=1&autoplay=0&danmaku=0",
+          "duration": "4:54",
+          "durationSeconds": 294,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2016-11-19",
+          "recommendedDate": "2026-11-19",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "苹果 1980 年代企业、产品和广告影像合集。 回听依据：当前播放版本真实上线日 2016-11-19；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1es411W7uv"
+            }
+          ],
+          "playlist": [
+            {
+              "page": 1,
+              "title": "steve Jobs 30th Birthday video (1985)",
+              "duration": "4:54",
+              "durationSeconds": 294,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=1",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=1&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 2,
+              "title": "Apple concept video about the future - Apple &quot;1997&quot; (1987)",
+              "duration": "7:19",
+              "durationSeconds": 439,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=2",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=2&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 3,
+              "title": "Apple corporate video - John Sculley Answers Three Questions (1989)",
+              "duration": "3:54",
+              "durationSeconds": 234,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=3",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=3&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 4,
+              "title": "Apple Europe corporate video in French - the competitive edge (1983)",
+              "duration": "12:41",
+              "durationSeconds": 761,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=4",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=4&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 5,
+              "title": "Apple France After-Sales-Service promo video - Le Club Apple (1986)",
+              "duration": "14:31",
+              "durationSeconds": 871,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=5",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=5&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 6,
+              "title": "Apple France promo video on Universal Access - Un Apple pour tous (1987)",
+              "duration": "13:04",
+              "durationSeconds": 784,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=6",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=6&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 7,
+              "title": "Apple future concept video - Future Shock (1988)",
+              "duration": "9:50",
+              "durationSeconds": 590,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=7",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=7&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 8,
+              "title": "Apple future concept video - Grey Flannel Navigator (1988)",
+              "duration": "9:00",
+              "durationSeconds": 540,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=8",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=8&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 9,
+              "title": "Apple future concept video - Project 2000 - Computers (1988)",
+              "duration": "9:45",
+              "durationSeconds": 585,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=9",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=9&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 10,
+              "title": "Apple future concept video - Project 2000 - High School 2000 (1988)",
+              "duration": "5:17",
+              "durationSeconds": 317,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=10",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=10&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 11,
+              "title": "Apple Glass concept video from the '80s (1988)",
+              "duration": "1:42",
+              "durationSeconds": 102,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=11",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=11&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 12,
+              "title": "Apple Hypercard promo video (1987)",
+              "duration": "9:38",
+              "durationSeconds": 578,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=12",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=12&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 13,
+              "title": "Apple II Business Graphics software promo video (1982)",
+              "duration": "6:08",
+              "durationSeconds": 368,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=13",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=13&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 14,
+              "title": "Apple II Service video featuring Steve Wozniak - The Shocking Truth (1985)",
+              "duration": "26:29",
+              "durationSeconds": 1589,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=14",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=14&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 15,
+              "title": "Apple II Video Overlay Card promo video (1989)",
+              "duration": "6:05",
+              "durationSeconds": 365,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=15",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=15&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 16,
+              "title": "Apple internal demo video - Her Majesty's Secret Serpent (1989)",
+              "duration": "1:40",
+              "durationSeconds": 100,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=16",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=16&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 17,
+              "title": "Apple internal video - Apple II forever '84 version' (1984)",
+              "duration": "3:43",
+              "durationSeconds": 223,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=17",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=17&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 18,
+              "title": "Apple internal video - Apple II forever '85 version' (1985)",
+              "duration": "9:24",
+              "durationSeconds": 564,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=18",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=18&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 19,
+              "title": "Apple internal video - BlueBuster (1984)",
+              "duration": "4:19",
+              "durationSeconds": 259,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=19",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=19&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 20,
+              "title": "Apple internal video - Leading The Way (1984)",
+              "duration": "3:48",
+              "durationSeconds": 228,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=20",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=20&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 21,
+              "title": "Apple internal video - The making of &quot;1984&quot; aka Skin Ritz (1983)",
+              "duration": "2:44",
+              "durationSeconds": 164,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=21",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=21&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 22,
+              "title": "Apple internal video - The making of &quot;1984&quot; featuring Ridley Scott (1984)",
+              "duration": "9:20",
+              "durationSeconds": 560,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=22",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=22&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 23,
+              "title": "Apple internal video - Time Capsule (1984)",
+              "duration": "2:25",
+              "durationSeconds": 145,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=23",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=23&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 24,
+              "title": "Apple internal video &quot;1944&quot; featuring Steve Jobs as FDR (1984)",
+              "duration": "8:45",
+              "durationSeconds": 525,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=24",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=24&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 25,
+              "title": "Apple internal video about the Macintosh launch (1984)",
+              "duration": "3:24",
+              "durationSeconds": 204,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=25",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=25&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 26,
+              "title": "Apple Lisa introduction video - Soul of a New Machine (1983)",
+              "duration": "6:59",
+              "durationSeconds": 419,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=26",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=26&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 27,
+              "title": "Apple Lisa promo video (1983)",
+              "duration": "15:45",
+              "durationSeconds": 945,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=27",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=27&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 28,
+              "title": "Apple Macintosh introduction video - A revolutionary breakthrough (1984)",
+              "duration": "16:06",
+              "durationSeconds": 966,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=28",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=28&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 29,
+              "title": "Apple Macintosh promo video - Hinduism (1987)",
+              "duration": "4:26",
+              "durationSeconds": 266,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=29",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=29&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 30,
+              "title": "Apple Macintosh promo video (1984)",
+              "duration": "10:00",
+              "durationSeconds": 600,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=30",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=30&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 31,
+              "title": "Apple Macintosh sales kit video - Selling Macintosh (1984)",
+              "duration": "14:27",
+              "durationSeconds": 867,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=31",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=31&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 32,
+              "title": "Apple promo video - Beginner's Luck (1986)",
+              "duration": "17:21",
+              "durationSeconds": 1041,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=32",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=32&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 33,
+              "title": "Apple promo video - Making life better (1983)",
+              "duration": "1:36",
+              "durationSeconds": 96,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=33",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=33&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 34,
+              "title": "Apple promo video - Our Engineers (1988)",
+              "duration": "4:13",
+              "durationSeconds": 253,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=34",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=34&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 35,
+              "title": "Apple tablet concept video - The Knowledge Navigator (1987)",
+              "duration": "5:45",
+              "durationSeconds": 345,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=35",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=35&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 36,
+              "title": "Lavish Apple Macintosh SE sales kit video - Own a Mac. The Movie. (1987)",
+              "duration": "16:33",
+              "durationSeconds": 993,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=36",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=36&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 37,
+              "title": "Macintosh in Business - Domino's Pizza (1988)",
+              "duration": "2:03",
+              "durationSeconds": 123,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=37",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=37&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 38,
+              "title": "Macintosh in Business - Knight-Ridder and the Macintosh (1988)",
+              "duration": "2:04",
+              "durationSeconds": 124,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=38",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=38&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 39,
+              "title": "Macintosh OASIS promo video (1989)",
+              "duration": "16:49",
+              "durationSeconds": 1009,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=39",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=39&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 40,
+              "title": "Macintosh promo video - Business People (1988)",
+              "duration": "9:25",
+              "durationSeconds": 565,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=40",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=40&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 41,
+              "title": "Macintosh promo video - Graphical Interface (1988)",
+              "duration": "5:53",
+              "durationSeconds": 353,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=41",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=41&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 42,
+              "title": "Macintosh promo video - News Interactive (1988)",
+              "duration": "2:18",
+              "durationSeconds": 138,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=42",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=42&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 43,
+              "title": "Macintosh promo video - Macintosh People (1988)",
+              "duration": "3:09",
+              "durationSeconds": 189,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=43",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=43&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 44,
+              "title": "Macintosh promo video - Pencil Test (1988)",
+              "duration": "3:06",
+              "durationSeconds": 186,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=44",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=44&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 45,
+              "title": "Macintosh promo video - Personal Best (1988)",
+              "duration": "4:53",
+              "durationSeconds": 293,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=45",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=45&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 46,
+              "title": "Macintosh promo video on Desktop Publishing - The Discoverers (1989)",
+              "duration": "10:18",
+              "durationSeconds": 618,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=46",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=46&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 47,
+              "title": "Original Macintosh Portable Introduction video (1989)",
+              "duration": "1:31",
+              "durationSeconds": 91,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=47",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=47&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 48,
+              "title": "Apple Macintosh ad (UK) - Things to Do (1985)",
+              "duration": "0:40",
+              "durationSeconds": 40,
+              "url": "https://www.bilibili.com/video/BV1es411W7uv/?p=48",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1es411W7uv&page=48&autoplay=0&danmaku=0"
+            }
+          ],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "苹果 1980 年代企业、产品和广告影像合集。",
+          "themes": [
+            "marketing"
+          ],
+          "scheduleBasisDate": "2016-11-19",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2016-11-19",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1es411W7uv",
+            "versionPublishedDate": "2016-11-19",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1es411W7uv",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

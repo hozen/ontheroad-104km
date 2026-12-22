@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-20",
+    "preparedAt": "2026-11-13"
+  },
+  "week": {
+    "label": "104km radio"
+  },
+  "days": {
+    "2026-11-20": {
+      "editionType": "discovery-radio",
+      "theme": "材料会怎么动",
+      "primaryTheme": "一种新纤维做出来以后，离穿上身还有几道关？",
+      "discoveryTheme": "一米多长的头发，怎样成为舞蹈动作的一部分？",
+      "primary": [
+        {
+          "id": "6aea076697726cd4675c5152",
+          "title": "S1E7｜从分子创新到规模化，“新”纤维如何挑战石油基材料？对话利夫生物 Jerry Luo",
+          "source": "In the Loop",
+          "durationSeconds": 2496,
+          "originalPublishedAt": "2026-11-03T16:40:41.450Z",
+          "audio": "https://media.xyzcdn.net/680f48259b8058875a43b3f2/lrvASmliN2wBlbpK-WfW7lJYYizB.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6aea076697726cd4675c5152",
+          "type": "podcast",
+          "category": "材料与制造",
+          "duration": "41:36",
+          "originalPublishedDate": "2026-11-04",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-20",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "利夫生物的 Jerry Luo 复盘植物基纤维和服装品牌合作的经历：纤维做出来以后，织造、印染和成衣还要各自解决什么，才能按时交付？",
+          "selection": "known"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "6801e77dcdd692da151fe6ae",
+          "title": "EP3.对话肖淇心｜用105cm的长发起舞",
+          "source": "五聊",
+          "durationSeconds": 1401,
+          "originalPublishedAt": "2025-04-18T13:00:00.000Z",
+          "audio": "https://media.xyzcdn.net/67ea4e47abd437632d62ea1d/luUySnIIBmVQj4M5klKl-_IA9z-Q.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6801e77dcdd692da151fe6ae",
+          "type": "podcast",
+          "category": "舞蹈",
+          "duration": "23:21",
+          "originalPublishedDate": "2025-04-18",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-20",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "舞者肖淇心从用一米多长的头发起舞讲起，回顾在《声希》里与不同国家的舞者合作的经历。",
+          "selection": "known"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2024-12-05",
+    "preparedAt": "2026-11-07"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2024-12-05": {
+      "editionType": "discovery-radio",
+      "theme": "播客资料补录 · 2026年11月7日整理",
+      "primaryTheme": "按节目发表日期归档，并非当日推荐",
+      "primary": [
+        {
+          "id": "897f2238-b2b7-11ef-91f3-479530697b1d",
+          "type": "podcast",
+          "title": "491- Google Brainpower",
+          "source": "InvestED Podcast · 英语",
+          "category": "播客资料补录",
+          "durationSeconds": 2873,
+          "duration": "47:53",
+          "originalPublishedDate": "2024-12-05",
+          "originalPublishedAt": "2024-12-05T04:00:35+00:00",
+          "dateBasis": "节目 RSS 发布时间，按北京时间归档；2026-11-07 整理",
+          "audio": "https://traffic.megaphone.fm/INVESTED8147420970.mp3?updated=1733371553",
+          "directAudio": true,
+          "url": "https://podcasts.apple.com/us/podcast/google-brainpower/id1008452319?i=1000679298193&uo=4",
+          "linkLabel": "原节目 ↗",
+          "why": "Phil 和 Danielle Town 讨论投资能力及 Google 相关议题。 按首次发布日期归档，2026年11月7日整理。"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": []
+    }
+  }
+}

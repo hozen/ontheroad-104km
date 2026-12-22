@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-08",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-08": {
+      "editionType": "discovery-radio",
+      "theme": "收藏回听",
+      "primaryTheme": "",
+      "primary": [
+        {
+          "id": "collection-kqjKbPxbsac",
+          "type": "video",
+          "title": "李录：价值投资的知行合一",
+          "source": "YouTube · 小贝价值投资",
+          "url": "https://www.youtube.com/watch?v=kqjKbPxbsac",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/kqjKbPxbsac?autoplay=0",
+          "duration": "未核实",
+          "category": "编辑安排",
+          "selection": "known",
+          "recommendedDate": "2026-11-08",
+          "why": "",
+          "description": "未完整收听",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排",
+          "originalPublishedDateNote": "日期未核实"
+        },
+        {
+          "id": "collection-_-M1HFuqus0",
+          "type": "video",
+          "title": "Li Lu Explains Value Investing",
+          "source": "YouTube · Bald Investor",
+          "url": "https://www.youtube.com/watch?v=_-M1HFuqus0",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/_-M1HFuqus0?autoplay=0",
+          "duration": "未核实",
+          "category": "编辑安排",
+          "selection": "known",
+          "recommendedDate": "2026-11-08",
+          "why": "",
+          "description": "未完整收听",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排",
+          "originalPublishedDateNote": "日期未核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-10-28"
+    }
+  }
+}

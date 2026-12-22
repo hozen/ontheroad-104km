@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-11",
+    "preparedAt": "2026-11-07"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-11": {
+      "editionType": "discovery-radio",
+      "theme": "看见遥远与身边",
+      "primaryTheme": "研究者怎样从爆发信号寻找宇宙线索？",
+      "discoveryTheme": "设计师怎样从城市地标转向具体的日常需求？",
+      "primary": [
+        {
+          "id": "6506bc935c88d24126186248",
+          "type": "podcast",
+          "title": "【02】天体物理博士后：研究宇宙中神秘的爆发",
+          "source": "我是女博士",
+          "category": "天文学探索",
+          "durationSeconds": 2951,
+          "duration": "49:11",
+          "originalPublishedAt": "2023-09-18T00:30:00.000Z",
+          "originalPublishedDate": "2023-09-18",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-11",
+          "audio": "https://media.xyzcdn.net/lsjti2RcXS6imB744qO_XTySQNdR.m4a",
+          "directAudio": true,
+          "url": "https://www.xiaoyuzhoufm.com/episode/6506bc935c88d24126186248",
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "天体物理研究者吕芬讲伽马射线暴、科研工作和自己的求学经历。"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "6ad0b6f4641ef406308c2ea6",
+          "type": "podcast",
+          "title": "当城市不再疯狂生长，他愿意做一个「杂货铺设计师」｜最酷的朋友",
+          "source": "故事FM",
+          "category": "建筑与生活",
+          "durationSeconds": 2547,
+          "duration": "42:27",
+          "originalPublishedAt": "2026-10-15T11:26:58.100Z",
+          "originalPublishedDate": "2026-10-15",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-11",
+          "audio": "https://media.xyzcdn.net/5e280fad418a84a0461fb38b/lqtLvUavRUTIv7by0PlDzGt39ojK.m4a",
+          "directAudio": true,
+          "url": "https://www.xiaoyuzhoufm.com/episode/6ad0b6f4641ef406308c2ea6",
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "建筑师李峰从项目归零讲到为一个想看日落的人设计湖边空间。"
+        }
+      ]
+    }
+  }
+}

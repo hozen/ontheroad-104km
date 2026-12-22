@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-09-22",
+    "preparedAt": "2026-11-07"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-09-22": {
+      "editionType": "discovery-radio",
+      "theme": "播客资料补录 · 2026年11月7日整理",
+      "primaryTheme": "按节目发表日期归档，并非当日推荐",
+      "primary": [
+        {
+          "id": "ea3567a0-b511-11f1-b31a-f738f618d5f9",
+          "type": "podcast",
+          "title": "Gabe Stengel - Building Investing Superintelligence - [Invest Like the Best, EP.492]",
+          "source": "Invest Like the Best with Patrick O'Shaughnessy · 英语",
+          "category": "播客资料补录",
+          "durationSeconds": 3864,
+          "duration": "64:24",
+          "originalPublishedDate": "2026-09-22",
+          "originalPublishedAt": "2026-09-22T08:00:00+00:00",
+          "dateBasis": "节目 RSS 发布时间，按北京时间归档；2026-11-07 整理",
+          "audio": "https://traffic.megaphone.fm/CLS7922860814.mp3",
+          "directAudio": true,
+          "url": "https://colossus.com/episode/building-investing-superintelligence/",
+          "linkLabel": "原节目 ↗",
+          "why": "Rogo 创始人 Gabe Stengel 讨论投资工作中的人工智能。 按首次发布日期归档，2026年11月7日整理。"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": []
+    }
+  }
+}

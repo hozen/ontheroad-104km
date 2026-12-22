@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-11-02",
+    "preparedAt": "2026-11-08"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-11-02": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 11月02日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV14Y4y1r73h",
+          "type": "video",
+          "title": "史蒂夫·乔布斯：最后一件事情 Steve Jobs：One Last Thing",
+          "source": "B站 · 我是全球焦点",
+          "url": "https://www.bilibili.com/video/BV14Y4y1r73h/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV14Y4y1r73h&page=1&autoplay=0&danmaku=0",
+          "duration": "55:48",
+          "durationSeconds": 3348,
+          "category": "收藏回听 · 原节目首播日",
+          "selection": "known",
+          "originalPublishedDate": "2011-11-02",
+          "versionPublishedDate": "2022-05-10",
+          "recommendedDate": "2027-11-02",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "关于乔布斯生平与事业的纪录片《One Last Thing》。 回听依据：原节目首播日 2011-11-02；当前播放版本上线 2022-05-10。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://www.pbs.org/about/about-pbs/blogs/news/steve-jobs-one-last-thing-premieres-on-pbs-wednesday-november-2-following-nova-the-fabric-of-the-cosmos/"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "原节目首播日",
+          "introduction": "关于乔布斯生平与事业的纪录片《One Last Thing》。",
+          "themes": [
+            "life"
+          ],
+          "scheduleBasisDate": "2011-11-02",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "原节目首播日",
+            "basisDate": "2011-11-02",
+            "sourceUrl": "https://www.pbs.org/about/about-pbs/blogs/news/steve-jobs-one-last-thing-premieres-on-pbs-wednesday-november-2-following-nova-the-fabric-of-the-cosmos/",
+            "versionPublishedDate": "2022-05-10",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14Y4y1r73h",
+            "originalDateVerified": true
+          }
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

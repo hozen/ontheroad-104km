@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-10-28",
+    "edition": "discovery-radio",
+    "preparedAt": "2026-10-27",
+    "theme": "熟悉的东西，还有另一种读法"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-10-28": {
+      "editionType": "discovery-radio",
+      "label": "WEDNESDAY",
+      "theme": "熟悉的东西，还有另一种读法",
+      "primaryTheme": "一本书、一处遗址：价值如何被看见？",
+      "discoveryTheme": "一句话、一种气味：感受怎样传给别人？",
+      "primary": [
+        {
+          "id": "6a30f8424233e62bc54abc65",
+          "type": "podcast",
+          "title": "60平米，两个人：如何开一家独立书店？| 隐藏菜单 20",
+          "source": "隐藏菜单 Off Menu",
+          "creator": "Tobby / 一斤 / 李马克",
+          "category": "小店经营",
+          "selection": "known",
+          "description": "店主讲低库存、选书和收入来源：当货架不追畅销榜，一家60平方米的书店靠什么活下来？",
+          "why": "店主讲低库存、选书和收入来源：当货架不追畅销榜，一家60平方米的书店靠什么活下来？",
+          "duration": "63:25",
+          "durationSeconds": 3805,
+          "originalPublishedAt": "2026-06-23T16:00:00.000Z",
+          "originalPublishedDate": "2026-06-24",
+          "recommendedDate": "2026-10-28",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6a30f8424233e62bc54abc65",
+          "audio": "https://media.xyzcdn.net/68765271b7c1cbb4c41f62ca/lg9PhWHbndaCyU8rupAUgNqHj63E.m4a",
+          "directAudio": true,
+          "verified": true,
+          "loginRequired": false,
+          "evaluationBasis": "Publisher metadata and description; not full-episode listening review"
+        },
+        {
+          "id": "65fcf65f2d9eae5d0a50b631",
+          "type": "podcast",
+          "title": "EP132 当考古现场变成博物馆，我们离历史更近了吗？",
+          "source": "Talk三联",
+          "creator": "张星云 / 薛芃 / 艾江涛 / 陈璐",
+          "category": "考古与公共文化",
+          "selection": "discovery",
+          "description": "三联记者把目光从镇馆之宝移向遗址本身：文物搬走以后，原来的地方还能告诉我们什么？",
+          "why": "三联记者把目光从镇馆之宝移向遗址本身：文物搬走以后，原来的地方还能告诉我们什么？",
+          "duration": "64:57",
+          "durationSeconds": 3897,
+          "originalPublishedAt": "2024-03-23T09:00:00.000Z",
+          "originalPublishedDate": "2024-03-23",
+          "recommendedDate": "2026-10-28",
+          "url": "https://www.xiaoyuzhoufm.com/episode/65fcf65f2d9eae5d0a50b631",
+          "audio": "https://media.xyzcdn.net/lnFSZn-U_rM1uxuv7ccIMYixi_Zj.m4a",
+          "directAudio": true,
+          "verified": true,
+          "loginRequired": false,
+          "evaluationBasis": "Publisher metadata and description; not full-episode listening review"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "6a65a9536356eb2d9be881a1",
+          "type": "podcast",
+          "title": "对话美国青年译者：世界越分裂，越不要失去对彼此的好奇",
+          "source": "解困",
+          "creator": "陆安德 / 红心 / 梦茹",
+          "category": "文学与跨文化经历",
+          "selection": "known",
+          "description": "青年译者陆安德谈一句中文反复翻译的取舍，以及从语言学习走进另一种生活的经历。",
+          "why": "青年译者陆安德谈一句中文反复翻译的取舍，以及从语言学习走进另一种生活的经历。",
+          "duration": "90:31",
+          "durationSeconds": 5431,
+          "originalPublishedAt": "2026-07-26T06:46:01.943Z",
+          "originalPublishedDate": "2026-07-26",
+          "recommendedDate": "2026-10-28",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6a65a9536356eb2d9be881a1",
+          "audio": "https://media.xyzcdn.net/637a32ac8aca86a6d2f3d56c/lgxIaFrSGoLRiV9Zqezn8EEb_aVK.m4a",
+          "directAudio": true,
+          "verified": true,
+          "loginRequired": false,
+          "evaluationBasis": "Publisher metadata and description; not full-episode listening review"
+        },
+        {
+          "id": "6363aa68910f1acc8e48d57a",
+          "type": "podcast",
+          "title": "Vol.12 和调香师聊聊关于香水的一切",
+          "source": "Podcast 退相干",
+          "creator": "Clara / Meng / Ximing",
+          "category": "嗅觉与日常观察",
+          "selection": "discovery",
+          "description": "从嗅觉训练到香评实验，听同一种气味为什么会被写成不同的故事；可以只练习观察，不必购买香水。",
+          "why": "从嗅觉训练到香评实验，听同一种气味为什么会被写成不同的故事；可以只练习观察，不必购买香水。",
+          "duration": "62:56",
+          "durationSeconds": 3776,
+          "originalPublishedAt": "2022-11-05T02:00:00.000Z",
+          "originalPublishedDate": "2022-11-05",
+          "recommendedDate": "2026-10-28",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6363aa68910f1acc8e48d57a",
+          "audio": "https://media.xyzcdn.net/llyV2eUNcaFR5PHxhfIfes4TGPka.m4a",
+          "directAudio": true,
+          "verified": true,
+          "loginRequired": false,
+          "evaluationBasis": "Publisher metadata and description; not full-episode listening review"
+        }
+      ],
+      "dateNote": "OCT 28"
+    }
+  }
+}

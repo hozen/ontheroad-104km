@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-29",
+    "preparedAt": "2026-11-08"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-29": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 11月29日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1C64y1X7ma",
+          "type": "video",
+          "title": "李录老师 2019北大演讲《价值投资》，思想盛宴，建议赶快看！",
+          "source": "B站 · 昵称正确使用方法",
+          "url": "https://www.bilibili.com/video/BV1C64y1X7ma/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1C64y1X7ma&page=1&autoplay=0&danmaku=0",
+          "duration": "2:22:50",
+          "durationSeconds": 8570,
+          "category": "收藏回听 · 原演讲日（后期版本另列）",
+          "selection": "known",
+          "originalPublishedDate": "2019-11-29",
+          "versionPublishedDate": "2021-06-18",
+          "recommendedDate": "2026-11-29",
+          "why": "同一场节目在收藏里有 5 个上传版本，这里只排最完整的一份（2:22:50）；其余版本折叠在卡片下方，随时可以换。",
+          "description": "李录 2019 年北京大学价值投资演讲。 回听依据：原演讲日（后期版本另列） 2019-11-29；当前播放版本上线 2021-06-18。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://www.longriverinv.com/thought/the-practice-of-value-investing-by-li-lu"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "原演讲日（后期版本另列）",
+          "introduction": "李录 2019 年北京大学价值投资演讲。",
+          "themes": [
+            "investing"
+          ],
+          "scheduleBasisDate": "2019-11-29",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "原演讲日（后期版本另列）",
+            "basisDate": "2019-11-29",
+            "sourceUrl": "https://www.longriverinv.com/thought/the-practice-of-value-investing-by-li-lu",
+            "versionPublishedDate": "2021-06-18",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1C64y1X7ma",
+            "originalDateVerified": true
+          },
+          "alternateVersions": [
+            {
+              "id": "collection-BV13j2YYNENn",
+              "title": "李录北大经典演讲：价值投资如何做到知行合一，投资中的智慧，太经典了",
+              "source": "B站 · B站名人演说堂",
+              "duration": "2:22:17",
+              "durationSeconds": 8537,
+              "url": "https://www.bilibili.com/video/BV13j2YYNENn/",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV13j2YYNENn&page=1&autoplay=0&danmaku=0",
+              "uploadedOn": "2024-10-14",
+              "parts": ""
+            },
+            {
+              "id": "collection-BV1BN4y137Ax",
+              "title": "李录北大经典演讲：做好投资 必须知行合一",
+              "source": "B站 · 基金经理说",
+              "duration": "2:22:17",
+              "durationSeconds": 8537,
+              "url": "https://www.bilibili.com/video/BV1BN4y137Ax/",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1BN4y137Ax&page=1&autoplay=0&danmaku=0",
+              "uploadedOn": "2022-06-23",
+              "parts": ""
+            },
+            {
+              "id": "collection-BV11GoWBDEew",
+              "title": "李录2019年北大讲座【高清精校版】（上）：价值投资的知行合一",
+              "source": "B站 · 芒格书院",
+              "duration": "1:24:23",
+              "durationSeconds": 5063,
+              "url": "https://www.bilibili.com/video/BV11GoWBDEew/?p=1",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV11GoWBDEew&page=1&autoplay=0&danmaku=0",
+              "uploadedOn": "2026-04-22",
+              "parts": ""
+            },
+            {
+              "id": "collection-kqjKbPxbsac",
+              "title": "李录：价值投资的知行合一",
+              "source": "YouTube · 小贝价值投资",
+              "duration": "原站显示为准（未核实）",
+              "url": "https://www.youtube.com/watch?v=kqjKbPxbsac",
+              "embedUrl": "https://www.youtube.com/embed/kqjKbPxbsac?autoplay=0",
+              "uploadedOn": "2025-10-15",
+              "parts": ""
+            }
+          ]
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

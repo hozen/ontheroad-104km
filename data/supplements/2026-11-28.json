@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-28",
+    "preparedAt": "2026-11-28"
+  },
+  "week": {
+    "label": "104km radio"
+  },
+  "days": {
+    "2026-11-28": {
+      "editionType": "discovery-radio",
+      "theme": "周末加餐：把一个下午交给长录音",
+      "primaryTheme": "同一套方法换到另一个市场会怎样——李录 2015 年在北大讲价值投资在中国",
+      "discoveryTheme": "十年搭档怎么讲另一个十年——Jony Ive 谈与乔布斯共事",
+      "primary": [
+        {
+          "category": "收藏回听 · 编辑安排",
+          "why": "李录讲的是价值投资换到中国市场之后会撞上什么：不是理念复述，而是具体环境里怎么判断、怎么下手。",
+          "description": "李录 2015 年北大演讲，主题是价值投资在中国的展望。 本日为周末加餐的编辑安排，不作为“历史上的今天”；保留原视频版本，未完整收听。",
+          "recommendedDate": "2026-11-28",
+          "dateBasis": "编辑安排",
+          "selection": "known",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "id": "collection-BV1vz9DBTERq",
+          "type": "video",
+          "title": "李录2015北大演讲《价值投资在中国的展望》（完整版带字幕）",
+          "source": "B站 · 与复利同行",
+          "url": "https://www.bilibili.com/video/BV1vz9DBTERq/?p=1",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1vz9DBTERq&page=1&autoplay=0&danmaku=0",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "duration": "1:36:00",
+          "durationSeconds": 5760,
+          "originalPublishedDate": "2015-10-23"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "collection-BV17k4y1M7FD",
+          "type": "video",
+          "title": "From Mentor to Legacy Jony Ive on Steve Jobs Lessons Jonathan Ive - Design Stori",
+          "source": "B站 · B_0_0",
+          "url": "https://www.bilibili.com/video/BV17k4y1M7FD/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV17k4y1M7FD&page=1&autoplay=0&danmaku=0",
+          "duration": "10:07",
+          "durationSeconds": 607,
+          "category": "收藏回听 · 编辑安排",
+          "selection": "known",
+          "recommendedDate": "2026-11-28",
+          "why": "Jony Ive 谈与乔布斯共事的经历及其留下的影响——一位设计师讲搭档关系，以及被留下来的工作方法。",
+          "description": "Jony Ive 谈及与乔布斯共事的经历及其留下的影响。 活动日与上传日尚未确认。本日为周末加餐的编辑安排，不作为“历史上的今天”；保留原视频版本，未完整收听。",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排",
+          "originalPublishedDateNote": "日期未核实"
+        }
+      ]
+    }
+  }
+}

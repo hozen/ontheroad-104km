@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-05-06",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-05-06": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 05月06日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1rk4y1r7E7",
+          "type": "video",
+          "title": "【川叔翻译】1998年乔布斯展示iMac G3发布会 中文字幕",
+          "source": "B站 · 木木竖竖竖",
+          "url": "https://www.bilibili.com/video/BV1rk4y1r7E7/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1rk4y1r7E7&page=1&autoplay=0&danmaku=0",
+          "duration": "10:59",
+          "durationSeconds": 659,
+          "category": "收藏回听 · 原活动公开日",
+          "selection": "known",
+          "originalPublishedDate": "1998-05-06",
+          "versionPublishedDate": "2020-04-29",
+          "recommendedDate": "2027-05-06",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "乔布斯展示 1998 年的 iMac G3。 回听依据：原活动公开日 1998-05-06；当前播放版本上线 2020-04-29。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "活动日期出处 ↗",
+              "url": "https://preserve.mactech.com/content/md1-apples-imac-0"
+            },
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://preserve.mactech.com/content/md1-apples-imac-0"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "原活动公开日",
+          "introduction": "乔布斯展示 1998 年的 iMac G3。",
+          "themes": [
+            "design"
+          ],
+          "scheduleBasisDate": "1998-05-06",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "原活动公开日",
+            "basisDate": "1998-05-06",
+            "sourceUrl": "https://preserve.mactech.com/content/md1-apples-imac-0",
+            "versionPublishedDate": "2020-04-29",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rk4y1r7E7",
+            "originalDateVerified": true
+          }
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

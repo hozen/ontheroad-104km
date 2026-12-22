@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-10-19",
+    "preparedAt": "2026-10-26",
+    "historicalBackfill": true,
+    "editorialBasis": "Retrospective selection of pre-existing programs; no claim of original publication on the edition date"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-10-19": {
+      "editionType": "discovery-radio",
+      "label": "MONDAY",
+      "theme": "把注意力还给自己",
+      "primaryTheme": "判断之外，还有怎样的生活？",
+      "discoveryTheme": "从巴西的声音，走到身边的植物",
+      "primary": [
+        {
+          "id": "6abb3230195d838e2aeb65c8",
+          "type": "podcast",
+          "title": "Vol.65 越会用 AI 的管理者，越容易带团队翻车",
+          "source": "管理指北",
+          "creator": "管理指北",
+          "category": "技术与判断",
+          "selection": "known",
+          "description": "管理实践者讨论AI为什么容易顺着人说话：借它提高效率时，我们还愿意保留哪些判断责任？",
+          "why": "管理实践者讨论AI为什么容易顺着人说话：借它提高效率时，我们还愿意保留哪些判断责任？",
+          "duration": "27:28",
+          "durationSeconds": 1648,
+          "originalPublishedAt": "2026-09-29T03:38:19.825Z",
+          "originalPublishedDate": "2026-09-29",
+          "recommendedDate": "2026-10-19",
+          "compiledAt": "2026-10-26",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6abb3230195d838e2aeb65c8",
+          "audio": "https://media.xyzcdn.net/6582ab14bf3589e8940934fa/ln8dgYB_UflqWdk9fplvFvge2Km3.m4a",
+          "directAudio": true,
+          "evaluationBasis": "Publisher description and metadata; not full-episode listening review"
+        },
+        {
+          "id": "601bc7d5053d58ee80f2ac0a",
+          "type": "podcast",
+          "title": "14 家庭料理退化简史：从厨房到外卖",
+          "source": "城市罐头",
+          "creator": "城市罐头",
+          "category": "空间与生活",
+          "selection": "known",
+          "description": "从厨房的变化听家庭生活怎样被重新安排；便利节省了时间，也改变了相聚的方式。",
+          "why": "从厨房的变化听家庭生活怎样被重新安排；便利节省了时间，也改变了相聚的方式。",
+          "duration": "84:25",
+          "durationSeconds": 5065,
+          "originalPublishedAt": "2021-02-04T09:24:04.000Z",
+          "originalPublishedDate": "2021-02-04",
+          "recommendedDate": "2026-10-19",
+          "compiledAt": "2026-10-26",
+          "url": "https://www.xiaoyuzhoufm.com/episode/601bc7d5053d58ee80f2ac0a",
+          "audio": "https://media.xyzcdn.net/5ec82424418a84a04628f7a9/lvCmUthTUJkKwAISFbnsMvfLyiOp.m4a",
+          "directAudio": true,
+          "evaluationBasis": "Publisher description and metadata; not full-episode listening review"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "69e42999f6e591a7acec3a87",
+          "type": "podcast",
+          "title": "即兴访谈 | 对谈巴西驻上海领馆文化领事卢山：一位外交官眼里的巴西音乐全景地图",
+          "source": "Why for Jazz",
+          "creator": "米周 / 卢山",
+          "category": "世界音乐",
+          "selection": "known",
+          "description": "跟巴西文化领事卢山走一遍家乡的音乐地图，听见Bossa Nova之外的节奏与代际传承。",
+          "why": "跟巴西文化领事卢山走一遍家乡的音乐地图，听见Bossa Nova之外的节奏与代际传承。",
+          "duration": "61:48",
+          "durationSeconds": 3708,
+          "originalPublishedAt": "2026-04-19T00:55:05.000Z",
+          "originalPublishedDate": "2026-04-19",
+          "recommendedDate": "2026-10-19",
+          "compiledAt": "2026-10-26",
+          "url": "https://www.xiaoyuzhoufm.com/episode/69e42999f6e591a7acec3a87",
+          "audio": "https://tk.wavpub.com/WPDL_rMNEQSdMvMpWEQAkwfXrCRaydZDEEJcTBLRwEkGDmFzgtRQuNHEDtuEFML-42.mp3",
+          "directAudio": true,
+          "evaluationBasis": "Publisher description and metadata; not full-episode listening review"
+        },
+        {
+          "id": "665ace2a94977a26ef6ecfb0",
+          "type": "podcast",
+          "title": "认识世界，从认识本土植物开始",
+          "source": "無处对谈",
+          "creator": "無处对谈 / 羡山植物园",
+          "category": "植物与自然",
+          "selection": "discovery",
+          "description": "植物园的实践者带你认识本土植物：同一条通勤路，能不能从明天起多看见一种生命？",
+          "why": "植物园的实践者带你认识本土植物：同一条通勤路，能不能从明天起多看见一种生命？",
+          "duration": "29:01",
+          "durationSeconds": 1741,
+          "originalPublishedAt": "2024-06-01T07:30:49.207Z",
+          "originalPublishedDate": "2024-06-01",
+          "recommendedDate": "2026-10-19",
+          "compiledAt": "2026-10-26",
+          "url": "https://www.xiaoyuzhoufm.com/episode/665ace2a94977a26ef6ecfb0",
+          "audio": "https://media.xyzcdn.net/lki-UKSPKM1GxMIZKpOVWs4q9YA4.m4a",
+          "directAudio": true,
+          "evaluationBasis": "Publisher description and metadata; not full-episode listening review"
+        }
+      ],
+      "compiledAt": "2026-10-26",
+      "dateNote": "OCT 19"
+    }
+  }
+}

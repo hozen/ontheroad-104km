@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-10-21",
+    "preparedAt": "2026-10-26",
+    "historicalBackfill": true,
+    "editorialBasis": "Retrospective selection of pre-existing programs; no claim of original publication on the edition date"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-10-21": {
+      "editionType": "discovery-radio",
+      "label": "WEDNESDAY",
+      "theme": "一件作品，留下了谁的手",
+      "primaryTheme": "赞助、手艺与时间",
+      "discoveryTheme": "学艺术，和找到自己的声音",
+      "primary": [
+        {
+          "id": "603c95e830638eea2cef9b10",
+          "type": "podcast",
+          "title": "15 【真·文 艺 复 兴】甲方乙方爱恨史",
+          "source": "城市罐头",
+          "creator": "城市罐头",
+          "category": "艺术与历史",
+          "selection": "known",
+          "description": "把文艺复兴放回委托与赞助的关系里：伟大作品如何在理想、金钱和甲方之间生长？",
+          "why": "把文艺复兴放回委托与赞助的关系里：伟大作品如何在理想、金钱和甲方之间生长？",
+          "duration": "80:33",
+          "durationSeconds": 4833,
+          "originalPublishedAt": "2021-03-01T07:08:48.000Z",
+          "originalPublishedDate": "2021-03-01",
+          "recommendedDate": "2026-10-21",
+          "compiledAt": "2026-10-26",
+          "url": "https://www.xiaoyuzhoufm.com/episode/603c95e830638eea2cef9b10",
+          "audio": "https://media.xyzcdn.net/5ec82424418a84a04628f7a9/lifkwPSV_YXYzO1I04v4z1m1jQCQ.m4a",
+          "directAudio": true,
+          "evaluationBasis": "Publisher description and metadata; not full-episode listening review"
+        },
+        {
+          "id": "69c67967b977fb2c47612af2",
+          "type": "podcast",
+          "title": "02.美院毕业后，他选择了最冷门的文物修复行业",
+          "source": "美院之外",
+          "creator": "文婧 / 老檀",
+          "category": "文物与手艺",
+          "selection": "discovery",
+          "description": "修复师老檀谈冷门的古丝织品修复：修得看不出来，是否就是修得好？工作室录音有杂声。",
+          "why": "修复师老檀谈冷门的古丝织品修复：修得看不出来，是否就是修得好？工作室录音有杂声。",
+          "duration": "69:32",
+          "durationSeconds": 4172,
+          "originalPublishedAt": "2026-03-27T17:00:00.000Z",
+          "originalPublishedDate": "2026-03-28",
+          "recommendedDate": "2026-10-21",
+          "compiledAt": "2026-10-26",
+          "url": "https://www.xiaoyuzhoufm.com/episode/69c67967b977fb2c47612af2",
+          "audio": "https://media.xyzcdn.net/6993430230112aa5863e58d4/liUAN3x3MCKn0dfzvYQoRXGy2Ee8.m4a",
+          "directAudio": true,
+          "evaluationBasis": "Publisher description and metadata; not full-episode listening review"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "69f6205be05c0efcd6ca2b27",
+          "type": "podcast",
+          "title": "03.小岛来电：在台湾学美术是什么感受？",
+          "source": "美院之外",
+          "creator": "文婧 / CHWIS",
+          "category": "艺术与大学生活",
+          "selection": "known",
+          "description": "文婧和CHWIS聊艺术学习与涂鸦创作，看看“解决问题”和“提出问题”会通向怎样的专业生活。",
+          "why": "文婧和CHWIS聊艺术学习与涂鸦创作，看看“解决问题”和“提出问题”会通向怎样的专业生活。",
+          "duration": "67:33",
+          "durationSeconds": 4053,
+          "originalPublishedAt": "2026-05-03T00:00:00.000Z",
+          "originalPublishedDate": "2026-05-03",
+          "recommendedDate": "2026-10-21",
+          "compiledAt": "2026-10-26",
+          "url": "https://www.xiaoyuzhoufm.com/episode/69f6205be05c0efcd6ca2b27",
+          "audio": "https://media.xyzcdn.net/6993430230112aa5863e58d4/liT_a7jbQjWLEhILkIrnQ_ippgl0.m4a",
+          "directAudio": true,
+          "evaluationBasis": "Publisher description and metadata; not full-episode listening review"
+        },
+        {
+          "id": "6abb021f863c97e2d364343b",
+          "type": "podcast",
+          "title": "E115: Victor Wooten | 让贝斯成为一支乐队",
+          "source": "Why for Jazz",
+          "creator": "米周",
+          "category": "音乐与创造力",
+          "selection": "known",
+          "description": "从Victor Wooten的贝斯听起，认识一件常在背景里的乐器如何独自撑起音乐；本期是讲解赏析。",
+          "why": "从Victor Wooten的贝斯听起，认识一件常在背景里的乐器如何独自撑起音乐；本期是讲解赏析。",
+          "duration": "41:26",
+          "durationSeconds": 2486,
+          "originalPublishedAt": "2026-09-29T00:00:00.000Z",
+          "originalPublishedDate": "2026-09-29",
+          "recommendedDate": "2026-10-21",
+          "compiledAt": "2026-10-26",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6abb021f863c97e2d364343b",
+          "audio": "https://tk.wavpub.com/WPTK_6g7ee4R7LIrXZWH9.mp3",
+          "directAudio": true,
+          "evaluationBasis": "Publisher description and metadata; not full-episode listening review"
+        }
+      ],
+      "compiledAt": "2026-10-26",
+      "dateNote": "OCT 21"
+    }
+  }
+}

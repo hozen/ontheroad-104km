@@ -1,0 +1,358 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "published": "2026-10-20",
+    "weekStart": "sunday",
+    "timezone": "Asia/Shanghai",
+    "theme": "Small choices, lasting gains.",
+    "design_version": "v0.4",
+    "weekId": "2026-W40",
+    "weekRange": "OCT 4 — OCT 10"
+  },
+  "week": {
+    "id": "2026-W40",
+    "label": "THIS WEEK",
+    "start": "2026-10-04",
+    "end": "2026-10-10",
+    "range": "OCT 4 — OCT 10"
+  },
+  "days": {
+    "2026-10-04": {
+      "label": "SUNDAY",
+      "primary": [],
+      "discoveryToday": {
+        "type": "interesting",
+        "course": "",
+        "title": "A quiet end to the week"
+      },
+      "dateNote": "OCT 4"
+    },
+    "2026-10-05": {
+      "label": "MONDAY",
+      "primary": [
+        {
+          "id": "mon-oct05-am1",
+          "start": "07:10",
+          "end": "07:55",
+          "slot": "AM1",
+          "mode": "together",
+          "type": "conversation",
+          "title": "What is worth repeating?",
+          "description": "Pick one small thing worth practising for ten minutes each day this week. What will you choose not to do to make room for it?",
+          "duration": "3 min"
+        }
+      ],
+      "discoveryToday": {
+        "type": "school",
+        "course": "AP Micro",
+        "title": "Comparative Advantage",
+        "url": "https://www.stlouisfed.org/publications/page-one-economics/2013/11/01/the-global-economy-its-a-small-world-after-all",
+        "verified": true
+      },
+      "dateNote": "OCT 5"
+    },
+    "2026-10-06": {
+      "label": "TUESDAY",
+      "primary": [
+        {
+          "id": "tue-oct06-am1",
+          "start": "07:10",
+          "end": "07:55",
+          "slot": "AM1",
+          "mode": "together",
+          "type": "conversation",
+          "title": "What's one small step today?",
+          "description": "From yesterday's promise, what is the smallest action you can take today?",
+          "duration": "2 min"
+        }
+      ],
+      "discoveryToday": {
+        "type": "psychology",
+        "course": "",
+        "title": "Try a second explanation"
+      },
+      "dateNote": "OCT 6"
+    },
+    "2026-10-07": {
+      "label": "WEDNESDAY",
+      "primary": [
+        {
+          "id": "wed-oct07-am1",
+          "start": "07:10",
+          "end": "07:55",
+          "slot": "AM1",
+          "mode": "together",
+          "type": "conversation",
+          "title": "How is the new habit going?",
+          "description": "A quick check on the small thing you committed to this week.",
+          "duration": "2 min"
+        }
+      ],
+      "discoveryToday": {
+        "type": "interesting",
+        "title": "Wednesday reflection"
+      },
+      "dateNote": "OCT 7"
+    },
+    "2026-10-08": {
+      "label": "THURSDAY",
+      "primary": [
+        {
+          "id": "thu-oct08-am1",
+          "start": "07:10",
+          "end": "07:55",
+          "slot": "AM1",
+          "mode": "together",
+          "type": "conversation",
+          "title": "What's working, what isn't?",
+          "description": "Quick reflection on the week's experiment.",
+          "duration": "2 min"
+        },
+        {
+          "id": "thu-oct08-am2-std",
+          "start": "08:00",
+          "end": "08:45",
+          "slot": "AM2",
+          "mode": "dad",
+          "type": "video",
+          "title": "STD 课程(周四 · 第 1-5 集 / 共 15 集)",
+          "source": "Andrew Ng × Paul Everitt · Bilibili",
+          "duration": "1h 16m · 15 集",
+          "url": "https://www.bilibili.com/video/BV1a6oWBaErd",
+          "playLabel": "WATCH",
+          "verified": true
+        }
+      ],
+      "discoveryToday": {
+        "type": "interesting",
+        "title": "STD 课程第二天",
+        "url": "https://www.bilibili.com/video/BV1a6oWBaErd",
+        "verified": true
+      },
+      "dateNote": "OCT 8"
+    },
+    "2026-10-09": {
+      "label": "FRIDAY",
+      "primary": [
+        {
+          "id": "fri-oct09-am1",
+          "start": "07:10",
+          "end": "07:55",
+          "slot": "AM1",
+          "mode": "together",
+          "type": "conversation",
+          "title": "A quieter day — choose your own listening",
+          "description": "No commute today — just the road ahead."
+        },
+        {
+          "id": "fri-oct09-am2-std",
+          "start": "08:00",
+          "end": "08:45",
+          "slot": "AM2",
+          "mode": "dad",
+          "type": "video",
+          "title": "STD 课程(周五 · 第 6-10 集 / 共 15 集)",
+          "source": "Andrew Ng × Paul Everitt · Bilibili",
+          "duration": "1h 16m · 15 集",
+          "url": "https://www.bilibili.com/video/BV1a6oWBaErd",
+          "playLabel": "WATCH",
+          "verified": true
+        }
+      ],
+      "discoveryToday": {
+        "type": "interesting",
+        "title": "Friday reflection"
+      },
+      "dateNote": "OCT 9"
+    },
+    "2026-10-17": {
+      "label": "SATURDAY",
+      "primary": [
+        {
+          "id": "sat-oct17-dad-pick",
+          "start": "10:00",
+          "slot": "AM2",
+          "mode": "dad",
+          "type": "podcast",
+          "title": "小宇宙 · 05.访谈——品牌市场人的发展",
+          "source": "策划不止AB面 · 马克 × 长工 · 2026-03-21",
+          "description": "小众高端 Hifi 品牌管理者长工谈「最小可行性品牌」:头部 KOL 战略、核心粉丝经济、品牌十年周期论、创意护城河。约 49 分钟,适合周末开车/散步听。",
+          "duration": "49 min",
+          "url": "https://www.xiaoyuzhoufm.com/episode/69b81cf7caaea1fb3b9c5019",
+          "playLabel": "打开单集",
+          "verified": true,
+          "loginRequired": false,
+          "why": "小众品牌如何在消费分级时代做「精耕细作」?对长工(背景:民航维修 → Hifi 品牌管理 4 年)谈「窄众人群精准打击」方法论的访谈。涉及:头部 KOL 杠杆、高粘性用户培育、十年周期论筛选项目、AI 不可替代的创意护城河。\n\n选段:\n• 01:04 细分市场游戏规则\n• 02:07 头部 KOL 战略\n• 15:49 品牌十年周期论\n• 22:39 品牌共识管理\n• 31:58 去泡沫化\n• 38:34 创意护城河(AI 不可替代)\n• 47:37 职业深耕哲学(非必要不跳槽)",
+          "audio": "https://media.xyzcdn.net/6936e18fae79d740805851cc/lmNh8_LCL6d47c8oI1CpfNJ1Dtj1.m4a"
+        },
+        {
+          "id": "sat-oct17-dad-pick-2",
+          "start": "14:00",
+          "slot": "PM1",
+          "mode": "dad",
+          "type": "podcast",
+          "title": "Vol.185 小宇宙就是这样 — 商业就是这样",
+          "source": "第一财经 YiMagazine · 肖文杰 × 约小亚 × 芒芒(小宇宙 COO)",
+          "description": "聊「中文播客的生意经」:小宇宙 COO 芒芒谈线下品牌活动(小宇宙漫游日)、播客商业化、创业公司经营现状。约 80 分钟。",
+          "duration": "80 min",
+          "url": "https://podcasts.apple.com/cn/podcast/vol-185-%E5%B0%8F%E5%AE%87%E5%AE%99%E5%B0%B1%E6%98%AF%E8%BF%99%E6%A0%B7/id1552904790?i=1000677693307&l=en-GB",
+          "playLabel": "打开单集",
+          "verified": true,
+          "loginRequired": false,
+          "why": "小宇宙(同名播客 app 不是我们之前听的「策划不止 AB 面」,而是另一家创业公司)的 COO 芒芒 +《商业就是这样》主播聊「中文播客的生意经」。\n\n三段式:\n\n1) 为什么要做线下品牌活动(小宇宙漫游日)\n\n2) 播客作为媒介的商业化价值(广告投放周期缩短 + MCN + 追光平台)\n\n3) 创业公司的经营现状(付费抽成 + 用户天花板 + 壁垒)\n\n小宇宙内部一个有意思的数据:播客「不能赚大钱,但能作为不错的副业」「单集 10 元是付费节目门槛」——商业化节奏跟其他内容平台完全不同。"
+        }
+      ],
+      "discoveryToday": {
+        "type": "interesting",
+        "course": "",
+        "title": "Weekend · 没有通勤",
+        "url": "https://www.xiaoyuzhoufm.com/episode/69b81cf7caaea1fb3b9c5019",
+        "verified": true
+      },
+      "dateNote": "OCT 17"
+    },
+    "2026-10-20": {
+      "label": "TUESDAY",
+      "primary": [
+        {
+          "id": "tue-oct20-daily",
+          "start": "00:00",
+          "slot": "AM2",
+          "mode": "dad",
+          "type": "podcast",
+          "textOnly": true,
+          "title": "2026 年 10 月 20 日通勤日报",
+          "source": "今日文字摘要 · 语音暂不可用（尚缺完整播报正文）"
+        }
+      ],
+      "discoveryToday": {
+        "type": "interesting",
+        "title": "今日视频与音乐"
+      },
+      "discoveryWorld": [
+        {
+          "category": "视频与音乐",
+          "title": "Lia 创作者专访 · 10:15",
+          "description": "《鸟之诗》演唱者的音乐经历及与 Key 作品的创作故事。名作之壁吧原创采访，歌手 Lia 列为参演。详情页已实测起播；使用外部打开。",
+          "url": "https://www.bilibili.com/video/BV1g2NXz8Ei6/",
+          "verified": true,
+          "externalOnly": true
+        },
+        {
+          "category": "视频与音乐",
+          "title": "Yorushika 电台访谈 · 暂不可用",
+          "description": "尚未确认官方或获得授权的完整 Bilibili 版本，暂不提供播放入口。",
+          "externalOnly": true
+        },
+        {
+          "category": "视频与音乐",
+          "title": "だから僕は音楽を辞めた — Yorushika · 4:07",
+          "description": "MV 详情页已实测起播。上传者简介声明“授权转载”（未独立取得授权文件）。",
+          "url": "https://www.bilibili.com/video/BV1Qb411g7bY/",
+          "verified": true,
+          "externalOnly": true
+        },
+        {
+          "category": "视频与音乐",
+          "title": "靴の花火 — Yorushika · 5:07",
+          "description": "MV 详情页已实测起播。上传者简介声明“授权转载”（未独立取得授权文件）。",
+          "url": "https://www.bilibili.com/video/BV1Ax411U7RV/",
+          "verified": true,
+          "externalOnly": true
+        }
+      ],
+      "dateNote": "OCT 20"
+    }
+  },
+  "discovery": {
+    "weekly": {
+      "school": [],
+      "psychology": {
+        "title": "Try a second explanation",
+        "perspectives": [
+          "They may be tired or distracted",
+          "They may be processing something internally"
+        ]
+      },
+      "together": {
+        "title": "What makes a song worth replaying?",
+        "description": "Start with Eve's 廻廻奇譚, then choose the next track together. What makes a song worth replaying?",
+        "url": "https://eveofficial.com/discography/kaikaikitan.html",
+        "verified": false
+      },
+      "upcoming": [],
+      "music": {
+        "artist": "ヨルシカ (Yorushika)",
+        "title": "都落ち (出自音乐画集《幻燈》)",
+        "album": "幻燈",
+        "description": "日本双人组合ヨルシカ 的 2023 音乐画集主打歌。灵感来自《万叶集》第 2 卷 116 首。采访翻译见 interesting 卡片。",
+        "url": "https://music.apple.com/jp/album/%E5%B9%BB%E7%87%88/1676603826",
+        "verified": false
+      },
+      "interesting": [
+        {
+          "category": "J-MUSIC · 视频",
+          "title": "ヨルシカ · 1月18日电台切片:「n-buna:我讨厌自己!suis:自己是自己最应该去喜欢的人」",
+          "description": "ヨルシカ Radio 听译切片(1/18):n-buna 罕见情绪性发言,suis 用一句「自己是自己最应该去喜欢的人」回应——n-buna 接着「阴暗 b 鼓掌」。3 人关系的微妙张力,电台 1 分钟切片。",
+          "url": "https://www.bilibili.com/video/BV1F5411y73L",
+          "verified": true
+        },
+        {
+          "category": "J-MUSIC · 翻译",
+          "title": "ヨルシカ · 谈音乐画集《幻燈》(中译)",
+          "description": "n-buna × suis 对谈。画集为什么是「区块链的比喻」?为何《都落ち》唱到「都離れて」前要咳一声?5 章中译全文,含译注。",
+          "verified": true
+        },
+        {
+          "category": "MUSIC",
+          "title": "Eve — 廻廻奇譚",
+          "url": "https://eveofficial.com/discography/kaikaikitan.html",
+          "verified": false
+        }
+      ]
+    },
+    "school": [],
+    "psychology": {
+      "title": "Try a second explanation",
+      "perspectives": [
+        "They may be tired or distracted",
+        "They may be processing something internally"
+      ]
+    },
+    "together": {
+      "title": "What makes a song worth replaying?",
+      "description": "Start with Eve's 廻廻奇譚, then choose the next track together. What makes a song worth replaying?",
+      "url": "https://eveofficial.com/discography/kaikaikitan.html",
+      "verified": false
+    },
+    "upcoming": [],
+    "interesting": [
+      {
+        "category": "J-MUSIC · 视频",
+        "title": "ヨルシカ · 电台切片:「n-buna:我讨厌自己」",
+        "description": "n-buna 罕见情绪性发言 + suis 回应「自己是自己最应该去喜欢的人」+ n-buna「阴暗 b 鼓掌」。听译切片。",
+        "url": "https://www.bilibili.com/video/BV1F5411y73L",
+        "verified": true
+      },
+      {
+        "category": "J-MUSIC · 翻译",
+        "title": "ヨルシカ · 谈音乐画集《幻燈》",
+        "description": "采访翻译。画集作为「区块链的简单比喻」——为何古典文学和现代画集是ヨルシカ 表达「旧形式承载新内容」的核心方法。",
+        "verified": true
+      },
+      {
+        "category": "MUSIC",
+        "title": "Eve — 廻廻奇譚",
+        "url": "https://eveofficial.com/discography/kaikaikitan.html",
+        "verified": false
+      }
+    ]
+  },
+  "weekend": {
+    "primary": {
+      "type": "article",
+      "title": "A quieter weekend",
+      "description": "No commute today — just the road ahead."
+    }
+  }
+}

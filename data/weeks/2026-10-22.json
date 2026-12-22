@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "schemaVersion": "2.0",
+    "published": "2026-10-21",
+    "weekStart": "sunday",
+    "timezone": "Asia/Shanghai",
+    "theme": "Turn inputs into durable, reusable assets.",
+    "design_version": "v0.4",
+    "weekId": "2026-W43",
+    "weekRange": "OCT 19 — OCT 25",
+    "edition": "commute-daily",
+    "contentDate": "2026-10-21",
+    "note": "104KM Radio 通勤日报独立归档。访问 ?archive=2026-10-22"
+  },
+  "week": {
+    "id": "2026-W43",
+    "label": "104KM RADIO",
+    "start": "2026-10-19",
+    "end": "2026-10-25",
+    "range": "OCT 19 — OCT 25"
+  },
+  "days": {
+    "2026-10-22": {
+      "label": "THURSDAY",
+      "contentDate": "10月21日（周三）· 信息核查截至北京时间 17:35",
+      "primary": [
+        {
+          "id": "thu-oct22-am1-briefing",
+          "start": "07:10",
+          "end": "08:30",
+          "slot": "AM1",
+          "mode": "dad",
+          "type": "podcast",
+          "title": "104KM Radio｜10月22日通勤日报（完整播报）",
+          "source": "OC 合成 · 中文播报 · 22 分 58 秒",
+          "why": "📄 阅读完整正文（全文约 6,800 字） 打开全文页 ↗ 60 秒摘要 开场。信息核查截至昨天（10月21日）北京时间17:35。 今天先看投资。兖矿能源前三季度归母净利约111亿、同比+56%，但扣非净利只有85亿、同比+31%。差额主要来自转让内蒙古鑫泰煤炭100%股权的投资收益。结论：煤炭企业的利润增长，必须区分经营改善与资产处置收益，不能拿一次性收益推长期股息率。 美的集团截至10月16日累计回购约1.33亿股A股，占总股本1.74%，投入107.31亿元，价格区间73.66到87.71元。 商业方面，10月20日国家数据集团在雄安新区成立，主责数据资源开发利用。对IMS的意义在于提醒我们：原始数据不等于有价值的数据产品，必须能治理、能复用、能减少成本，才算资产。 教育方面，普林斯顿从2028年秋季入学起恢复SAT或ACT强制要求；耶鲁从2026-27申请周期起要求SAT或ACT，AP/IB不再可以替代。 今天不建议因为这些信息立即调整仓位，也没有足够证据改变住房计划。值得继续观察的是煤炭企业的自由现金流、美的回购股份的最终用途，以及IMS能否把服务能力产品化。 通勤时段两段视频：一部动画从无到有要经历什么（BV12DkYB1EZA），以及ヨルシカ《準透明少年》MV（BV1dW411W7iq）。 OC 核查更正（2026-10-21 22:00） OC 核查更正（2026年10月21日 22:00）：正文关于美的回购用途的表述需要更新。美的集团在2026年4月29日召开第五届董事会第十四次会议，已将回购股份用途由股权激励计划及或员工持股计划，变更为依法注销减少注册资本，该变更已于2026年6月5日召开的2025年度股东会审议通过。也就是说，截至10月16日累计投入的107.31亿元、约1.33亿股，对应的用途是注销减资，而不是员工激励。回购不等于注销的判断依然成立，但美的这一单恰好属于第一类，即用于注销、减少股本的回购，对剩余股东的权益比例提升效果更直接。原文其余分析可以保留。 资料链接 兖矿能源 2026 年前三季度业绩预增公告 ↗ 兖矿能源前三季度预赚111亿元（深圳商报·读创） ↗ 美的集团回购A股股份进展公告（10-16） ↗ 新华社权威快报丨国家数据集团成立 ↗ 国家数据集团成立的标志性意义（专家解读） ↗ 工信部谈新一代智能制造（国新办发布会） ↗ Princeton 标准化考试要求（官方） ↗ 耶鲁招生官播客：2026—2027 申请政策 ↗ Bilibili｜动画制作流程与幕后故事 ↗ Bilibili｜Yorushika《準透明少年》 ↗",
+          "duration": "23 min",
+          "playLabel": "播放",
+          "verified": true,
+          "loginRequired": false,
+          "correction": "OC 核查更正（2026-10-21 22:00） OC 核查更正（2026年10月21日 22:00）：正文关于美的回购用途的表述需要更新。美的集团在2026年4月29日召开第五届董事会第十四次会议，已将回购股份用途由股权激励计划及或员工持股计划，变更为依法注销减少注册资本，该变更已于2026年6月5日召开的2025年度股东会审议通过。也就是说，截至10月16日累计投入的107.31亿元、约1.33亿股，对应的用途是注销减资，而不是员工激励。回购不等于注销的判断依然成立，但美的这一单恰好属于第一类，即用于注销、减少股本的回购，对剩余股东的权益比例提升效果更直接。原文其余分析可以保留。"
+        }
+      ],
+      "discoveryToday": {
+        "type": "interesting",
+        "category": "ANIMATION · 通勤视频",
+        "course": "",
+        "title": "一部动画从无到有，要经历什么？",
+        "url": "https://www.bilibili.com/video/BV12DkYB1EZA",
+        "verified": true,
+        "loginRequired": false
+      },
+      "dateNote": "OCT 22"
+    }
+  },
+  "discovery": {
+    "weekly": {
+      "school": [],
+      "psychology": {},
+      "together": {},
+      "upcoming": [],
+      "music": {},
+      "interesting": [
+        {
+          "category": "J-MUSIC · 通勤视频",
+          "title": "Yorushika《準透明少年》MV",
+          "description": "推荐二：ヨルシカ《準透明少年》· BV1dW411W7iq。上传者标注为授权转载。n-buna 作词·作曲·编曲，suis 演唱，MV 由南方研究所制作。\n\n观察音乐与动画视觉表达如何结合——同一支 MV 里歌词、镜头节奏、色彩之间的配合方式。BV 号与页面已核实，未在中国大陆 iPhone / Tesla 浏览器实测播放。",
+          "url": "https://www.bilibili.com/video/BV1dW411W7iq",
+          "verified": true,
+          "loginRequired": false
+        }
+      ]
+    },
+    "school": [],
+    "psychology": {},
+    "together": {},
+    "upcoming": [],
+    "interesting": [
+      {
+        "category": "J-MUSIC · 通勤视频",
+        "title": "Yorushika《準透明少年》MV",
+        "description": "推荐二：ヨルシカ《準透明少年》· BV1dW411W7iq。授权转载。n-buna 词曲编曲 · suis 演唱 · 南方研究所 制作 MV。观察音乐与动画视觉表达如何结合。",
+        "url": "https://www.bilibili.com/video/BV1dW411W7iq",
+        "verified": true,
+        "loginRequired": false
+      }
+    ]
+  },
+  "weekend": {
+    "primary": {
+      "type": "article",
+      "title": "—",
+      "description": ""
+    }
+  }
+}

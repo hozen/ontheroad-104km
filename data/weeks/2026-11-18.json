@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-18",
+    "preparedAt": "2026-11-08"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-18": {
+      "editionType": "discovery-radio",
+      "theme": "许子东 · 现代文学公开课",
+      "primaryTheme": "每天一讲，沿着课堂的顺序听下去。",
+      "discoveryTheme": "",
+      "primary": [
+        {
+          "id": "public-xuzidong-modern-2016-10",
+          "type": "video",
+          "title": "许子东讲中国现代文学10 老舍，巴金的生平与创作之路",
+          "source": "YouTube · yinsong8_com（公开课存档）",
+          "creator": "许子东",
+          "category": "系列续听 · 公开课第10/12讲",
+          "selection": "known",
+          "seriesId": "xuzidong-modern-public-2016",
+          "seriesOrder": 10,
+          "seriesTotal": 12,
+          "url": "https://www.youtube.com/watch?v=Dr9BiRCA8Hs",
+          "embedUrl": "https://www.youtube.com/embed/Dr9BiRCA8Hs?autoplay=0",
+          "linkLabel": "打开YouTube本讲 ↗",
+          "why": "把老舍与巴金放在一起，看生平经验与作品之间怎样相互照见。",
+          "description": "许子东本人课堂原声。2016年岭南大学公开课堂的第三方存档，与看理想付费118讲不是同一套。画面较低清，单讲约1—2小时；可暂停后继续。 YouTube与B站均提供原站入口；B站可能提示普通账号登录。",
+          "durationSeconds": 7398,
+          "duration": "2:03:18",
+          "recommendedDate": "2026-11-18",
+          "dateBasis": "用户指定从2026-11-09起每天一讲",
+          "loginRequired": false,
+          "access": "public-video-no-paid-course",
+          "links": [
+            {
+              "label": "完整排期 · 12讲 ↗",
+              "url": "series-xuzidong.html"
+            },
+            {
+              "label": "← 上一讲 · 2026-11-17",
+              "url": "?archive=2026-11-17&date=2026-11-17"
+            },
+            {
+              "label": "下一讲 · 2026-11-19 →",
+              "url": "?archive=2026-11-19&date=2026-11-19"
+            },
+            {
+              "label": "B站备用 · 同一讲 ↗",
+              "url": "https://www.bilibili.com/video/BV1Lx41117ds/?p=10"
+            }
+          ],
+          "backupVersionPublishedDate": "2017-02-28",
+          "durationSource": "B站相同课堂存档的秒级时长",
+          "originalPublishedDateNote": "2016年9—12月课堂（具体讲授日未核实）"
+        }
+      ],
+      "discoveryPrograms": []
+    }
+  }
+}

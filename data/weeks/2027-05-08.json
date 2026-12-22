@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-05-08",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-05-08": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 05月08日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-nIoRRan0KE4",
+          "type": "video",
+          "title": "Jony Ive on Making Products with Care and Love",
+          "source": "YouTube · PodiumVC",
+          "url": "https://www.youtube.com/watch?v=nIoRRan0KE4",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/nIoRRan0KE4?autoplay=0",
+          "duration": "原站显示为准（未核实）",
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2025-05-08",
+          "recommendedDate": "2027-05-08",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "Jony Ive 谈如何以关怀和热爱设计与制作产品。 回听依据：当前播放版本真实上线日 2025-05-08；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://www.youtube.com/watch?v=nIoRRan0KE4"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "Jony Ive 谈如何以关怀和热爱设计与制作产品。",
+          "themes": [
+            "design",
+            "life"
+          ],
+          "scheduleBasisDate": "2025-05-08",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2025-05-08",
+            "sourceUrl": "https://www.youtube.com/watch?v=nIoRRan0KE4",
+            "versionPublishedDate": "2025-05-08",
+            "versionSourceUrl": "https://www.youtube.com/watch?v=nIoRRan0KE4",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        },
+        {
+          "id": "collection-BV1wndKBbE9c",
+          "type": "video",
+          "title": "巴菲特 2026年股东大会（3万字2小时原文中文语音）AI版巴菲特登场 谈及人工智能 霍尔木兹海峡等多个话题",
+          "source": "B站 · 夏日不可冰语",
+          "url": "https://www.bilibili.com/video/BV1wndKBbE9c/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1wndKBbE9c&page=1&autoplay=0&danmaku=0",
+          "duration": "2:10:19",
+          "durationSeconds": 7819,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2026-05-08",
+          "recommendedDate": "2027-05-08",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "2026 年伯克希尔股东大会内容的 AI 中文语音版本。 回听依据：当前播放版本真实上线日 2026-05-08；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wndKBbE9c"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "2026 年伯克希尔股东大会内容的 AI 中文语音版本。",
+          "themes": [
+            "investing",
+            "companies"
+          ],
+          "scheduleBasisDate": "2026-05-08",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2026-05-08",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wndKBbE9c",
+            "versionPublishedDate": "2026-05-08",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wndKBbE9c",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

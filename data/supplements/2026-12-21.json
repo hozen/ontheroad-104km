@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-12-21",
+    "preparedAt": "2026-12-20"
+  },
+  "week": {
+    "label": "104km radio"
+  },
+  "days": {
+    "2026-12-21": {
+      "editionType": "discovery-radio",
+      "theme": "从真实业务到虚构世界",
+      "primaryTheme": "软件的价值与经营判断",
+      "discoveryTheme": "文学地理与冬日短听",
+      "primary": [
+        {
+          "id": "latetalk:174",
+          "type": "podcast",
+          "title": "AI冲击企业软件巨头？与SAP原欣聊大模型to B的颠覆与边界",
+          "source": "晚点聊 LateTalk",
+          "creator": "程曼祺 / 原欣",
+          "language": "zh",
+          "category": "企业软件与客户价值",
+          "durationSeconds": 5503,
+          "duration": "1:31:43",
+          "originalPublishedAt": "2026-07-28T07:00:00+08:00",
+          "originalPublishedDate": "2026-07-28",
+          "recommendedDate": "2026-12-21",
+          "url": "https://podcast.latepost.com/174",
+          "linkLabel": "原节目 ↗",
+          "audio": "https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/36e00501-28e2-47a2-9489-32bc7b788267.mp3",
+          "directAudio": true,
+          "why": "从业务流程、数据、驻场交付三个角度理解企业软件为什么难以单靠模型取代；嘉宾代表供应商且节目由 SAP 支持，案例与商业预测需独立验证。",
+          "selectionBasis": "近期讨论",
+          "description": "晚点聊第 174 期，2026-07-28 发布，与 SAP 原欣聊大模型 to B 的边界。发行方页面明确 CC BY-NC 并允许嵌入，音源来自发行方公开地址；未完整收听。",
+          "links": [
+            {
+              "label": "发行方节目页（含 CC BY-NC 说明）↗",
+              "url": "https://podcast.latepost.com/174"
+            }
+          ],
+          "dateBasis": "原始发布"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "xyz:68b27f1b97178f08ee5f5d7a",
+          "type": "podcast",
+          "title": "在9¾站台庆祝霍格沃茨返校日：哈利波特圣地巡礼｜Potterhead EP1",
+          "source": "Potterhead哈迷播客",
+          "creator": "乔 / 靴子 / 苏珊娜 / 小钱",
+          "language": "zh",
+          "category": "文学与电影文化",
+          "durationSeconds": 5162,
+          "duration": "1:26:02",
+          "originalPublishedAt": "2025-08-31T03:30:00+00:00",
+          "originalPublishedDate": "2025-08-31",
+          "recommendedDate": "2026-12-21",
+          "url": "https://www.xiaoyuzhoufm.com/episode/68b27f1b97178f08ee5f5d7a",
+          "linkLabel": "原节目 ↗",
+          "audio": "https://media.xyzcdn.net/67e6c6a917733b6a05c99edc/ltZMMpT3KFzuQH-lAQOAXIKJtAnI.m4a",
+          "directAudio": false,
+          "why": "哈迷讲述爱丁堡老城、伦敦国王十字站和电影片场的亲身经历。将虚构世界的灵感与实际取景地分别理解；主播体验不代表目前场馆安排。",
+          "selectionBasis": "日程/探索",
+          "description": "Potterhead 哈迷播客第 1 期，2025-08-31 发布，聊哈利波特圣地巡礼。公开音频来自小宇宙单集页；未完整收听。",
+          "links": [
+            {
+              "label": "Apple Podcasts 节目页 ↗",
+              "url": "https://podcasts.apple.com/hk/podcast/id1836859694?i=1000724346987"
+            }
+          ],
+          "dateBasis": "原始发布"
+        },
+        {
+          "id": "bbc:p0ptq316",
+          "type": "podcast",
+          "title": "How to enjoy winter",
+          "source": "BBC Learning English / 6 Minute English",
+          "creator": "Neil / Beth",
+          "language": "en",
+          "category": "冬日生活与短英文",
+          "durationSeconds": 411,
+          "duration": "6:51",
+          "originalPublishedAt": "2026-12-17T09:01:00+00:00",
+          "originalPublishedDate": "2026-12-17",
+          "recommendedDate": "2026-12-21",
+          "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261217",
+          "linkLabel": "原节目 ↗",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p0ptq316.mp3",
+          "directAudio": true,
+          "why": "英国日照较短的冬天，人们怎样调整习惯，让冬季生活更舒适；轻松听英语，不做题。",
+          "selectionBasis": "探索/轻松短听",
+          "description": "BBC Learning English 6 Minute English，2026-12-17 发布。音源来自 BBC 官方 RSS；未完整收听。",
+          "links": [
+            {
+              "label": "BBC 官方节目页 ↗",
+              "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261217"
+            }
+          ],
+          "dateBasis": "原始发布"
+        }
+      ]
+    }
+  }
+}

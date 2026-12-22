@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-10-27",
+    "preparedAt": "2026-11-07"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-10-27": {
+      "editionType": "discovery-radio",
+      "theme": "播客资料补录 · 2026年11月7日整理",
+      "primaryTheme": "投资与人工智能",
+      "primary": [
+        {
+          "id": "8b3e3192-d1c1-11f1-979a-77ed8e9f0194",
+          "type": "podcast",
+          "title": "Cliff Sosin - Owning the Complements to Intelligence - [Invest Like the Best, EP.497]",
+          "source": "Invest Like the Best · 英语",
+          "category": "投资与人工智能",
+          "durationSeconds": 3649,
+          "duration": "60:49",
+          "originalPublishedDate": "2026-10-27",
+          "audio": "https://traffic.megaphone.fm/CLS5603610979.mp3",
+          "directAudio": true,
+          "url": "https://colossus.com/episode/the-limits-of-intelligence/",
+          "linkLabel": "节目原站 ↗",
+          "why": "Cliff Sosin 谈人工智能的边界、资本投入和投资判断；这是事后按原发布日期补录的资料。"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": []
+    }
+  }
+}

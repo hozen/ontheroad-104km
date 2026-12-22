@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-10-08",
+    "preparedAt": "2026-10-27",
+    "historicalBackfill": true,
+    "editorialBasis": "Retrospective holiday listening; later releases explicitly marked"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-10-08": {
+      "editionType": "discovery-radio",
+      "theme": "十一回看：李录在哥大的新分享",
+      "label": "2026-10-08",
+      "date": "2026-10-08",
+      "primaryTheme": "知识与判断：什么值得继续学，什么暂时承认不懂？",
+      "discoveryTheme": "",
+      "primary": [
+        {
+          "id": "columbia-YRhnX_JAbC8",
+          "type": "video",
+          "title": "李录哥大对谈：AI 热潮之外，判断力如何复利？",
+          "source": "Columbia Business School 原片 · B站转载／复利的奇迹价值投资",
+          "url": "https://www.youtube.com/watch?v=YRhnX_JAbC8",
+          "durationSeconds": 5291,
+          "duration": "1:28:11",
+          "category": "本人原声 · 视频访谈",
+          "selection": "known",
+          "why": "把 AI、中国经济和价值投资放在同一场对话里，听他怎样划定理解的边界，再回到知识、信任和健康的积累。",
+          "description": "第 36 届 Graham & Dodd 活动，纽约 10 月 5 日举行（北京时间 10 月 6 日凌晨）。英语原声；下方播放器固定为 1:28:11 的第一集。原站另有中文配音分集，请选择英文完整版。可从约 4:50 正式对谈开始。",
+          "linkLabel": "哥大官方 YouTube 原片 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1ZxJt6oEFi&page=1&autoplay=0&danmaku=0",
+          "temporalNote": "后补回看资料：完整版在假期后公开，10 月 27 日补入本页；不代表 10 月 8 日已经上线。",
+          "links": [
+            {
+              "label": "B 站第一集 · 英文原声 ↗",
+              "url": "https://www.bilibili.com/video/BV1ZxJt6oEFi/?p=1"
+            },
+            {
+              "label": "喜马拉雅资本官方出处 ↗",
+              "url": "https://www.himcap.com/publications"
+            },
+            {
+              "label": "哥大中文文字稿 ↗",
+              "url": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/36th%20Annual%20Graham%20&%20Dodd%20Luncheon%20Transcript%2020261005%20CBS%20Chinese.pdf"
+            }
+          ],
+          "originalPublishedDateNote": "2026-10-15（官方）；10-16（B站页面）"
+        }
+      ],
+      "discoveryPrograms": [],
+      "compiledAt": "2026-10-27",
+      "provenanceNote": "十一假期专题补编 · 每天一部，按自己的节奏回听。本页含假期后发布的完整录像，详见节目说明。"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-05-14",
+    "preparedAt": "2026-11-08"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-05-14": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 05月14日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-b2yxBBMIEz0",
+          "type": "video",
+          "title": "Lu Li: CCBC Fireside Chat on Value Investing in China",
+          "source": "YouTube · Taylor Hodge",
+          "url": "https://www.youtube.com/watch?v=b2yxBBMIEz0",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/b2yxBBMIEz0?autoplay=0",
+          "duration": "原站显示为准（未核实）",
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2025-05-14",
+          "recommendedDate": "2027-05-14",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "哥伦比亚中国商业论坛关于中国价值投资的对谈。 回听依据：当前播放版本真实上线日 2025-05-14；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://www.youtube.com/watch?v=b2yxBBMIEz0"
+            }
+          ],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "哥伦比亚中国商业论坛关于中国价值投资的对谈。",
+          "themes": [
+            "investing",
+            "china"
+          ],
+          "scheduleBasisDate": "2025-05-14",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2025-05-14",
+            "sourceUrl": "https://www.youtube.com/watch?v=b2yxBBMIEz0",
+            "versionPublishedDate": "2025-05-14",
+            "versionSourceUrl": "https://www.youtube.com/watch?v=b2yxBBMIEz0",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

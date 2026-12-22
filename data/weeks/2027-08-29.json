@@ -1,0 +1,4089 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-08-29",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-08-29": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 08月29日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1Nx411t7wJ",
+          "type": "video",
+          "title": "【合集】APPLE 苹果公司 1980年至2017年所有广告宣传片和相关视频",
+          "source": "B站 · 大海战2国际服还没死",
+          "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=1&autoplay=0&danmaku=0",
+          "duration": "23:01",
+          "durationSeconds": 1381,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2017-08-29",
+          "recommendedDate": "2027-08-29",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "苹果 1980 至 2017 年的广告、宣传片及相关影像合集。 回听依据：当前播放版本真实上线日 2017-08-29；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Nx411t7wJ"
+            }
+          ],
+          "playlist": [
+            {
+              "page": 1,
+              "title": "Steve Jobs presentation at Insanely Great (1980)",
+              "duration": "23:01",
+              "durationSeconds": 1381,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=1",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=1&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 2,
+              "title": "Steve Jobs TV interview about Apple's arrival in Ireland (1980)",
+              "duration": "1:34",
+              "durationSeconds": 94,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=2",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=2&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 3,
+              "title": "Steve Jobs TV interview about the Home Computer Revolution (1981)",
+              "duration": "3:12",
+              "durationSeconds": 192,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=3",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=3&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 4,
+              "title": "Steve Jobs TV interview about Silicon Valley (1982)",
+              "duration": "1:10",
+              "durationSeconds": 70,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=4",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=4&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 5,
+              "title": "Steve Jobs in an internal promo video for the Macintosh (1983)",
+              "duration": "16:07",
+              "durationSeconds": 967,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=5",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=5&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 6,
+              "title": "Steve Jobs presents the A1984A ad at the Macintosh pre-launch event (1983)",
+              "duration": "6:18",
+              "durationSeconds": 378,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=6",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=6&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 7,
+              "title": "1984 Business Computer",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=7",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=7&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 8,
+              "title": "Apple 1984 Macintosh Crocodile  Commercial",
+              "duration": "0:47",
+              "durationSeconds": 47,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=8",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=8&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 9,
+              "title": "Apple 1984 Macintosh If You Know How To Point Commercial",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=9",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=9&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 10,
+              "title": "Apple 1984 Macintosh Is Commercial",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=10",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=10&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 11,
+              "title": "Apple 1984 Macintosh Is The Computer For The Rest Of Us Commercial",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=11",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=11&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 12,
+              "title": "Apple 1984 Super Bowl Commercial Introducing Macintosh Computer (HD)",
+              "duration": "1:03",
+              "durationSeconds": 63,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=12",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=12&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 13,
+              "title": "Apple 1984 The Real Genius Of Macintosh Commercial",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=13",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=13&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 14,
+              "title": "Steve Jobs introduces the Original Macintosh - Apple Shareholder Event (1984)",
+              "duration": "1:23:00",
+              "durationSeconds": 4980,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=14",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=14&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 15,
+              "title": "Apple computer ad 1985 JH",
+              "duration": "1:19",
+              "durationSeconds": 79,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=15",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=15&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 16,
+              "title": "Apple Lemmings 1985",
+              "duration": "1:01",
+              "durationSeconds": 61,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=16",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=16&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 17,
+              "title": "Apple Macintosh Advert 1985 (UK)",
+              "duration": "0:41",
+              "durationSeconds": 41,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=17",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=17&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 18,
+              "title": "Apple II ad   Nightmare (1986)",
+              "duration": "1:02",
+              "durationSeconds": 62,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=18",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=18&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 19,
+              "title": "Old Apple II advertisement (1986)",
+              "duration": "0:29",
+              "durationSeconds": 29,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=19",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=19&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 20,
+              "title": "Poma Ads_ Apple II GS ADouble MindedA (1986)",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=20",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=20&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 21,
+              "title": "Apple Future Vision 1987",
+              "duration": "5:46",
+              "durationSeconds": 346,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=21",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=21&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 22,
+              "title": "Apple II computer ad (1987)",
+              "duration": "0:34",
+              "durationSeconds": 34,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=22",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=22&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 23,
+              "title": "Apple Macintosh (Australian ad) 1987",
+              "duration": "1:00",
+              "durationSeconds": 60,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=23",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=23&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 24,
+              "title": "Apple Macintosh ad   Hard Sell 1987",
+              "duration": "1:01",
+              "durationSeconds": 61,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=24",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=24&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 25,
+              "title": "Funny Apple ads (1987)",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=25",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=25&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 26,
+              "title": "AI'm DifferentA Apple Commercial (ft. Randy Newman) - January 1988",
+              "duration": "1:01",
+              "durationSeconds": 61,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=26",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=26&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 27,
+              "title": "Apple 1988 marketing video_ Hambrecht & Quist",
+              "duration": "3:55",
+              "durationSeconds": 235,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=27",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=27&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 28,
+              "title": "Apple 1988 marketing video_ Mac Advantage",
+              "duration": "5:45",
+              "durationSeconds": 345,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=28",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=28&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 29,
+              "title": "Apple 1988 marketing video_ The Mainstreet Workgroup",
+              "duration": "7:14",
+              "durationSeconds": 434,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=29",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=29&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 30,
+              "title": "Apple II Forever - Apple IIc Apple II-GS 1988",
+              "duration": "28:39",
+              "durationSeconds": 1719,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=30",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=30&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 31,
+              "title": "Pencil Test (1988) Apple",
+              "duration": "3:05",
+              "durationSeconds": 185,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=31",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=31&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 32,
+              "title": "Project 2000 (1988) Apple Computer",
+              "duration": "9:46",
+              "durationSeconds": 586,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=32",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=32&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 33,
+              "title": "Apple Computer,   Chapter One 1989",
+              "duration": "10:51",
+              "durationSeconds": 651,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=33",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=33&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 34,
+              "title": "Apple Computer_ Connectivity (1989)",
+              "duration": "3:27",
+              "durationSeconds": 207,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=34",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=34&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 35,
+              "title": "Apple Computer_ The Macintosh Portable (1989)",
+              "duration": "18:31",
+              "durationSeconds": 1111,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=35",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=35&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 36,
+              "title": "Apple Computer_ Welcome To Macintosh (1989)",
+              "duration": "9:47",
+              "durationSeconds": 587,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=36",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=36&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 37,
+              "title": "Apple Macintosh Portable ad   Hit The Road, Mac   Long version 1989",
+              "duration": "1:00",
+              "durationSeconds": 60,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=37",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=37&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 38,
+              "title": "Apple Macintosh Portable for the Servicing Technician - Service Guide - 1989",
+              "duration": "40:12",
+              "durationSeconds": 2412,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=38",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=38&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 39,
+              "title": "Dec 1989 Macintosh Commercial",
+              "duration": "1:05",
+              "durationSeconds": 65,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=39",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=39&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 40,
+              "title": "First Contact - 1989 Apple Computer Short Animation",
+              "duration": "1:05",
+              "durationSeconds": 65,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=40",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=40&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 41,
+              "title": "1990 Commercial_ Apple Mac",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=41",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=41&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 42,
+              "title": "Apple - The Power To Be Your Best (~1990)",
+              "duration": "0:59",
+              "durationSeconds": 59,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=42",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=42&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 43,
+              "title": "Apple's view of the future from the 1990s",
+              "duration": "6:31",
+              "durationSeconds": 391,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=43",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=43&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 44,
+              "title": "Steve Jobs - Computers are bicycles for the mind (1990)",
+              "duration": "1:47",
+              "durationSeconds": 107,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=44",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=44&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 45,
+              "title": "Steve Jobs featured on Japanese TV show (1990)",
+              "duration": "3:30",
+              "durationSeconds": 210,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=45",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=45&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 46,
+              "title": "Steve Jobs talks about Joe Juran (1990)",
+              "duration": "0:39",
+              "durationSeconds": 39,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=46",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=46&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 47,
+              "title": "Steve Jobs talks about the Library of Congress (1990)",
+              "duration": "4:47",
+              "durationSeconds": 287,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=47",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=47&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 48,
+              "title": "MWNY 1991",
+              "duration": "1:34",
+              "durationSeconds": 94,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=48",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=48&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 49,
+              "title": "Apple - DogCow - QuickTime 1.0 Beta (1991)",
+              "duration": "4:44",
+              "durationSeconds": 284,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=49",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=49&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 50,
+              "title": "Apple - Klone Killer - QuickTime 1.0 (1991)",
+              "duration": "0:12",
+              "durationSeconds": 12,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=50",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=50&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 51,
+              "title": "Apple - QuickTime 1.0 Tour (1991)",
+              "duration": "5:26",
+              "durationSeconds": 326,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=51",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=51&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 52,
+              "title": "Apple - The Quadra Revolution (1991)",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=52",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=52&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 53,
+              "title": "Apple 1991 RBP",
+              "duration": "2:01",
+              "durationSeconds": 121,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=53",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=53&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 54,
+              "title": "Apple Macintosh 1991 Commercial",
+              "duration": "0:15",
+              "durationSeconds": 15,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=54",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=54&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 55,
+              "title": "Apple Macintosh Productivity 1991",
+              "duration": "6:49",
+              "durationSeconds": 409,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=55",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=55&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 56,
+              "title": "Apple Macintosh Sales 1991",
+              "duration": "6:41",
+              "durationSeconds": 401,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=56",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=56&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 57,
+              "title": "Apple One Step Scanning System Television Commercial 1991",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=57",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=57&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 58,
+              "title": "Apple PowerBook ad   Introducing PowerBook Duo 2 1991",
+              "duration": "0:33",
+              "durationSeconds": 33,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=58",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=58&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 59,
+              "title": "powerbook_a_day_in_the_life_of_a_duo",
+              "duration": "1:34",
+              "durationSeconds": 94,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=59",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=59&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 60,
+              "title": "1992 - Commercial - Apple Computer - Macintosh_ Multimedia You Can Use - Dinosau",
+              "duration": "0:38",
+              "durationSeconds": 38,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=60",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=60&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 61,
+              "title": "Apple 1992",
+              "duration": "0:35",
+              "durationSeconds": 35,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=61",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=61&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 62,
+              "title": "Apple PowerBook ad   John and Greg 1992",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=62",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=62&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 63,
+              "title": "Apple Seminar_ Client_Server Computing (1992)",
+              "duration": "51:14",
+              "durationSeconds": 3074,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=63",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=63&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 64,
+              "title": "Apple's Plan with John Sculley & Michael Spindler (1992)",
+              "duration": "51:40",
+              "durationSeconds": 3100,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=64",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=64&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 65,
+              "title": "Macintosh Classic II ad",
+              "duration": "0:33",
+              "durationSeconds": 33,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=65",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=65&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 66,
+              "title": "Apple ad Australia   Dear Santa 1993",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=66",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=66&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 67,
+              "title": "Apple Commercial - World At Work",
+              "duration": "0:59",
+              "durationSeconds": 59,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=67",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=67&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 68,
+              "title": "Apple Macintosh ad  Does more - File Sharing 1993)",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=68",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=68&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 69,
+              "title": "Apple Macintosh ad  Does more - Quicktake 1993)",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=69",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=69&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 70,
+              "title": "Apple Macintosh ad  Does more - Scanner 1993)",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=70",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=70&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 71,
+              "title": "Apple Macintosh ad  Does more - Voice Recognition 1993)",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=71",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=71&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 72,
+              "title": "Apple 1993 Macintosh Commercial - Before and After",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=72",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=72&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 73,
+              "title": "Apple 1993 Macintosh Commercial - Family Computer",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=73",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=73&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 74,
+              "title": "Apple 1993 Macintosh Commercial - Grows With You",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=74",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=74&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 75,
+              "title": "Apple 1993 Macintosh Commercial - Macintosh Means...",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=75",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=75&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 76,
+              "title": "Apple 1993 Macintosh Commercial - Multilingual",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=76",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=76&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 77,
+              "title": "Apple 1993 Macintosh Commercial - Steps",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=77",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=77&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 78,
+              "title": "Apple 1993 Macintosh Commercial - Two Reasons",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=78",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=78&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 79,
+              "title": "Apple 1993 Newton Commercial - Gotham",
+              "duration": "0:39",
+              "durationSeconds": 39,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=79",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=79&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 80,
+              "title": "Apple 1993 Powerbook Commercial - Easy To Use",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=80",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=80&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 81,
+              "title": "Apple 1993 Powerbook Commercial - Faxing",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=81",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=81&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 82,
+              "title": "Apple 1993 Powerbook Commercial - Library",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=82",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=82&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 83,
+              "title": "Apple 1993 Powerbook Commercial - Ordinary Notebook",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=83",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=83&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 84,
+              "title": "Apple 1993 Powerbook Commercial - Remote Access",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=84",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=84&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 85,
+              "title": "Apple 1993 Powerbook Commercial - The Next Big Thing",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=85",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=85&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 86,
+              "title": "Apple 1993 Preforma Commercial -Reardon Residence",
+              "duration": "0:33",
+              "durationSeconds": 33,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=86",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=86&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 87,
+              "title": "Apple PC Compatibility Ad (1993)",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=87",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=87&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 88,
+              "title": "Ordinary PC 1993",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=88",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=88&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 89,
+              "title": "Apple - Serious Business Computer (1994)",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=89",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=89&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 90,
+              "title": "Apple 1994 Computer Ad - Mac & Windows 95",
+              "duration": "0:15",
+              "durationSeconds": 15,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=90",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=90&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 91,
+              "title": "Apple Macintosh Christmas TV Commercial 1994",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=91",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=91&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 92,
+              "title": "Apple Macintosh Commercial 1994",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=92",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=92&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 93,
+              "title": "Apple Macintosh Commercial Circa 1994",
+              "duration": "0:29",
+              "durationSeconds": 29,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=93",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=93&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 94,
+              "title": "Apple Power Macintosh Ad (1994) ADecisionA",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=94",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=94&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 95,
+              "title": "Power Macintosh commercial (1994)",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=95",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=95&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 96,
+              "title": "Steve Jobs tells the Blue Box Story (1994)",
+              "duration": "2:22",
+              "durationSeconds": 142,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=96",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=96&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 97,
+              "title": "AGet A MacintoshA 1995 Commercial",
+              "duration": "0:33",
+              "durationSeconds": 33,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=97",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=97&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 98,
+              "title": "Moment of Discovery -- Apple, 1995",
+              "duration": "5:35",
+              "durationSeconds": 335,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=98",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=98&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 99,
+              "title": "The 1995 Martinettis Bring Home a Computer",
+              "duration": "20:08",
+              "durationSeconds": 1208,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=99",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=99&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 100,
+              "title": "1996 missionimpos UPED",
+              "duration": "0:33",
+              "durationSeconds": 33,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=100",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=100&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 101,
+              "title": "20thmac1997",
+              "duration": "1:10",
+              "durationSeconds": 70,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=101",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=101&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 102,
+              "title": "1997thinkdif",
+              "duration": "1:01",
+              "durationSeconds": 61,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=102",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=102&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 103,
+              "title": "1997ThinkFirstMoreDifferent",
+              "duration": "0:42",
+              "durationSeconds": 42,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=103",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=103&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 104,
+              "title": "G3 toasted P11 1997",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=104",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=104&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 105,
+              "title": "MacWorld Boston 1997",
+              "duration": "39:03",
+              "durationSeconds": 2343,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=105",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=105&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 106,
+              "title": "Apple Steve Jobs The Crazy Ones - NEVER BEFORE AIRED 1997 - (Original Post)",
+              "duration": "1:01",
+              "durationSeconds": 61,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=106",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=106&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 107,
+              "title": "Apple's WWDC 1997",
+              "duration": "1:11:10",
+              "durationSeconds": 4270,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=107",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=107&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 108,
+              "title": "1998 iMac 14",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=108",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=108&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 109,
+              "title": "1998 iMac Shootout",
+              "duration": "3:38",
+              "durationSeconds": 218,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=109",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=109&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 110,
+              "title": "1998 imac1",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=110",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=110&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 111,
+              "title": "1998 imac2",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=111",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=111&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 112,
+              "title": "1998 imac3",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=112",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=112&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 113,
+              "title": "1998 imac4",
+              "duration": "0:35",
+              "durationSeconds": 35,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=113",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=113&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 114,
+              "title": "1998 imac5",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=114",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=114&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 115,
+              "title": "1998 imac7",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=115",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=115&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 116,
+              "title": "1998 imac8",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=116",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=116&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 117,
+              "title": "1998 imac9",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=117",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=117&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 118,
+              "title": "1998 imac10",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=118",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=118&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 119,
+              "title": "1998 iMac13",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=119",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=119&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 120,
+              "title": "powermac_g3_toasted_bunnies 98",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=120",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=120&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 121,
+              "title": "1998-03-17 Seybold New York 1998",
+              "duration": "41:55",
+              "durationSeconds": 2515,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=121",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=121&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 122,
+              "title": "1998-05-11 WWDC 1998",
+              "duration": "1:29:30",
+              "durationSeconds": 5370,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=122",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=122&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 123,
+              "title": "Macworld 1998_ Steve Jobs talks about Apples return",
+              "duration": "1:28:07",
+              "durationSeconds": 5287,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=123",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=123&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 124,
+              "title": "Steve Jobs introduces Apple Online Store - Macworld SF (1998)",
+              "duration": "18:55",
+              "durationSeconds": 1135,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=124",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=124&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 125,
+              "title": "Steve Jobs introduces the Original iMac - Apple Special Event (1998)",
+              "duration": "26:50",
+              "durationSeconds": 1610,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=125",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=125&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 126,
+              "title": "Steve Jobs talks at CAUSE 98 Conference (1998)",
+              "duration": "1:13:27",
+              "durationSeconds": 4407,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=126",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=126&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 127,
+              "title": "Steve Jobs TV interview about iMac launch (1998)",
+              "duration": "4:00",
+              "durationSeconds": 240,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=127",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=127&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 128,
+              "title": "AirPort99",
+              "duration": "0:37",
+              "durationSeconds": 37,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=128",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=128&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 129,
+              "title": "Apple Special event 1999",
+              "duration": "1:29:53",
+              "durationSeconds": 5393,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=129",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=129&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 130,
+              "title": "apple_store99",
+              "duration": "4:35",
+              "durationSeconds": 275,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=130",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=130&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 131,
+              "title": "G4tanks 99",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=131",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=131&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 132,
+              "title": "iBook CNN 99",
+              "duration": "5:22",
+              "durationSeconds": 322,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=132",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=132&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 133,
+              "title": "iBook se99",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=133",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=133&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 134,
+              "title": "ibook tang99",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=134",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=134&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 135,
+              "title": "Seybold 1999",
+              "duration": "1:34:23",
+              "durationSeconds": 5663,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=135",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=135&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 136,
+              "title": "snail99",
+              "duration": "0:35",
+              "durationSeconds": 35,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=136",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=136&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 137,
+              "title": "WWDC 1999",
+              "duration": "1:52:00",
+              "durationSeconds": 6720,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=137",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=137&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 138,
+              "title": "Steve Jobs introduces original iBook & AirPort - Macworld NY (1999)",
+              "duration": "1:14:19",
+              "durationSeconds": 4459,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=138",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=138&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 139,
+              "title": "1999-02-21 MacWorld Tokyo 1999",
+              "duration": "1:20:56",
+              "durationSeconds": 4856,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=139",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=139&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 140,
+              "title": "MWSF 1999",
+              "duration": "1:38:39",
+              "durationSeconds": 5919,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=140",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=140&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 141,
+              "title": "Apple Expo Paris 2000 09-13",
+              "duration": "1:21:08",
+              "durationSeconds": 4868,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=141",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=141&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 142,
+              "title": "hal 2000",
+              "duration": "1:00",
+              "durationSeconds": 60,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=142",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=142&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 143,
+              "title": "ibook intro 2000",
+              "duration": "5:28",
+              "durationSeconds": 328,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=143",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=143&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 144,
+              "title": "iMac 12 sage 2000",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=144",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=144&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 145,
+              "title": "iMac 12 snow 2000",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=145",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=145&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 146,
+              "title": "MacWorld NewYork 2000",
+              "duration": "1:42:11",
+              "durationSeconds": 6131,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=146",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=146&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 147,
+              "title": "promouse2000",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=147",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=147&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 148,
+              "title": "snowibook2000 1",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=148",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=148&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 149,
+              "title": "snowibook2000",
+              "duration": "1:00",
+              "durationSeconds": 60,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=149",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=149&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 150,
+              "title": "Macworld 2000_ Steve Jobs drops the AiA in iCEO",
+              "duration": "2:10:30",
+              "durationSeconds": 7830,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=150",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=150&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 151,
+              "title": "WWDC 2000",
+              "duration": "1:40:25",
+              "durationSeconds": 6025,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=151",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=151&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 152,
+              "title": "Apple iPod Introduction 2001",
+              "duration": "50:11",
+              "durationSeconds": 3011,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=152",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=152&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 153,
+              "title": "cube01",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=153",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=153&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 154,
+              "title": "g4 cube intro 01 pt2",
+              "duration": "2:29",
+              "durationSeconds": 149,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=154",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=154&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 155,
+              "title": "G4cube intro 01 pt1",
+              "duration": "3:01",
+              "durationSeconds": 181,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=155",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=155&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 156,
+              "title": "G4Cube1_SuperComputer 2001",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=156",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=156&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 157,
+              "title": "G4Cube2_Pwr_of_Love 2001",
+              "duration": "0:13",
+              "durationSeconds": 13,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=157",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=157&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 158,
+              "title": "G4Cube3_2Sexy 2001",
+              "duration": "0:50",
+              "durationSeconds": 50,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=158",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=158&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 159,
+              "title": "G4Cube4_Spin_8inCube 2001",
+              "duration": "0:44",
+              "durationSeconds": 44,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=159",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=159&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 160,
+              "title": "G4Cube5_B52loveshack 2001",
+              "duration": "0:33",
+              "durationSeconds": 33,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=160",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=160&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 161,
+              "title": "G4CubeBirthNYAugust 2001",
+              "duration": "0:21",
+              "durationSeconds": 21,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=161",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=161&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 162,
+              "title": "G4CubeDeathJuly2001",
+              "duration": "1:07",
+              "durationSeconds": 67,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=162",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=162&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 163,
+              "title": "G4CubeStand 2001",
+              "duration": "0:45",
+              "durationSeconds": 45,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=163",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=163&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 164,
+              "title": "iDVD elope 01",
+              "duration": "1:01",
+              "durationSeconds": 61,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=164",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=164&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 165,
+              "title": "iMac11 ruby 2001",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=165",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=165&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 166,
+              "title": "iPod 5gb 01",
+              "duration": "1:00",
+              "durationSeconds": 60,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=166",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=166&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 167,
+              "title": "ipod_intro_m480x 2001",
+              "duration": "6:52",
+              "durationSeconds": 412,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=167",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=167&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 168,
+              "title": "ipod_spot 2001",
+              "duration": "0:37",
+              "durationSeconds": 37,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=168",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=168&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 169,
+              "title": "MWSF 2001",
+              "duration": "1:49:43",
+              "durationSeconds": 6583,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=169",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=169&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 170,
+              "title": "tokyo_preshow 2001",
+              "duration": "1:10",
+              "durationSeconds": 70,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=170",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=170&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 171,
+              "title": "2001-09-25 Seybold San Francisco 2001 Apple Keynote -",
+              "duration": "1:32:16",
+              "durationSeconds": 5536,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=171",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=171&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 172,
+              "title": "Apple - WWDC 2001",
+              "duration": "2:09:53",
+              "durationSeconds": 7793,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=172",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=172&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 173,
+              "title": "Steve Jobs introduces psychedelic iMacs - Macworld Tokyo (2001)",
+              "duration": "1:43:12",
+              "durationSeconds": 6192,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=173",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=173&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 174,
+              "title": "Steve Jobs previews OS X Puma - Macworld NY (2001)",
+              "duration": "2:09:53",
+              "durationSeconds": 7793,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=174",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=174&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 175,
+              "title": "White iBook Launch 2001",
+              "duration": "41:12",
+              "durationSeconds": 2472,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=175",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=175&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 176,
+              "title": "2002 aaronadams",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=176",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=176&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 177,
+              "title": "2002 AlexSchoknecht",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=177",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=177&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 178,
+              "title": "2002 AndySkowronski",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=178",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=178&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 179,
+              "title": "2002 BillSwan",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=179",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=179&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 180,
+              "title": "2002 damonwright",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=180",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=180&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 181,
+              "title": "2002 davehaxton",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=181",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=181&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 182,
+              "title": "2002 davidcarey",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=182",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=182&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 183,
+              "title": "2002 delasoul",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=183",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=183&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 184,
+              "title": "2002 diannedruyff",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=184",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=184&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 185,
+              "title": "2002 ellen_feiss_powerbook_g4_ad",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=185",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=185&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 186,
+              "title": "2002 EllenFeiss",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=186",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=186&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 187,
+              "title": "2002 FabiolaTorres",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=187",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=187&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 188,
+              "title": "2002 GautamGodse",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=188",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=188&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 189,
+              "title": "2002 GianniJacklone",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=189",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=189&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 190,
+              "title": "2002 HamiltonMorris",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=190",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=190&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 191,
+              "title": "2002 JaniePorche",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=191",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=191&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 192,
+              "title": "2002 JentryPoss",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=192",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=192&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 193,
+              "title": "2002 JeremiahCohick",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=193",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=193&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 194,
+              "title": "2002 juanproano",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=194",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=194&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 195,
+              "title": "2002 KellySlater",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=195",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=195&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 196,
+              "title": "2002 lizarichardson",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=196",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=196&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 197,
+              "title": "2002 markfrauenfelder",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=197",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=197&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 198,
+              "title": "2002 MarkGibson",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=198",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=198&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 199,
+              "title": "2002 patrickgant",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=199",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=199&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 200,
+              "title": "2002 RichardZiskin",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=200",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=200&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 201,
+              "title": "2002 sarahwhistler",
+              "duration": "0:33",
+              "durationSeconds": 33,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=201",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=201&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 202,
+              "title": "2002 TheresaMcPherson",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=202",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=202&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 203,
+              "title": "2002 TonyHawk",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=203",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=203&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 204,
+              "title": "2002 wiil-porn-actor",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=204",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=204&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 205,
+              "title": "2002 will-lawyers",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=205",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=205&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 206,
+              "title": "2002 will-santas_ipod",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=206",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=206&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 207,
+              "title": "2002 Yo_yo_ma",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=207",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=207&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 208,
+              "title": "2003 ipodWV",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=208",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=208&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 209,
+              "title": "2003 osx_installation",
+              "duration": "0:21",
+              "durationSeconds": 21,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=209",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=209&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 210,
+              "title": "2003 powerbook G4 cosmo",
+              "duration": "0:33",
+              "durationSeconds": 33,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=210",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=210&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 211,
+              "title": "2003 powerbook G4 yaoming",
+              "duration": "0:58",
+              "durationSeconds": 58,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=211",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=211&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 212,
+              "title": "2003 powerbook titanium 03",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=212",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=212&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 213,
+              "title": "2003 will_ipod",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=213",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=213&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 214,
+              "title": "Apple Expo Paris 2003",
+              "duration": "14:26",
+              "durationSeconds": 866,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=214",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=214&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 215,
+              "title": "heymama-blackeyedpeas 03(45)",
+              "duration": "0:47",
+              "durationSeconds": 47,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=215",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=215&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 216,
+              "title": "iPodgonnabemygirl-jet03",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=216",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=216&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 217,
+              "title": "iTMS Intro 2003 2003-04-28",
+              "duration": "1:07:36",
+              "durationSeconds": 4056,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=217",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=217&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 218,
+              "title": "iTunes for Windows 2003",
+              "duration": "1:18:51",
+              "durationSeconds": 4731,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=218",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=218&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 219,
+              "title": "Panther release 03",
+              "duration": "5:25",
+              "durationSeconds": 325,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=219",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=219&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 220,
+              "title": "PowermacG5 comm 03",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=220",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=220&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 221,
+              "title": "rock star- N.E.R.D03",
+              "duration": "0:47",
+              "durationSeconds": 47,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=221",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=221&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 222,
+              "title": "Vir Tech cluster03",
+              "duration": "3:17",
+              "durationSeconds": 197,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=222",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=222&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 223,
+              "title": "WWDC 2003",
+              "duration": "2:05:56",
+              "durationSeconds": 7556,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=223",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=223&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 224,
+              "title": "2003 PowermacG5 intro",
+              "duration": "6:34",
+              "durationSeconds": 394,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=224",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=224&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 225,
+              "title": "MWSF 2003",
+              "duration": "2:01:54",
+              "durationSeconds": 7314,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=225",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=225&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 226,
+              "title": "1984-2004",
+              "duration": "1:03",
+              "durationSeconds": 63,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=226",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=226&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 227,
+              "title": "2004 @mac.com ad",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=227",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=227&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 228,
+              "title": "2004 iMac G5 Ad",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=228",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=228&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 229,
+              "title": "2004 imac G5",
+              "duration": "6:59",
+              "durationSeconds": 419,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=229",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=229&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 230,
+              "title": "2004 iPod Your BMW",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=230",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=230&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 231,
+              "title": "2004 ipod_wwdc",
+              "duration": "2:58",
+              "durationSeconds": 178,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=231",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=231&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 232,
+              "title": "2004 iPod-WildPostings_m480",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=232",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=232&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 233,
+              "title": "2004 itmsfloyd",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=233",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=233&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 234,
+              "title": "2004 itmsjacob",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=234",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=234&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 235,
+              "title": "2004 itmsnava",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=235",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=235&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 236,
+              "title": "2004 itmsnick",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=236",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=236&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 237,
+              "title": "2004 itmstyra",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=237",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=237&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 238,
+              "title": "2004 iTunes Music Event wA U2",
+              "duration": "49:18",
+              "durationSeconds": 2958,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=238",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=238&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 239,
+              "title": "2004 osx_tiger_preview",
+              "duration": "3:06",
+              "durationSeconds": 186,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=239",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=239&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 240,
+              "title": "2004 streo taking ipod 8-31",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=240",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=240&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 241,
+              "title": "2004 U2 - Vertigo",
+              "duration": "2:02",
+              "durationSeconds": 122,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=241",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=241&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 242,
+              "title": "2004-10-25_CTIA_Wireless_IT_&_Entertainment_San_Francisco",
+              "duration": "33:12",
+              "durationSeconds": 1992,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=242",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=242&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 243,
+              "title": "Apple Expo Paris 2004",
+              "duration": "1:46:54",
+              "durationSeconds": 6414,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=243",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=243&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 244,
+              "title": "Apple Music Event London (2004) FULL",
+              "duration": "1:00:34",
+              "durationSeconds": 3634,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=244",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=244&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 245,
+              "title": "channelsurfing-featurecast 04(45)",
+              "duration": "0:45",
+              "durationSeconds": 45,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=245",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=245&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 246,
+              "title": "iTMSpepsi final 04",
+              "duration": "0:48",
+              "durationSeconds": 48,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=246",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=246&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 247,
+              "title": "iTMSpepsi prelim 04",
+              "duration": "0:48",
+              "durationSeconds": 48,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=247",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=247&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 248,
+              "title": "MWSF 2004",
+              "duration": "2:01:46",
+              "durationSeconds": 7306,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=248",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=248&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 249,
+              "title": "office_2004_intro",
+              "duration": "10:56",
+              "durationSeconds": 656,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=249",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=249&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 250,
+              "title": "WWDC 2004",
+              "duration": "1:40:44",
+              "durationSeconds": 6044,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=250",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=250&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 251,
+              "title": "2004 ipod_christmas",
+              "duration": "1:14",
+              "durationSeconds": 74,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=251",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=251&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 252,
+              "title": "NAB 2004 _ Phil Schiller about Final Cut Pro, Shake 3 and DVD Studio Pro",
+              "duration": "1:07:43",
+              "durationSeconds": 4063,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=252",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=252&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 253,
+              "title": "Poma Ads_ Apple Music Event London (2004) 1_4",
+              "duration": "15:11",
+              "durationSeconds": 911,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=253",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=253&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 254,
+              "title": "Poma Ads_ Apple Music Event London (2004) 2_4",
+              "duration": "15:10",
+              "durationSeconds": 910,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=254",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=254&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 255,
+              "title": "Poma Ads_ Apple Music Event London (2004) 3_4",
+              "duration": "15:10",
+              "durationSeconds": 910,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=255",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=255&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 256,
+              "title": "Poma Ads_ Apple Music Event London (2004) 4_4",
+              "duration": "15:04",
+              "durationSeconds": 904,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=256",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=256&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 257,
+              "title": "7-04 itunes motorola",
+              "duration": "1:48",
+              "durationSeconds": 108,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=257",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=257&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 258,
+              "title": "iPod AD 5-4-04",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=258",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=258&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 259,
+              "title": "2005 tiger_event",
+              "duration": "3:16",
+              "durationSeconds": 196,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=259",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=259&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 260,
+              "title": "MWSF 2005",
+              "duration": "1:55:45",
+              "durationSeconds": 6945,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=260",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=260&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 261,
+              "title": "2005 ipod_shuffle-30_m640",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=261",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=261&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 262,
+              "title": "2005 iTMS pepsi vid",
+              "duration": "0:47",
+              "durationSeconds": 47,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=262",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=262&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 263,
+              "title": "2005 iTunes - Coldplay - Speed of Sound",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=263",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=263&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 264,
+              "title": "2005 iTunes_Gwen_Eve",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=264",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=264&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 265,
+              "title": "2005 itunes_urban",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=265",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=265&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 266,
+              "title": "2005 L25305A-USNews649",
+              "duration": "8:15",
+              "durationSeconds": 495,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=266",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=266&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 267,
+              "title": "2005 pepsi_iTunes",
+              "duration": "0:48",
+              "durationSeconds": 48,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=267",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=267&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 268,
+              "title": "2005 rich girl iTMS vid",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=268",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=268&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 269,
+              "title": "2005 SteveJobsSNL",
+              "duration": "3:04",
+              "durationSeconds": 184,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=269",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=269&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 270,
+              "title": "2005 tiger_dashboard2",
+              "duration": "1:59",
+              "durationSeconds": 119,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=270",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=270&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 271,
+              "title": "2005 tiger_qt7_2",
+              "duration": "3:05",
+              "durationSeconds": 185,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=271",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=271&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 272,
+              "title": "Apple Special Event 2005 - iPod video",
+              "duration": "1:03:56",
+              "durationSeconds": 3836,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=272",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=272&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 273,
+              "title": "iPodnano 09-07-05",
+              "duration": "53:39",
+              "durationSeconds": 3219,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=273",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=273&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 274,
+              "title": "WWDC 2005",
+              "duration": "1:00:47",
+              "durationSeconds": 3647,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=274",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=274&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 275,
+              "title": "2005 021-SJStanford",
+              "duration": "2:44",
+              "durationSeconds": 164,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=275",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=275&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 276,
+              "title": "2005 apple Bono iPod Ad",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=276",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=276&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 277,
+              "title": "2005 introcombined",
+              "duration": "1:23",
+              "durationSeconds": 83,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=277",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=277&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 278,
+              "title": "2005 Jerk it Out - Ipod Commercial",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=278",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=278&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 279,
+              "title": "2005 Jet iPod commercial",
+              "duration": "0:46",
+              "durationSeconds": 46,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=279",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=279&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 280,
+              "title": "2005 macmini open",
+              "duration": "0:45",
+              "durationSeconds": 45,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=280",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=280&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 281,
+              "title": "Apple iPod + iTunes (2005) feat. Eminem's ACurtain Call - The HitsA",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=281",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=281&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 282,
+              "title": "Apple iPod commercial (2005)",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=282",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=282&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 283,
+              "title": "motomedia expo 2005 wA steve jobs",
+              "duration": "1:48",
+              "durationSeconds": 108,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=283",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=283&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 284,
+              "title": "ichat_at_60_mph",
+              "duration": "0:36",
+              "durationSeconds": 36,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=284",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=284&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 285,
+              "title": "appleeasypay 2006",
+              "duration": "4:53",
+              "durationSeconds": 293,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=285",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=285&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 286,
+              "title": "iTunes Europe 2006",
+              "duration": "38:57",
+              "durationSeconds": 2337,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=286",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=286&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 287,
+              "title": "MWSF 2006",
+              "duration": "1:34:37",
+              "durationSeconds": 5677,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=287",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=287&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 288,
+              "title": "All Mac ads 2006",
+              "duration": "7:04",
+              "durationSeconds": 424,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=288",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=288&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 289,
+              "title": "Apple 2006 Christmas Ad",
+              "duration": "1:10",
+              "durationSeconds": 70,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=289",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=289&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 290,
+              "title": "Apple intel Ad 2006",
+              "duration": "0:36",
+              "durationSeconds": 36,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=290",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=290&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 291,
+              "title": "Apple ipod nano commercial 2006",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=291",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=291&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 292,
+              "title": "Bob Dylan iPod + iTunes Ad 2006",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=292",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=292&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 293,
+              "title": "Eminem iPod Commercial 2006",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=293",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=293&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 294,
+              "title": "MWSF_2006_CNBC",
+              "duration": "7:19",
+              "durationSeconds": 439,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=294",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=294&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 295,
+              "title": "Steve Jobs introduces the iPod Hi-Fi - Apple Special Event excerpt (2006)",
+              "duration": "21:15",
+              "durationSeconds": 1275,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=295",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=295&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 296,
+              "title": "Steve Jobs previews Apple TV (iTV) - Apple Special Event (2006)",
+              "duration": "1:02:40",
+              "durationSeconds": 3760,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=296",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=296&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 297,
+              "title": "Steve Jobs previews OS X Leopard & Mac Pro - WWDC (2006)",
+              "duration": "1:24:32",
+              "durationSeconds": 5072,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=297",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=297&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 298,
+              "title": "WWDC 2007",
+              "duration": "1:22:57",
+              "durationSeconds": 4977,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=298",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=298&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 299,
+              "title": "MWSF 2007",
+              "duration": "1:45:30",
+              "durationSeconds": 6330,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=299",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=299&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 300,
+              "title": "apple-iphone-surprised_848x496 2007",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=300",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=300&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 301,
+              "title": "appleTV Intro 2007",
+              "duration": "0:19",
+              "durationSeconds": 19,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=301",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=301&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 302,
+              "title": "AppleTVCommercial 2007",
+              "duration": "0:29",
+              "durationSeconds": 29,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=302",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=302&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 303,
+              "title": "iphone_tours-calls_20070619",
+              "duration": "0:58",
+              "durationSeconds": 58,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=303",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=303&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 304,
+              "title": "iphone-itunesstore_r848x480",
+              "duration": "6:04",
+              "durationSeconds": 364,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=304",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=304&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 305,
+              "title": "iphone-keyboard_848x480",
+              "duration": "5:18",
+              "durationSeconds": 318,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=305",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=305&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 306,
+              "title": "2007 Apple Get A Mac Ads",
+              "duration": "7:34",
+              "durationSeconds": 454,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=306",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=306&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 307,
+              "title": "Apple - 1st iPod touch commercial - 2007",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=307",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=307&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 308,
+              "title": "Apple - iPhone Ad - All the Parts 2007",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=308",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=308&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 309,
+              "title": "Apple - iPhone Ad - All These Years 2007 2007",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=309",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=309&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 310,
+              "title": "Apple - iPhone Ad - Amazing OK Go 2007",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=310",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=310&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 311,
+              "title": "Apple - iPhone Ad - Bet 2007",
+              "duration": "0:29",
+              "durationSeconds": 29,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=311",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=311&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 312,
+              "title": "Apple - iPhone Ad - Brilliant 2007",
+              "duration": "0:29",
+              "durationSeconds": 29,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=312",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=312&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 313,
+              "title": "Apple - iPhone Ad - Calamari 2007",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=313",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=313&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 314,
+              "title": "Apple - iPhone Ad - Cars 2007",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=314",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=314&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 315,
+              "title": "Apple - iPhone Ad - Facebook 2007",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=315",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=315&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 316,
+              "title": "Apple - iPhone Ad - How To 2007",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=316",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=316&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 317,
+              "title": "Apple - iPhone Ad - Music Store 2007",
+              "duration": "0:29",
+              "durationSeconds": 29,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=317",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=317&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 318,
+              "title": "Apple - iPhone Ad - Never Been an iPod 2007",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=318",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=318&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 319,
+              "title": "Apple - iPhone Ad - Surprised 2007",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=319",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=319&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 320,
+              "title": "Apple - iPhone Ad - The Great Thing 2007",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=320",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=320&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 321,
+              "title": "Apple - iPhone Ad - Watered Down 2007",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=321",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=321&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 322,
+              "title": "Apple AHelloA iPhone Commercial 2007",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=322",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=322&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 323,
+              "title": "Apple iPod+iTunes TV Ad May 2007 - Mi Swing Es Tropical",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=323",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=323&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 324,
+              "title": "iMac Commercial (2007)",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=324",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=324&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 325,
+              "title": "iPod & iTunes commercial with Paul McCartney 2007",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=325",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=325&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 326,
+              "title": "iPod nano commercial 2007",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=326",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=326&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 327,
+              "title": "iPod Shuffle Commercial 2007",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=327",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=327&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 328,
+              "title": "Steve Jobs introduces aluminium iMac, iLife '08 & Numbers - Apple Special Event",
+              "duration": "1:11:55",
+              "durationSeconds": 4315,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=328",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=328&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 329,
+              "title": "Steve Jobs Keynote Special Event 2007",
+              "duration": "1:24:26",
+              "durationSeconds": 5066,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=329",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=329&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 330,
+              "title": "apple_iphone3g_guidedtour_20080716_848x480",
+              "duration": "38:02",
+              "durationSeconds": 2282,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=330",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=330&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 331,
+              "title": "apple_iphone3g_guidedtour_whatsnew_20080716_848x480",
+              "duration": "12:15",
+              "durationSeconds": 735,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=331",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=331&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 332,
+              "title": "Macworld San Francisco 2008 Keynote Address",
+              "duration": "1:16:25",
+              "durationSeconds": 4585,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=332",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=332&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 333,
+              "title": "2008 Apple Get A Mac Ads",
+              "duration": "8:33",
+              "durationSeconds": 513,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=333",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=333&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 334,
+              "title": "Apple - iPod + iTunes Wolfmother ad (2008)",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=334",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=334&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 335,
+              "title": "2008 Apple iPhone 3G Ad -  Fix",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=335",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=335&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 336,
+              "title": "2008 Apple iPhone 3G Ad - Office",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=336",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=336&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 337,
+              "title": "2008 Apple iPhone 3G Commercial-Shazam",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=337",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=337&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 338,
+              "title": "2008 Apple MacBook Commercial-Green",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=338",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=338&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 339,
+              "title": "2008 Apple March 6 Event_ iPhone Software Roadmap",
+              "duration": "1:18:25",
+              "durationSeconds": 4705,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=339",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=339&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 340,
+              "title": "2008 iPhone 3G Ad - Lonely Planet Mandarin app",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=340",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=340&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 341,
+              "title": "2008 iPhone 3G Ad - Read",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=341",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=341&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 342,
+              "title": "2008 iPhone 3G ad - unslow",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=342",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=342&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 343,
+              "title": "2008 iPhone 3g Ad & Urban Spoon",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=343",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=343&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 344,
+              "title": "2008 iPhone 3G Ad Cro Mag",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=344",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=344&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 345,
+              "title": "2008 iPhone 3G Ad Vicinity",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=345",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=345&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 346,
+              "title": "2008 iPhone 3G Ad",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=346",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=346&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 347,
+              "title": "2008 iPhone 3G Ad_ ''Check''",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=347",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=347&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 348,
+              "title": "2008 iPhone 3G Ad_ ''Dilemmas''",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=348",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=348&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 349,
+              "title": "2008 iPhone 3G Ad_ ''Game Changer''",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=349",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=349&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 350,
+              "title": "2008 iPhone 3G Ad_ ''Itchy''",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=350",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=350&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 351,
+              "title": "2008 iPhone 3G Ad_ ''Loopt''",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=351",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=351&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 352,
+              "title": "2008 iPhone 3G Ad_ ''Student''",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=352",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=352&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 353,
+              "title": "2008 ipod ad __ Anano-chromaticA featuring Chairlift",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=353",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=353&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 354,
+              "title": "2008 Macbook Air Envelope Ad",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=354",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=354&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 355,
+              "title": "2008 Pub iPod + iTunes Shut Up And Let Me Go - The Ting Tings",
+              "duration": "0:34",
+              "durationSeconds": 34,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=355",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=355&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 356,
+              "title": "Apple Special Event, October 2008",
+              "duration": "52:39",
+              "durationSeconds": 3159,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=356",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=356&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 357,
+              "title": "Apple Special Event, September 2008",
+              "duration": "1:04:31",
+              "durationSeconds": 3871,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=357",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=357&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 358,
+              "title": "iPod   iTunes Ad - Sonic Featuring Viva La Vida (2008)",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=358",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=358&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 359,
+              "title": "iPod Touch Ad 2G (2008)",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=359",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=359&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 360,
+              "title": "WWDC 2008 Keynote Address",
+              "duration": "1:44:02",
+              "durationSeconds": 6242,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=360",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=360&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 361,
+              "title": "apple-iphone3gs-guided_tour_cc_us_20090630_848x480",
+              "duration": "13:47",
+              "durationSeconds": 827,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=361",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=361&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 362,
+              "title": "2009 Apple Get A Mac Ads (up to 21 Apr 2009)",
+              "duration": "2:04",
+              "durationSeconds": 124,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=362",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=362&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 363,
+              "title": "2009 iPod Nano 5th Generation Commercial",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=363",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=363&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 364,
+              "title": "2009 New iPod Touch Commercial",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=364",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=364&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 365,
+              "title": "Apple Special Event, September 2009",
+              "duration": "1:14:22",
+              "durationSeconds": 4462,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=365",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=365&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 366,
+              "title": "Apple WWDC 2009 Keynote Address",
+              "duration": "2:01:27",
+              "durationSeconds": 7287,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=366",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=366&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 367,
+              "title": "Complete iPhone 3GS ads compilation 2009 2010",
+              "duration": "11:59",
+              "durationSeconds": 719,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=367",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=367&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 368,
+              "title": "iPhone OS 3.0 Software Sneak Peak",
+              "duration": "1:27:24",
+              "durationSeconds": 5244,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=368",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=368&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 369,
+              "title": "Macworld San Francisco 2009 Keynote Address",
+              "duration": "1:35:02",
+              "durationSeconds": 5702,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=369",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=369&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 370,
+              "title": "apple-macbookair-video-us-20101020_r848-9cie",
+              "duration": "5:12",
+              "durationSeconds": 312,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=370",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=370&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 371,
+              "title": "iPad Video 2010",
+              "duration": "7:53",
+              "durationSeconds": 473,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=371",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=371&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 372,
+              "title": "Apple - iPhone 4 - TV Ad - Big News 2010",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=372",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=372&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 373,
+              "title": "Apple - iPhone 4 Under The Covers 2010",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=373",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=373&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 374,
+              "title": "Apple ad - iPad is Electric 2010",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=374",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=374&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 375,
+              "title": "Apple iPad ad   Meet iPad 2010",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=375",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=375&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 376,
+              "title": "Apple iPad ad   What is iPad 2010",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=376",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=376&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 377,
+              "title": "Apple iPad TV ad   iPad is Delicious 2010",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=377",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=377&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 378,
+              "title": "Apple iPhone 4 - Retina 2010",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=378",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=378&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 379,
+              "title": "Apple iPhone 4 Design Video [Full HD 1080p] 2010",
+              "duration": "6:14",
+              "durationSeconds": 374,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=379",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=379&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 380,
+              "title": "Apple- iPhone 4 Smile Commercial 2010",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=380",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=380&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 381,
+              "title": "Apple iPhone 2010 - App Store AIf you don't have an iPhone, well, you don't have",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=381",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=381&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 382,
+              "title": "Apple iPhone 2010 - iBooks AIf you don't have an iPhone, well, you don't have an",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=382",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=382&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 383,
+              "title": "Apple iPhone 2010 - iPod and iTunes AIf you don't have an iPhone, well, you don'",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=383",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=383&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 384,
+              "title": "Apple iTunes Ad - The Beatles - Coming to America 2010",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=384",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=384&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 385,
+              "title": "Apple TV commercial for new MacBook Air 2010",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=385",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=385&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 386,
+              "title": "Apple-iPhone-4-TV-Ad-Meet-Her 2010",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=386",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=386&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 387,
+              "title": "Brand New Apple Iphone 4 Ad- Longer 2010",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=387",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=387&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 388,
+              "title": "iPad Is Amazing 2010",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=388",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=388&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 389,
+              "title": "iPad is Musical Apple Commercial 2010",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=389",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=389&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 390,
+              "title": "iPhone4 AT&T Commercial AShort HaircutA 2010",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=390",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=390&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 391,
+              "title": "New Apple iPhone Commercial_ Every (Retina Display) 2010",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=391",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=391&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 392,
+              "title": "New iPod Nano ad - 6th gen 2010",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=392",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=392&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 393,
+              "title": "New iPod Touch ad - 4th gen 2010",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=393",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=393&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 394,
+              "title": "The All New 2010 Apple MacBook Air Video",
+              "duration": "5:11",
+              "durationSeconds": 311,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=394",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=394&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 395,
+              "title": "Apple Special Event, March 2011",
+              "duration": "1:13:39",
+              "durationSeconds": 4419,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=395",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=395&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 396,
+              "title": "Apple Special Event, October 2011 (1080p)",
+              "duration": "1:37:18",
+              "durationSeconds": 5838,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=396",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=396&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 397,
+              "title": "Apple WWDC 2011 Keynote Address (HD)",
+              "duration": "1:58:29",
+              "durationSeconds": 7109,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=397",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=397&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 398,
+              "title": "iOS 5 introduction video (2011)",
+              "duration": "5:50",
+              "durationSeconds": 350,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=398",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=398&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 399,
+              "title": "iPod Touch 4G Commercial 2011",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=399",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=399&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 400,
+              "title": "apple-ipad2-ad-ifyouasked-us-20110503_r848-9cie",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=400",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=400&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 401,
+              "title": "apple-ipad2-ad-learn-cc-us-20110928_r848-9cie",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=401",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=401&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 402,
+              "title": "apple-ipad2-ad-now-us-20110612_r848-9cie",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=402",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=402&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 403,
+              "title": "apple-ipad2-ad-webelieve-us-20110331_r848-9cie",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=403",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=403&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 404,
+              "title": "apple-ipad2-feature-us-20110302_r848-9cie",
+              "duration": "6:02",
+              "durationSeconds": 362,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=404",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=404&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 405,
+              "title": "apple-ipad2-guidedtour-apps_store-cc-us-20110822_r848-9cie",
+              "duration": "1:21",
+              "durationSeconds": 81,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=405",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=405&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 406,
+              "title": "apple-ipad2-guidedtour-facetime-cc-us-20110822_r848-9cie",
+              "duration": "1:13",
+              "durationSeconds": 73,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=406",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=406&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 407,
+              "title": "apple-ipad2-guidedtour-ibooks-cc-us-20110822_r848-9cie",
+              "duration": "3:02",
+              "durationSeconds": 182,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=407",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=407&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 408,
+              "title": "apple-ipad2-guidedtour-imovie-cc-us-20110822_r848-9cie",
+              "duration": "3:01",
+              "durationSeconds": 181,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=408",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=408&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 409,
+              "title": "apple-ipad2-guidedtour-itunes-cc-us-20110822_r848-9cie",
+              "duration": "2:15",
+              "durationSeconds": 135,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=409",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=409&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 410,
+              "title": "apple-ipad2-guidedtour-mail-cc-us-20110822_r848-9cie",
+              "duration": "2:35",
+              "durationSeconds": 155,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=410",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=410&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 411,
+              "title": "apple-ipad2-guidedtour-photos-cc-us-20110822_r848-9cie",
+              "duration": "3:20",
+              "durationSeconds": 200,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=411",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=411&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 412,
+              "title": "apple-ipad2-guidedtour-safari-cc-us-20110822_r848-9cie",
+              "duration": "1:53",
+              "durationSeconds": 113,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=412",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=412&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 413,
+              "title": "apple-ipad2-guidedtour-videos-cc-us-20110822_r848-9cie",
+              "duration": "1:27",
+              "durationSeconds": 87,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=413",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=413&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 414,
+              "title": "apple-ipad2-smartcover-us-20110302_r848-9cie",
+              "duration": "0:33",
+              "durationSeconds": 33,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=414",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=414&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 415,
+              "title": "apple-ipad2-well-always-cc-us-20110920_r848-9cie",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=415",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=415&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 416,
+              "title": "apple-ipad-yearoftheipad-us-20110308_r848-9cie",
+              "duration": "5:52",
+              "durationSeconds": 352,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=416",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=416&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 417,
+              "title": "apple-iphone4-gamecenter-us-20110324_r848-9cie",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=417",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=417&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 418,
+              "title": "apple-iphone4s-ad-assistant-us-20111020_r848-9cie",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=418",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=418&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 419,
+              "title": "apple-iphone4s-camera-us-20111030_r848-9cie",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=419",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=419&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 420,
+              "title": "apple-iphone4s-feature_keynote-cc-us-20111013_r848-9cie",
+              "duration": "5:01",
+              "durationSeconds": 301,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=420",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=420&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 421,
+              "title": "apple-iphone4s-icloud-us-20111030_r848-9cie",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=421",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=421&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 422,
+              "title": "apple-iphone4s-santa-us-20111218_r848-9cie",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=422",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=422&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 423,
+              "title": "apple-iphone4s-siri-snow-today-us-20111030_r848-9cie",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=423",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=423&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 424,
+              "title": "apple-iphone4-waltz-us-20110122_r848-9cie",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=424",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=424&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 425,
+              "title": "March 2011-quicktime",
+              "duration": "1:12:05",
+              "durationSeconds": 4325,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=425",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=425&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 426,
+              "title": "Apple   iPad mini   TV Ads   I'll Be Home 2012",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=426",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=426&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 427,
+              "title": "Apple - Introducing iPhone 5 2012",
+              "duration": "6:51",
+              "durationSeconds": 411,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=427",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=427&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 428,
+              "title": "Apple - iPod (Bounce) Ad [HD] 2012",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=428",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=428&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 429,
+              "title": "Apple Education Event, January 2012 (1080p)",
+              "duration": "1:00:29",
+              "durationSeconds": 3629,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=429",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=429&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 430,
+              "title": "Apple Introducing the new iPad 2012",
+              "duration": "5:33",
+              "durationSeconds": 333,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=430",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=430&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 431,
+              "title": "Apple Mac OS X Mountain Lion - Tour 2012",
+              "duration": "4:39",
+              "durationSeconds": 279,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=431",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=431&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 432,
+              "title": "Apple Special Event, March 2012 (1080p)",
+              "duration": "1:25:19",
+              "durationSeconds": 5119,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=432",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=432&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 433,
+              "title": "Apple WWDC 2012 Keynote Address (1080p)",
+              "duration": "1:54:05",
+              "durationSeconds": 6845,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=433",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=433&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 434,
+              "title": "iPad mini introduction video (2012)",
+              "duration": "4:44",
+              "durationSeconds": 284,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=434",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=434&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 435,
+              "title": "apple-icloud-harmony-us-20120226_r848-9cie",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=435",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=435&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 436,
+              "title": "apple-ipad-feature-us-20120307_r848-9dwc-hls",
+              "duration": "5:33",
+              "durationSeconds": 333,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=436",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=436&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 437,
+              "title": "apple-ipad-this_good-us-20120319_r848-9cie",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=437",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=437&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 438,
+              "title": "apple-iphone4s-datenight-us-20120416_r848-9cie",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=438",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=438&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 439,
+              "title": "apple-iphone4s-rainyday-us-20120416_r848-9cie",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=439",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=439&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 440,
+              "title": "apple-iphone4s-siri_roadtrip-cc-us-20120402_r848-9cie",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=440",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=440&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 441,
+              "title": "apple-iphone4s-siri_rockgod-cc-us-20120402_r848-9cie",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=441",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=441&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 442,
+              "title": "apple-iphone4s-siri-joke-us-20120523_r848-9cie",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=442",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=442&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 443,
+              "title": "apple-iphone4s-siri-life-us-20120523_r848-9cie",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=443",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=443&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 444,
+              "title": "ipad-do_it_all-us-20120618_r848-9dwc",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=444",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=444&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 445,
+              "title": "ipadmini-books-us-20121111_r848-9dwc",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=445",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=445&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 446,
+              "title": "ipadmini-photos-us-20121111_r848-9dwc",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=446",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=446&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 447,
+              "title": "ipadmini-piano-us-20121101_r848-9dwc",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=447",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=447&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 448,
+              "title": "iphone4s-busyday-us-20120723_r848-9dwc",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=448",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=448&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 449,
+              "title": "iphone5-cheese-us-20120920_r848-9dwc",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=449",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=449&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 450,
+              "title": "iphone5-orchestra-us-20121120_r848-9dwc",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=450",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=450&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 451,
+              "title": "iphone5-retail_launch-us-20121023_r848-9dwc",
+              "duration": "2:10",
+              "durationSeconds": 130,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=451",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=451&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 452,
+              "title": "iphone5-turkey-us-20121120_r848-9dwc",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=452",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=452&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 453,
+              "title": "mac-basically-us-20120726_r848-9dwc",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=453",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=453&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 454,
+              "title": "macbookpro-colors-us-20121024_r848-9dwc",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=454",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=454&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 455,
+              "title": "macbookpro-feature-us-20120611_r848-9dwc",
+              "duration": "5:45",
+              "durationSeconds": 345,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=455",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=455&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 456,
+              "title": "macbookpro-video-us-20120611_r848-9dwc",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=456",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=456&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 457,
+              "title": "mac-labor-day-us-20120726_r848-9dwc",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=457",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=457&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 458,
+              "title": "mac-mayday-us-20120726_r848-9dwc",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=458",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=458&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 459,
+              "title": "Apple WWDC 2013 Keynote Address 1080p",
+              "duration": "1:58:43",
+              "durationSeconds": 7123,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=459",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=459&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 460,
+              "title": "Apple - Making a difference. One app at a time 2013",
+              "duration": "9:51",
+              "durationSeconds": 591,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=460",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=460&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 461,
+              "title": "Apple   iOS 7 Coming This Fall 2013",
+              "duration": "7:35",
+              "durationSeconds": 455,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=461",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=461&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 462,
+              "title": "Apple - Introducing iPhone 5c - For the colorful 2013",
+              "duration": "4:36",
+              "durationSeconds": 276,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=462",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=462&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 463,
+              "title": "Official iPad Air Trailer 2013",
+              "duration": "3:17",
+              "durationSeconds": 197,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=463",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=463&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 464,
+              "title": "Apple - iPhone 5s - The new Touch ID fingerprint identity sensor 2013",
+              "duration": "3:02",
+              "durationSeconds": 182,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=464",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=464&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 465,
+              "title": "Official iPhone 5s Trailer 2013",
+              "duration": "3:00",
+              "durationSeconds": 180,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=465",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=465&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 466,
+              "title": "Apple - Making the all-new Mac Pro 2013",
+              "duration": "2:02",
+              "durationSeconds": 122,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=466",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=466&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 467,
+              "title": "Apple iPhone 5 - TV Ad - Music Every Day Commercial 2013",
+              "duration": "1:01",
+              "durationSeconds": 61,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=467",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=467&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 468,
+              "title": "Apple - Designed By Apple - Intention HD 1080p 2013",
+              "duration": "1:31",
+              "durationSeconds": 91,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=468",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=468&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 469,
+              "title": "iPhone 5 TV Ad - Photos Every Day 2013",
+              "duration": "1:01",
+              "durationSeconds": 61,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=469",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=469&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 470,
+              "title": "Apple Campus 2_ Official Video 2013",
+              "duration": "3:41",
+              "durationSeconds": 221,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=470",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=470&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 471,
+              "title": "Apple - iPhone 5 - TV Ad - FaceTime Every Day 2013",
+              "duration": "1:01",
+              "durationSeconds": 61,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=471",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=471&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 472,
+              "title": "Apple   TV Ad   Our Signature 2013",
+              "duration": "1:01",
+              "durationSeconds": 61,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=472",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=472&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 473,
+              "title": "Apple - Holiday - TV Ad - Misunderstood [HAPPY VERSION] 2013",
+              "duration": "1:32",
+              "durationSeconds": 92,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=473",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=473&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 474,
+              "title": "Apple - iPhone 5 - TV Ad - Brilliant 2013",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=474",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=474&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 475,
+              "title": "Apple Mac Pro Trailer 2013",
+              "duration": "0:50",
+              "durationSeconds": 50,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=475",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=475&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 476,
+              "title": "Apple - iPhone 5c - Designed Together 2013",
+              "duration": "0:54",
+              "durationSeconds": 54,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=476",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=476&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 477,
+              "title": "ipad-alive-us-20130217_r848-9dwc",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=477",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=477&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 478,
+              "title": "ipad-together-us-20130217_r848-9dwc",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=478",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=478&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 479,
+              "title": "Apple iPad Air TV AD Pencil 2013",
+              "duration": "1:03",
+              "durationSeconds": 63,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=479",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=479&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 480,
+              "title": "Apple iPhone 5 - TV Ad - Discover - HD 2013",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=480",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=480&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 481,
+              "title": "iPad - Hollywood Ad 2013",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=481",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=481&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 482,
+              "title": "New Apple iPhone 5 TV Ad Dream 2013",
+              "duration": "0:31",
+              "durationSeconds": 31,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=482",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=482&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 483,
+              "title": "Apple 2014 - Apple Watch - Introducing Apple Watch",
+              "duration": "10:35",
+              "durationSeconds": 635,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=483",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=483&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 484,
+              "title": "Apple 2014 - Introducing iPhone 6 and iPhone 6 Plus",
+              "duration": "6:24",
+              "durationSeconds": 384,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=484",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=484&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 485,
+              "title": "Apple 2014 - Mac 30 - Thirty years of innovation",
+              "duration": "2:53",
+              "durationSeconds": 173,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=485",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=485&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 486,
+              "title": "Apple 2014 Better - HD Commercial",
+              "duration": "1:49",
+              "durationSeconds": 109,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=486",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=486&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 487,
+              "title": "iPhone 5C -iSee5c- Apple (2014)",
+              "duration": "9:36",
+              "durationSeconds": 576,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=487",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=487&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 488,
+              "title": "2015 Apple Watch - Health and Fitness",
+              "duration": "3:48",
+              "durationSeconds": 228,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=488",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=488&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 489,
+              "title": "2015 iPad Pro - Reveal",
+              "duration": "1:08",
+              "durationSeconds": 68,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=489",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=489&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 490,
+              "title": "2015 iPhone 6s - Ridiculously Powerful",
+              "duration": "1:01",
+              "durationSeconds": 61,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=490",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=490&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 491,
+              "title": "2015 The App Effect",
+              "duration": "6:15",
+              "durationSeconds": 375,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=491",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=491&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 492,
+              "title": "2016 iPhone 7 - Design",
+              "duration": "2:27",
+              "durationSeconds": 147,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=492",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=492&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 493,
+              "title": "2016 The new iPad Pro",
+              "duration": "3:25",
+              "durationSeconds": 205,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=493",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=493&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 494,
+              "title": "iphone7-backlit-subject-cc-us-20170509_720x1280h",
+              "duration": "0:41",
+              "durationSeconds": 41,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=494",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=494&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 495,
+              "title": "iphone7-bold-and-simple-cc-us-20170509_720x1280h",
+              "duration": "0:36",
+              "durationSeconds": 36,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=495",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=495&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 496,
+              "title": "iphone7-edit-selfie-cc-us-20170509_720x1280h",
+              "duration": "0:44",
+              "durationSeconds": 44,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=496",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=496&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 497,
+              "title": "iphone7-golden-hour-cc-us-20170509_720x1280h",
+              "duration": "0:32",
+              "durationSeconds": 32,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=497",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=497&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 498,
+              "title": "iphone7-group-portrait-cc-us-20170509_720x1280h",
+              "duration": "0:36",
+              "durationSeconds": 36,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=498",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=498&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 499,
+              "title": "iphone7-one-handed-selfie-cc-us-20170509_720x1280h",
+              "duration": "0:30",
+              "durationSeconds": 30,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=499",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=499&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 500,
+              "title": "iphone7-selfie-with-the-timer-cc-us-20170509_1280x720h",
+              "duration": "0:35",
+              "durationSeconds": 35,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=500",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=500&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 501,
+              "title": "iphone7-sunset-silhouette-cc-us-20170509_720x1280h",
+              "duration": "0:36",
+              "durationSeconds": 36,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=501",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=501&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 502,
+              "title": "iphone7-unique-angle-cc-us-20170509_720x1280h",
+              "duration": "0:39",
+              "durationSeconds": 39,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=502",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=502&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 503,
+              "title": "iphone7-while-filming-cc-us-20170509_720x1280h",
+              "duration": "0:33",
+              "durationSeconds": 33,
+              "url": "https://www.bilibili.com/video/BV1Nx411t7wJ/?p=503",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nx411t7wJ&page=503&autoplay=0&danmaku=0"
+            }
+          ],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "苹果 1980 至 2017 年的广告、宣传片及相关影像合集。",
+          "themes": [
+            "marketing"
+          ],
+          "scheduleBasisDate": "2017-08-29",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2017-08-29",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Nx411t7wJ",
+            "versionPublishedDate": "2017-08-29",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Nx411t7wJ",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

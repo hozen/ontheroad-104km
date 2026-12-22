@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-10-20",
+    "preparedAt": "2026-10-26",
+    "historicalBackfill": true,
+    "editorialBasis": "Retrospective selection of pre-existing programs; no claim of original publication on the edition date"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-10-20": {
+      "editionType": "discovery-radio",
+      "label": "TUESDAY",
+      "theme": "抬头看星空，也看见走向它的人",
+      "primaryTheme": "科学突破背后的工作与环境",
+      "discoveryTheme": "把喜欢的事，慢慢做成作品",
+      "primary": [
+        {
+          "id": "62d4a3845b755d7d367cca49",
+          "type": "podcast",
+          "title": "S3E79｜来自太空深处的浪漫，与詹姆斯韦伯核心团队的宇宙级对话",
+          "source": "硅谷101",
+          "creator": "硅谷101 / 孙凤梧 / 吕建伟",
+          "category": "科学发现",
+          "selection": "known",
+          "description": "与韦伯望远镜项目相关研究者聊第一批深空图像：漂亮照片背后，科学家到底在辨认什么？",
+          "why": "与韦伯望远镜项目相关研究者聊第一批深空图像：漂亮照片背后，科学家到底在辨认什么？",
+          "duration": "44:09",
+          "durationSeconds": 2649,
+          "originalPublishedAt": "2022-07-18T00:00:00.000Z",
+          "originalPublishedDate": "2022-07-18",
+          "recommendedDate": "2026-10-20",
+          "compiledAt": "2026-10-26",
+          "url": "https://www.xiaoyuzhoufm.com/episode/62d4a3845b755d7d367cca49",
+          "audio": "https://media.xyzcdn.net/5e5c52c9418a84a04625e6cc/llDpnkGmXnUW1Cq33Alh_ojpwFRG.mp3",
+          "directAudio": true,
+          "evaluationBasis": "Publisher description and metadata; not full-episode listening review"
+        },
+        {
+          "id": "666330b063c334a2fb1b36af",
+          "type": "podcast",
+          "title": "EP.02 见山篇：聊聊星星吧！ 在严谨的德国做浪漫的研究？ 欧洲留学见闻对人才培养的启示？",
+          "source": "行舟记@X-Institute",
+          "creator": "行舟记",
+          "category": "科研与教育",
+          "selection": "discovery",
+          "description": "在德国研究恒星的亲历者聊科研日常与人才培养，把目光从成果移到允许探索的环境。",
+          "why": "在德国研究恒星的亲历者聊科研日常与人才培养，把目光从成果移到允许探索的环境。",
+          "duration": "74:13",
+          "durationSeconds": 4453,
+          "originalPublishedAt": "2024-06-08T00:30:00.000Z",
+          "originalPublishedDate": "2024-06-08",
+          "recommendedDate": "2026-10-20",
+          "compiledAt": "2026-10-26",
+          "url": "https://www.xiaoyuzhoufm.com/episode/666330b063c334a2fb1b36af",
+          "audio": "https://media.xyzcdn.net/lplE74auocT1z_dd6KuTgRnpTyqH.m4a",
+          "directAudio": true,
+          "evaluationBasis": "Publisher description and metadata; not full-episode listening review"
+        },
+        {
+          "id": "5d4b6646-cc2c-11f1-b83e-6fbc19058151",
+          "type": "podcast",
+          "title": "Christina Cacioppo - Building an Enduring Software Company in the Age of AI - [Invest Like the Best, EP.496]",
+          "source": "Invest Like the Best with Patrick O'Shaughnessy · 英语",
+          "category": "播客资料补录",
+          "durationSeconds": 3449,
+          "duration": "57:29",
+          "originalPublishedDate": "2026-10-20",
+          "originalPublishedAt": "2026-10-20T08:00:00+00:00",
+          "dateBasis": "节目 RSS 发布时间，按北京时间归档；2026-11-07 整理",
+          "audio": "https://traffic.megaphone.fm/CLS1049065818.mp3",
+          "directAudio": true,
+          "url": "https://colossus.com/episode/becoming-a-category-winner/",
+          "linkLabel": "原节目 ↗",
+          "why": "Vanta 创始人 Christina Cacioppo 谈软件公司与人工智能。 按首次发布日期归档，2026年11月7日整理。"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "6a83215c8156bf336219cd89",
+          "type": "podcast",
+          "title": "热爱不怕路子野，为了追星画漫画。因创作而闪耀的人们",
+          "source": "理想缓存",
+          "creator": "理想缓存",
+          "category": "漫画与创作者",
+          "selection": "known",
+          "description": "从动画公司转向漫画创作，听创作者讲投稿、编辑合作和为热爱谋生的实际准备。",
+          "why": "从动画公司转向漫画创作，听创作者讲投稿、编辑合作和为热爱谋生的实际准备。",
+          "duration": "86:33",
+          "durationSeconds": 5193,
+          "originalPublishedAt": "2026-08-18T02:00:00.000Z",
+          "originalPublishedDate": "2026-08-18",
+          "recommendedDate": "2026-10-20",
+          "compiledAt": "2026-10-26",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6a83215c8156bf336219cd89",
+          "audio": "https://media.xyzcdn.net/68a6b8417f0b066cfce5b24a/lveVrVgTGB37SuNJVEPxpuo-dZKd.m4a",
+          "directAudio": true,
+          "evaluationBasis": "Publisher description and metadata; not full-episode listening review"
+        }
+      ],
+      "compiledAt": "2026-10-26",
+      "dateNote": "OCT 20"
+    }
+  }
+}

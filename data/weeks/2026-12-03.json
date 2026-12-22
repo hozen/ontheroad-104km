@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-12-03",
+    "preparedAt": "2026-11-30"
+  },
+  "week": {
+    "label": "104km radio"
+  },
+  "days": {
+    "2026-12-03": {
+      "editionType": "discovery-radio",
+      "theme": "语言能抵达多远",
+      "primaryTheme": "把最难开口的话讲给 AI 听，会得到什么样的回应？",
+      "discoveryTheme": "如果你能看见自己的一生，还会照原样走一遍吗？",
+      "primary": [
+        {
+          "id": "6b094fd57ca7884a50f38f7b",
+          "title": "我们开始和 AI 谈论爱",
+          "source": "故事FM",
+          "durationSeconds": 4518,
+          "originalPublishedAt": "2026-11-27T10:01:09.486Z",
+          "audio": "https://media.xyzcdn.net/5e280fad418a84a0461fb38b/luRWghRsACEWjVzRH2xtLh8fdZiy.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6b094fd57ca7884a50f38f7b",
+          "type": "podcast",
+          "category": "人与技术",
+          "duration": "75:18",
+          "originalPublishedDate": "2026-11-27",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-12-03",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "故事FM 与腾讯研究院在深圳办了一场开放麦，四位讲述者讲他们和 AI 之间的私事：有人用聊天记录做出数字版的父亲，有人在 AI 那里练习说出口。一场现场讲述，听的是把最私密的话交给机器之后，人和人的关系出现了什么新问题。",
+          "selection": "known"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "6af07e5c5b7c4709bfe2f502",
+          "title": "《降临》十周年: 兑现命运, 回忆未来, 重读你一生的故事",
+          "source": "隐藏菜单 Off Menu",
+          "durationSeconds": 7011,
+          "originalPublishedAt": "2026-11-11T03:11:00.000Z",
+          "audio": "https://media.xyzcdn.net/68765271b7c1cbb4c41f62ca/lvMp59m-4ocSLgqVZvJf6NHU18PI.m4a",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6af07e5c5b7c4709bfe2f502",
+          "type": "podcast",
+          "category": "电影与语言",
+          "duration": "116:51",
+          "originalPublishedDate": "2026-11-11",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-12-03",
+          "directAudio": true,
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "《降临》上映十周年，三个人重读特德·姜的《你一生的故事》：一部“几乎不可能拍的小说”怎么改成电影、电影删掉的变分原理有什么隐喻、七肢桶为什么一直说“信息不可交换”，以及人类为什么需要“时间”这个概念。",
+          "selection": "known"
+        }
+      ]
+    }
+  }
+}

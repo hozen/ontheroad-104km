@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-02",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-02": {
+      "editionType": "discovery-radio",
+      "theme": "收藏回听",
+      "primaryTheme": "人物与企业",
+      "primary": [
+        {
+          "id": "collection-TxqGUBTdWoU",
+          "type": "video",
+          "title": "Steve Jobs and Buddhism: The Journey Back to Buddhism",
+          "source": "YouTube · Buddha’s Secret",
+          "url": "https://www.youtube.com/watch?v=TxqGUBTdWoU",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/TxqGUBTdWoU?autoplay=0",
+          "duration": "未核实",
+          "category": "Steve Jobs",
+          "selection": "known",
+          "recommendedDate": "2026-11-02",
+          "why": "",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排"
+        },
+        {
+          "id": "collection-ShD3mY5P7KM",
+          "type": "video",
+          "title": "【李录最新对话】2026年比亚迪《有请》访谈 ：洞见价值，穿越周期，李录与比亚迪的23年",
+          "source": "YouTube · 核桃的学习圈",
+          "url": "https://www.youtube.com/watch?v=ShD3mY5P7KM",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/ShD3mY5P7KM?autoplay=0",
+          "duration": "未核实",
+          "category": "比亚迪访谈",
+          "selection": "known",
+          "recommendedDate": "2026-11-02",
+          "why": "",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-10-28"
+    }
+  }
+}

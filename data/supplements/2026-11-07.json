@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-07",
+    "preparedAt": "2026-11-06"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-07": {
+      "editionType": "discovery-radio",
+      "theme": "熟悉的事，换一种解释",
+      "primaryTheme": "服务的价值与历史的复杂性",
+      "discoveryTheme": "把生活变成表达，再观察自己的时间感",
+      "primary": [
+        {
+          "id": "6aa6b1219d326477816878de",
+          "type": "podcast",
+          "title": "商业小样49 | 为什么律师按小时收费？",
+          "source": "商业就是这样",
+          "creator": "肖文杰、约小亚",
+          "format": "真人主持讨论",
+          "category": "服务定价与经营",
+          "durationSeconds": 680,
+          "duration": "11:20",
+          "originalPublishedAt": "2026-09-13T23:00:00.000Z",
+          "originalPublishedDate": "2026-09-14",
+          "recommendedDate": "2026-11-07",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6aa6b1219d326477816878de",
+          "audio": "https://media.xyzcdn.net/6022a180ef5fdaddc30bb101/lknecBBv23enxgTq58tjEO9YxcB5.m4a",
+          "directAudio": true,
+          "why": "客户买的是工时、结果，还是有人承担不确定性？从专业服务收费换个角度看价值。",
+          "summaryBasis": "原节目介绍和署名，不是完整收听结论",
+          "publicationTimezone": "Asia/Shanghai",
+          "loginRequired": false,
+          "description": "主播讨论，并非律师访谈。"
+        },
+        {
+          "id": "69c921b0e2c8be3155cf21ff",
+          "type": "podcast",
+          "title": "宁波争贡事件：日本使团在明朝火并，成为嘉靖倭患的重要发端",
+          "source": "陈说历史",
+          "creator": "长河飞烟",
+          "format": "真人历史讲述",
+          "category": "明代历史与海贸",
+          "durationSeconds": 1906,
+          "duration": "31:46",
+          "originalPublishedAt": "2026-03-30T10:00:00.000Z",
+          "originalPublishedDate": "2026-03-30",
+          "recommendedDate": "2026-11-07",
+          "url": "https://www.xiaoyuzhoufm.com/episode/69c921b0e2c8be3155cf21ff",
+          "audio": "https://media.xyzcdn.net/5e77365e418a84a046b3f2cd/lu1oxKF1VunhEOr9-sxvNVJTFkFQ.m4a",
+          "directAudio": true,
+          "why": "一次港口冲突为何牵动更大的沿海危机？从宁波争贡走进明代海贸与海防。",
+          "summaryBasis": "原节目介绍和署名，不是完整收听结论",
+          "publicationTimezone": "Asia/Shanghai",
+          "loginRequired": false,
+          "description": "包含历史冲突及暴力事件叙述；历史因果仍有多种解释。"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "6a3f3e9affcf45052c23eeea",
+          "type": "podcast",
+          "title": "对话卞灼： 用影像弥补未曾说出口的那些话",
+          "source": "STArt客厅",
+          "creator": "卞灼（嘉宾）／STArt客厅",
+          "format": "导演本人访谈",
+          "category": "电影创作",
+          "durationSeconds": 2378,
+          "duration": "39:38",
+          "originalPublishedAt": "2026-06-27T02:10:06.000Z",
+          "originalPublishedDate": "2026-06-27",
+          "recommendedDate": "2026-11-07",
+          "url": "https://www.xiaoyuzhoufm.com/episode/6a3f3e9affcf45052c23eeea",
+          "audio": "https://media.xyzcdn.net/664b978882b428eafde7db16/lpZgvh5iJ84g7mcTtiUkzBmR1K2l.mp3",
+          "directAudio": true,
+          "why": "一本日记怎样变成电影？听导演把生活细节转成影像，也谈拍摄中的困难。",
+          "summaryBasis": "原节目介绍和署名，不是完整收听结论",
+          "entryPoints": [
+            {
+              "time": "02:09",
+              "seconds": 129,
+              "label": "日记与故事起点"
+            },
+            {
+              "time": "08:12",
+              "seconds": 492,
+              "label": "家人作为创作素材"
+            },
+            {
+              "time": "25:33",
+              "seconds": 1533,
+              "label": "拍摄过程的困难"
+            }
+          ],
+          "publicationTimezone": "Asia/Shanghai",
+          "loginRequired": false,
+          "description": "导演本人访谈，涉及电影情节，可能剧透。"
+        },
+        {
+          "id": "678a209afd38652366bcdb22",
+          "type": "podcast",
+          "title": "505：时间的矛盾",
+          "source": "原来是这样？！",
+          "creator": "旭岽",
+          "format": "真人科普讲述",
+          "category": "时间感知与日常科学",
+          "durationSeconds": 2473,
+          "duration": "41:13",
+          "originalPublishedAt": "2025-01-17T09:54:34.089Z",
+          "originalPublishedDate": "2025-01-17",
+          "recommendedDate": "2026-11-07",
+          "url": "https://www.xiaoyuzhoufm.com/episode/678a209afd38652366bcdb22",
+          "audio": "https://media.xyzcdn.net/65c3b0d335dd8780eda1423d/lozpDdf6pq-jcwB4YS9R8N_VuWux.m4a",
+          "directAudio": true,
+          "why": "快乐旅行为何当下飞快、回忆却漫长？从日常经验观察时间感知的两种尺度。",
+          "summaryBasis": "原节目介绍和署名，不是完整收听结论",
+          "publicationTimezone": "Asia/Shanghai",
+          "loginRequired": false,
+          "description": "科普讲述，未对全片科学论点逐项核查。"
+        }
+      ],
+      "compiledAt": "2026-11-06",
+      "provenanceNote": "11月7日编辑精选；原有收藏回听保留。"
+    }
+  }
+}

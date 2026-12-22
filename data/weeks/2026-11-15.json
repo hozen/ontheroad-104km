@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-15",
+    "preparedAt": "2026-11-07"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-15": {
+      "editionType": "discovery-radio",
+      "theme": "理解世界的不同方法",
+      "primaryTheme": "模拟与观测如何一起修正我们对宇宙的理解？",
+      "discoveryTheme": "修一幅画之前，为什么要先做保护？",
+      "primary": [
+        {
+          "id": "6985200b88663289fe78ef80",
+          "type": "podcast",
+          "title": "12.宇宙作为“叙事方式”：问天体物理学者十个问题",
+          "source": "隐形墨水",
+          "category": "天体物理",
+          "durationSeconds": 6657,
+          "duration": "110:57",
+          "originalPublishedAt": "2026-02-05T23:26:21.892Z",
+          "originalPublishedDate": "2026-02-06",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-15",
+          "audio": "https://media.xyzcdn.net/667d8cef0d9de9adeafd3477/lki_PZwd83Yd4RhsMIs_yo5worJW.m4a",
+          "directAudio": true,
+          "url": "https://www.xiaoyuzhoufm.com/episode/6985200b88663289fe78ef80",
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "天体物理研究者从光谱、模拟和数据清洗解释研究是怎样进行的。"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "69f375beea7948e0904b174e",
+          "type": "podcast",
+          "title": "Ep13:对谈Holly-我在墨尔本修文物",
+          "source": "她如是说ThusSheSpoke",
+          "category": "文物保护",
+          "durationSeconds": 2678,
+          "duration": "44:38",
+          "originalPublishedAt": "2026-04-30T15:35:38.989Z",
+          "originalPublishedDate": "2026-04-30",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-11-15",
+          "audio": "https://media.xyzcdn.net/69200540b07f7a61deaf9cde/lmDmzEAQz0yEDN24K2Fe7TMX1NTQ.m4a",
+          "directAudio": true,
+          "url": "https://www.xiaoyuzhoufm.com/episode/69f375beea7948e0904b174e",
+          "linkLabel": "在小宇宙收听 ↗",
+          "why": "修复师 Holly 从油画修复步骤谈到预防性保护和博物馆工作经历。"
+        }
+      ]
+    }
+  }
+}

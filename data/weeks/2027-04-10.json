@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-04-10",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-04-10": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 04月10日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1SB4y1w7rR",
+          "type": "video",
+          "title": "2021.4.10巴菲特传人李录对话“华尔街宗师”：在中国如何做价值投资【第十三届哥伦比亚大学中国商业论坛】",
+          "source": "B站 · 基金经理说",
+          "url": "https://www.bilibili.com/video/BV1SB4y1w7rR/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1SB4y1w7rR&page=1&autoplay=0&danmaku=0",
+          "duration": "1:24:50",
+          "durationSeconds": 5090,
+          "category": "收藏回听 · 原论坛对谈日",
+          "selection": "known",
+          "originalPublishedDate": "2021-04-10",
+          "versionPublishedDate": "2021-04-10",
+          "recommendedDate": "2027-04-10",
+          "why": "同一场节目在收藏里有 3 个上传版本，这里只排最完整的一份（1:24:50）；其余版本折叠在卡片下方，随时可以换。",
+          "description": "哥伦比亚大学中国商业论坛对话，讨论中国价值投资。 回听依据：原论坛对谈日 2021-04-10；当前播放版本上线 2021-04-10。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://www.bilibili.com/video/BV1SB4y1w7rR/"
+            }
+          ],
+          "playlist": [
+            {
+              "page": 1,
+              "title": "【英文版】李录对话“华尔街宗师”：在中国如何做价值投资",
+              "duration": "1:24:50",
+              "durationSeconds": 5090,
+              "url": "https://www.bilibili.com/video/BV1SB4y1w7rR/?p=1",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1SB4y1w7rR&page=1&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 2,
+              "title": "【中文版】李录对话“华尔街宗师”：在中国如何做价值投资",
+              "duration": "1:27:13",
+              "durationSeconds": 5233,
+              "url": "https://www.bilibili.com/video/BV1SB4y1w7rR/?p=2",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1SB4y1w7rR&page=2&autoplay=0&danmaku=0"
+            }
+          ],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "原论坛对谈日",
+          "introduction": "哥伦比亚大学中国商业论坛对话，讨论中国价值投资。",
+          "themes": [
+            "investing",
+            "china"
+          ],
+          "scheduleBasisDate": "2021-04-10",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "原论坛对谈日",
+            "basisDate": "2021-04-10",
+            "sourceUrl": "https://www.bilibili.com/video/BV1SB4y1w7rR/",
+            "versionPublishedDate": "2021-04-10",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SB4y1w7rR",
+            "originalDateVerified": true
+          },
+          "alternateVersions": [
+            {
+              "id": "collection--gfRCGZ0zf4",
+              "title": "Li Lu: How I Got Started In Value Investing? | CBS 2021【C:L.L Ep.1】",
+              "source": "YouTube · YAPSS Archive",
+              "duration": "原站显示为准（未核实）",
+              "url": "https://www.youtube.com/watch?v=-gfRCGZ0zf4",
+              "embedUrl": "https://www.youtube.com/embed/-gfRCGZ0zf4?autoplay=0",
+              "uploadedOn": "2022-09-19",
+              "parts": ""
+            },
+            {
+              "id": "collection-YaCRr0DIfuE",
+              "title": "Li Lu on Investing in China: Unique Challenges & Opportunities. | CBS 2021【C:L.L Ep.10】",
+              "source": "YouTube · YAPSS Archive",
+              "duration": "原站显示为准（未核实）",
+              "url": "https://www.youtube.com/watch?v=YaCRr0DIfuE",
+              "embedUrl": "https://www.youtube.com/embed/YaCRr0DIfuE?autoplay=0",
+              "uploadedOn": "2022-09-19",
+              "parts": ""
+            }
+          ]
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

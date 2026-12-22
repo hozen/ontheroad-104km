@@ -1,0 +1,229 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-09-23",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-09-23": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 09月23日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1cb421n7mP",
+          "type": "video",
+          "title": "Y Combinator《如何创办一家初创公司|How to Start a Startup》中英字幕",
+          "source": "B站 · GPT中英字幕课程资源",
+          "url": "https://www.bilibili.com/video/BV1cb421n7mP/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cb421n7mP&page=1&autoplay=0&danmaku=0",
+          "duration": "43:53",
+          "durationSeconds": 2633,
+          "category": "收藏回听 · 原活动公开日",
+          "selection": "known",
+          "originalPublishedDate": "2014-09-23",
+          "versionPublishedDate": "2024-06-29",
+          "recommendedDate": "2027-09-23",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "YC 创业课程合集，涉及产品、团队、增长、融资与管理等问题。 回听依据：原活动公开日 2014-09-23；当前播放版本上线 2024-06-29。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "活动日期出处 ↗",
+              "url": "https://startupclass.samaltman.com/"
+            },
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://startupclass.samaltman.com/"
+            }
+          ],
+          "playlist": [
+            {
+              "page": 1,
+              "title": "[01]Lecture 1 - How to Start a Startup (Sam Altman, Dustin Moskovitz).zh_en",
+              "duration": "43:53",
+              "durationSeconds": 2633,
+              "url": "https://www.bilibili.com/video/BV1cb421n7mP/?p=1",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cb421n7mP&page=1&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 2,
+              "title": "[02]Lecture 2 - Team and Execution (Sam Altman).zh_en",
+              "duration": "46:19",
+              "durationSeconds": 2779,
+              "url": "https://www.bilibili.com/video/BV1cb421n7mP/?p=2",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cb421n7mP&page=2&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 3,
+              "title": "[03]Lecture 3 - Before the Startup (Paul Graham).zh_en",
+              "duration": "48:08",
+              "durationSeconds": 2888,
+              "url": "https://www.bilibili.com/video/BV1cb421n7mP/?p=3",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cb421n7mP&page=3&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 4,
+              "title": "[04]Lecture 4 - Building Product, Talking to Users, and Growing (Adora Cheung).z",
+              "duration": "52:22",
+              "durationSeconds": 3142,
+              "url": "https://www.bilibili.com/video/BV1cb421n7mP/?p=4",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cb421n7mP&page=4&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 5,
+              "title": "[05]Lecture 5 - Competition is for Losers (Peter Thiel).zh_en",
+              "duration": "50:17",
+              "durationSeconds": 3017,
+              "url": "https://www.bilibili.com/video/BV1cb421n7mP/?p=5",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cb421n7mP&page=5&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 6,
+              "title": "[06]Lecture 6 - Growth (Alex Schultz).zh_en",
+              "duration": "47:28",
+              "durationSeconds": 2848,
+              "url": "https://www.bilibili.com/video/BV1cb421n7mP/?p=6",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cb421n7mP&page=6&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 7,
+              "title": "[07]Lecture 7 - How to Build Products Users Love (Kevin Hale).zh_en",
+              "duration": "48:02",
+              "durationSeconds": 2882,
+              "url": "https://www.bilibili.com/video/BV1cb421n7mP/?p=7",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cb421n7mP&page=7&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 8,
+              "title": "[08]Lecture 8 - How to Get Started, Doing Things that Dont Scale, Press.zh_en",
+              "duration": "52:14",
+              "durationSeconds": 3134,
+              "url": "https://www.bilibili.com/video/BV1cb421n7mP/?p=8",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cb421n7mP&page=8&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 9,
+              "title": "[09]Lecture 9 - How to Raise Money (Marc Andreessen, Ron Conway, Parker Conrad).",
+              "duration": "50:11",
+              "durationSeconds": 3011,
+              "url": "https://www.bilibili.com/video/BV1cb421n7mP/?p=9",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cb421n7mP&page=9&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 10,
+              "title": "[10]Lecture 10 - Culture (Brian Chesky, Alfred Lin).zh_en",
+              "duration": "50:26",
+              "durationSeconds": 3026,
+              "url": "https://www.bilibili.com/video/BV1cb421n7mP/?p=10",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cb421n7mP&page=10&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 11,
+              "title": "[11]Lecture 11 - Hiring and Culture, Part 2 (Patrick and John Collison, Ben Silb",
+              "duration": "50:37",
+              "durationSeconds": 3037,
+              "url": "https://www.bilibili.com/video/BV1cb421n7mP/?p=11",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cb421n7mP&page=11&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 12,
+              "title": "[12]Lecture 12 - Building for the Enterprise (Aaron Levie).zh_en",
+              "duration": "46:20",
+              "durationSeconds": 2780,
+              "url": "https://www.bilibili.com/video/BV1cb421n7mP/?p=12",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cb421n7mP&page=12&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 13,
+              "title": "[13]Lecture 13 - How to be a Great Founder (Reid Hoffman).zh_en",
+              "duration": "49:47",
+              "durationSeconds": 2987,
+              "url": "https://www.bilibili.com/video/BV1cb421n7mP/?p=13",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cb421n7mP&page=13&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 14,
+              "title": "[14]Lecture 14 - How to Operate (Keith Rabois).zh_en",
+              "duration": "46:39",
+              "durationSeconds": 2799,
+              "url": "https://www.bilibili.com/video/BV1cb421n7mP/?p=14",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cb421n7mP&page=14&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 15,
+              "title": "[15]Lecture 15 - How to Manage (Ben Horowitz).zh_en",
+              "duration": "49:43",
+              "durationSeconds": 2983,
+              "url": "https://www.bilibili.com/video/BV1cb421n7mP/?p=15",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cb421n7mP&page=15&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 16,
+              "title": "[16]Lecture 16 - How to Run a User Interview (Emmett Shear).zh_en",
+              "duration": "46:28",
+              "durationSeconds": 2788,
+              "url": "https://www.bilibili.com/video/BV1cb421n7mP/?p=16",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cb421n7mP&page=16&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 17,
+              "title": "[17]Lecture 17 - How to Design Hardware Products (Hosain Rahman).zh_en",
+              "duration": "47:16",
+              "durationSeconds": 2836,
+              "url": "https://www.bilibili.com/video/BV1cb421n7mP/?p=17",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cb421n7mP&page=17&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 18,
+              "title": "[18]Lecture 18 - Legal and Accounting Basics for Startups (Kirsty Nathoo, Caroly",
+              "duration": "48:19",
+              "durationSeconds": 2899,
+              "url": "https://www.bilibili.com/video/BV1cb421n7mP/?p=18",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cb421n7mP&page=18&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 19,
+              "title": "[19]Lecture 19 - Sales and Marketing; How to Talk to Investors (Tyler Bosmeny; Y",
+              "duration": "48:51",
+              "durationSeconds": 2931,
+              "url": "https://www.bilibili.com/video/BV1cb421n7mP/?p=19",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cb421n7mP&page=19&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 20,
+              "title": "[20]Lecture 20 - Later-stage Advice (Sam Altman).zh_en",
+              "duration": "48:30",
+              "durationSeconds": 2910,
+              "url": "https://www.bilibili.com/video/BV1cb421n7mP/?p=20",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cb421n7mP&page=20&autoplay=0&danmaku=0"
+            }
+          ],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "原活动公开日",
+          "introduction": "YC 创业课程合集，涉及产品、团队、增长、融资与管理等问题。",
+          "themes": [
+            "business"
+          ],
+          "scheduleBasisDate": "2014-09-23",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "原活动公开日",
+            "basisDate": "2014-09-23",
+            "sourceUrl": "https://startupclass.samaltman.com/",
+            "versionPublishedDate": "2024-06-29",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cb421n7mP",
+            "originalDateVerified": true
+          }
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

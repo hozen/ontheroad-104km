@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-01-22",
+    "preparedAt": "2026-11-08"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-01-22": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 01月22日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "32232718-d883-11ef-a0a0-c3e7752074f0",
+          "type": "podcast",
+          "title": "496- FROM THE VAULT: What Happened to Horsehead Holding?",
+          "source": "InvestED Podcast · 英语",
+          "category": "历史节目回听",
+          "durationSeconds": 2710,
+          "duration": "45:10",
+          "originalPublishedDate": "2025-01-22",
+          "originalPublishedAt": "2025-01-22T06:11:23+00:00",
+          "dateBasis": "节目 RSS 发布时间（北京时间）同月同日回听",
+          "audio": "https://traffic.megaphone.fm/INVESTED9417130803.mp3?updated=1737526791",
+          "directAudio": true,
+          "url": "https://podcasts.apple.com/us/podcast/from-the-vault-what-happened-to-horsehead-holding/id1008452319?i=1000684953299&uo=4",
+          "linkLabel": "原节目 ↗",
+          "why": "Phil 和 Danielle Town 回顾 Horsehead Holding 案例。",
+          "recommendedDate": "2027-01-22",
+          "movedFromDate": "2025-01-22",
+          "scheduleBasisDate": "2025-01-22",
+          "description": "原节目发布于 2025-01-22T06:11:23+00:00；从原日历 2025-01-22 迁入 2027-01-22 对应月日回听，原始音源及历史档案保留。"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

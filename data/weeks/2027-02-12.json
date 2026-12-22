@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-02-12",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-02-12": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 02月12日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1784y1V7v3",
+          "type": "video",
+          "title": "【高手对话】红周刊对话巴菲特合伙人查理芒格&李录",
+          "source": "B站 · 基金经理说",
+          "url": "https://www.bilibili.com/video/BV1784y1V7v3/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1784y1V7v3&page=1&autoplay=0&danmaku=0",
+          "duration": "1:05:28",
+          "durationSeconds": 3928,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2023-02-12",
+          "recommendedDate": "2027-02-12",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "《红周刊》对话查理·芒格与李录。 回听依据：当前播放版本真实上线日 2023-02-12；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1784y1V7v3"
+            }
+          ],
+          "playlist": [
+            {
+              "page": 1,
+              "title": "红周刊对话巴菲特合伙人查理芒格&李录",
+              "duration": "1:05:28",
+              "durationSeconds": 3928,
+              "url": "https://www.bilibili.com/video/BV1784y1V7v3/?p=1",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1784y1V7v3&page=1&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 2,
+              "title": "创作不易 感谢支持",
+              "duration": "0:05",
+              "durationSeconds": 5,
+              "url": "https://www.bilibili.com/video/BV1784y1V7v3/?p=2",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1784y1V7v3&page=2&autoplay=0&danmaku=0"
+            }
+          ],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "《红周刊》对话查理·芒格与李录。",
+          "themes": [
+            "investing",
+            "life"
+          ],
+          "scheduleBasisDate": "2023-02-12",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2023-02-12",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1784y1V7v3",
+            "versionPublishedDate": "2023-02-12",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1784y1V7v3",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}

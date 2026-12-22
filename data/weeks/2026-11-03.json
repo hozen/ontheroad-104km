@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-11-03",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-11-03": {
+      "editionType": "discovery-radio",
+      "theme": "收藏回听",
+      "primaryTheme": "价值投资",
+      "primary": [
+        {
+          "id": "collection-IbrTswEKpLE",
+          "type": "video",
+          "title": "Why Only 5% Win in Stocks | Li Lu | Investment",
+          "source": "YouTube · The Financial Economics",
+          "url": "https://www.youtube.com/watch?v=IbrTswEKpLE",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/IbrTswEKpLE?autoplay=0",
+          "duration": "未核实",
+          "category": "选股",
+          "selection": "known",
+          "recommendedDate": "2026-11-03",
+          "why": "",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排"
+        },
+        {
+          "id": "collection--gfRCGZ0zf4",
+          "type": "video",
+          "title": "Li Lu: How I Got Started In Value Investing? | CBS 2021【C:L.L Ep.1】",
+          "source": "YouTube · YAPSS Archive",
+          "url": "https://www.youtube.com/watch?v=-gfRCGZ0zf4",
+          "linkLabel": "在YouTube打开原视频 ↗",
+          "embedUrl": "https://www.youtube.com/embed/-gfRCGZ0zf4?autoplay=0",
+          "duration": "未核实",
+          "category": "投资经历",
+          "selection": "known",
+          "recommendedDate": "2026-11-03",
+          "why": "",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "编辑安排"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-10-28"
+    }
+  }
+}

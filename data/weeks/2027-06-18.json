@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-06-18",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-06-18": {
+      "editionType": "discovery-radio",
+      "theme": "收藏回听 · 06月18日",
+      "primaryTheme": "研究站收藏迁入 · 原视频与完整分集",
+      "primary": [
+        {
+          "id": "collection-BV1C64y1X7ma",
+          "type": "video",
+          "title": "李录老师 2019北大演讲《价值投资》，思想盛宴，建议赶快看！",
+          "source": "B站 · 昵称正确使用方法",
+          "url": "https://www.bilibili.com/video/BV1C64y1X7ma/",
+          "linkLabel": "在B站打开完整视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1C64y1X7ma&page=1&autoplay=0&danmaku=0",
+          "duration": "2:22:50",
+          "durationSeconds": 8570,
+          "category": "收藏回听 · 所收藏版本上传同日",
+          "selection": "known",
+          "originalPublishedDate": "2021-06-18",
+          "versionPublishedDate": "2021-06-18",
+          "recommendedDate": "2027-06-18",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "收藏迁入于 2026-10-28。保留原视频版本；没有完成全片收听。 原活动月日尚未确认；按此版本上传月日回听，不代表历史事件发生日。",
+          "links": [],
+          "playlist": [],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "所收藏版本上传同日"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-10-28"
+    }
+  }
+}

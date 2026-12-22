@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2026-10-30",
+    "preparedAt": "2026-10-29"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2026-10-30": {
+      "editionType": "discovery-radio",
+      "theme": "看不见的手艺",
+      "primaryTheme": "不显眼的工艺，怎样成为企业的立足之本？",
+      "discoveryTheme": "创造新声音、修复旧物件，各自需要怎样的判断？",
+      "primary": [
+        {
+          "id": "65b9bf3ecace72dff857d917",
+          "type": "podcast",
+          "title": "Vol.12 从热处理角度看中国制造业水平",
+          "source": "产业链大调研",
+          "creator": "陈琛 / 左孝顺",
+          "category": "制造与经营",
+          "selection": "known",
+          "why": "一家不生产成品的热处理厂，怎样替大客户解决关键难题，并在供应链里获得自己的位置？ 听董事长左孝顺讲客户合作；这是 2024 年的行业观察。",
+          "description": "上海热处理厂董事长左孝顺与陈琛对谈。可从 10:20 的客户问题听起，再留意 22:45 的配套合作与 76:43 的投资反问。2024 年的行业观察，按当时语境回听。",
+          "duration": "1:25:46",
+          "durationSeconds": 5146,
+          "originalPublishedAt": "2024-01-31T03:32:12.835Z",
+          "originalPublishedDate": "2024-01-31",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-10-30",
+          "url": "https://www.xiaoyuzhoufm.com/episode/65b9bf3ecace72dff857d917",
+          "audio": "https://media.xyzcdn.net/llrX4COk6FIZagn5re3wJRjKO_NI.m4a",
+          "directAudio": true,
+          "verified": true,
+          "loginRequired": false
+        },
+        {
+          "id": "65b7126d513a776b57b55cfe",
+          "type": "podcast",
+          "title": "Vol.11 探索德国隐形冠军企业发展之道",
+          "source": "产业链大调研",
+          "creator": "韩舒淋 / 黄昌夏",
+          "category": "企业长期竞争力",
+          "selection": "known",
+          "why": "接着上一集的小工艺，看德国细分领域企业如何处理专注、大客户关系与长期竞争力。 韩舒淋与行业专家黄昌夏对谈；两集经营节目任选其一也可以。",
+          "description": "记者韩舒淋对话有德国制造企业经验的黄昌夏，并非某家企业创始人的自述。26:11 讨论企业特点，54:58 转向与大企业的关系；与热处理一集任选其一也可以。",
+          "duration": "1:36:24",
+          "durationSeconds": 5784,
+          "originalPublishedAt": "2024-01-29T02:50:20.457Z",
+          "originalPublishedDate": "2024-01-29",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-10-30",
+          "url": "https://www.xiaoyuzhoufm.com/episode/65b7126d513a776b57b55cfe",
+          "audio": "https://media.xyzcdn.net/lvYPifRjxZ7ZyxHVtsC8DeGoL3te.m4a",
+          "directAudio": true,
+          "verified": true,
+          "loginRequired": false
+        },
+        {
+          "id": "flightcast:01M4BFEBPEK1CKAKZ2BYPSHPK1",
+          "type": "podcast",
+          "title": "Most Replayed Moment: Why You Need A Prenup And How To Avoid Divorce!",
+          "source": "The Diary Of A CEO with Steven Bartlett · 英语",
+          "category": "播客资料补录",
+          "durationSeconds": 1696,
+          "duration": "28:16",
+          "originalPublishedDate": "2026-10-30",
+          "originalPublishedAt": "2026-10-30T06:00:00+00:00",
+          "dateBasis": "节目 RSS 发布时间，按北京时间归档；2026-11-07 整理",
+          "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M4BFEBPEK1CKAKZ2BYPSHPK1.mp3",
+          "directAudio": true,
+          "url": "https://podcasts.apple.com/us/podcast/most-replayed-moment-why-you-need-a-prenup-and-how/id1291423644?i=1000798841690&uo=4",
+          "linkLabel": "原节目 ↗",
+          "why": "节目节选，讨论婚前协议与婚姻中的财务问题。 按首次发布日期归档，2026年11月7日整理。"
+        }
+      ],
+      "discoveryPrograms": [
+        {
+          "id": "676db83c15a5fd520ee2785d",
+          "type": "podcast",
+          "title": "对话《流浪地球》作曲阿鲲：德彪西的氛围感+瓦格纳的史诗感",
+          "source": "井户端会议",
+          "creator": "梵一如 / 阿鲲",
+          "category": "电影音乐创作",
+          "selection": "known",
+          "why": "从《舌尖上的中国》到《流浪地球》，听作曲者本人聊音乐怎样既有氛围，又能留下记忆点。 梵一如对话阿鲲；节目中的 2024 年跨年演出与赠票宣传已过期。",
+          "description": "梵一如与作曲家阿鲲本人对谈，节目穿插其影视配乐。原节目发布于 2024 年 12 月；其中跨年音乐会与赠票信息均为当时宣传，现已过期。",
+          "duration": "56:26",
+          "durationSeconds": 3386,
+          "originalPublishedAt": "2024-12-27T00:30:00.000Z",
+          "originalPublishedDate": "2024-12-27",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-10-30",
+          "url": "https://www.xiaoyuzhoufm.com/episode/676db83c15a5fd520ee2785d",
+          "audio": "https://media.xyzcdn.net/lmSjEUsOXd-KJ8iWda-TB8vmGzAD.m4a",
+          "directAudio": true,
+          "verified": true,
+          "loginRequired": false
+        },
+        {
+          "id": "672f8856f373fe5d4df813d9",
+          "type": "podcast",
+          "title": "Vol.14 提供顶级服务的人：文物修复师",
+          "source": "月影赏艺",
+          "creator": "月影赏艺 / 游游",
+          "category": "文物保护与手艺",
+          "selection": "discovery",
+          "why": "从打浆糊到修复元青花鱼藻纹碗：当作品属于过去，修复者怎样判断自己该做多少？ 嘉宾游游分享文物保护与修复专业的学习、实践经历。",
+          "description": "嘉宾游游在节目发布时就读文物保护与修复专业，分享学习与实践经历。13:20 谈修复流程，16:45 聊古今方法，35:50 讲元青花碗的故事。",
+          "duration": "45:44",
+          "durationSeconds": 2744,
+          "originalPublishedAt": "2024-11-10T11:00:00.000Z",
+          "originalPublishedDate": "2024-11-10",
+          "publicationTimezone": "Asia/Shanghai",
+          "recommendedDate": "2026-10-30",
+          "url": "https://www.xiaoyuzhoufm.com/episode/672f8856f373fe5d4df813d9",
+          "audio": "https://media.xyzcdn.net/ln4fn2hoBD5a78yHR1k1JOycUavy.m4a",
+          "directAudio": true,
+          "verified": true,
+          "loginRequired": false
+        }
+      ],
+      "compiledAt": "2026-10-29",
+      "provenanceNote": "为 10 月 30 日准备的日常节目。上方两条收藏保留；以下四集按兴趣选听，无须一天听完。"
+    }
+  }
+}

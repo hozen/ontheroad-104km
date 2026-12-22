@@ -1,0 +1,321 @@
+{
+  "schemaVersion": "2.0",
+  "meta": {
+    "timezone": "Asia/Shanghai",
+    "editionDate": "2027-01-18",
+    "preparedAt": "2026-10-28"
+  },
+  "week": {
+    "label": "104KM RADIO"
+  },
+  "days": {
+    "2027-01-18": {
+      "editionType": "discovery-radio",
+      "theme": "收藏与节目回听 · 01月18日",
+      "primaryTheme": "按已核验日期的对应月日回听 · 每条单列日期依据",
+      "primary": [
+        {
+          "id": "collection-BV1YykWBfEP6",
+          "type": "video",
+          "title": "--查理芒格--",
+          "source": "B站 · 卜凡心空",
+          "url": "https://www.bilibili.com/video/BV1YykWBfEP6/",
+          "linkLabel": "在B站打开视频／合集 ↗",
+          "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=1&autoplay=0&danmaku=0",
+          "duration": "21:59",
+          "durationSeconds": 1319,
+          "category": "收藏回听 · 当前播放版本首次上线日（原始节目日期待核实）",
+          "selection": "known",
+          "versionPublishedDate": "2026-01-18",
+          "recommendedDate": "2027-01-18",
+          "why": "从原研究站收藏中回听；以视频实际内容为准，区分现场表达与后来的解释。",
+          "description": "以芒格及投资话题为主题的多集评论合集，分集标题涵盖机会成本、杠杆等。 回听依据：当前播放版本真实上线日 2026-01-18；原始节目最初公开日期尚未核实，不能将该版本上传日视作原演讲日。 日期与来源已于 2026-11-08 核对，未完整收听。",
+          "links": [
+            {
+              "label": "排期日期出处 ↗",
+              "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YykWBfEP6"
+            }
+          ],
+          "playlist": [
+            {
+              "page": 1,
+              "title": "01--把钱投资这三个地方，即使全球崩盘，你也可以毫发无损！",
+              "duration": "21:59",
+              "durationSeconds": 1319,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=1",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=1&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 2,
+              "title": "02--我这辈子坚决不碰的 5 种「伪资产」而99%的中产都在买",
+              "duration": "41:20",
+              "durationSeconds": 2480,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=2",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=2&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 3,
+              "title": "03--一辈子做对两件事，你就赢了。",
+              "duration": "15:34",
+              "durationSeconds": 934,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=3",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=3&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 4,
+              "title": "04--多瞄准少射箭  为什么投资三只股票就足够了？",
+              "duration": "34:39",
+              "durationSeconds": 2079,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=4",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=4&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 5,
+              "title": "05--普通人能稳定赚取的被动收入渠道",
+              "duration": "30:17",
+              "durationSeconds": 1817,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=5",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=5&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 6,
+              "title": "06--为什么90%的富二代都会败光家产？餐桌上的“10条铁律",
+              "duration": "21:53",
+              "durationSeconds": 1313,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=6",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=6&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 7,
+              "title": "07--這才是富人永遠有錢的骯髒秘密！他們從不交稅，還合法地從你口袋裡掏錢。",
+              "duration": "32:34",
+              "durationSeconds": 1954,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=7",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=7&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 8,
+              "title": "08--为什么学校从来不教你赚钱？查理芒格",
+              "duration": "31:04",
+              "durationSeconds": 1864,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=8",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=8&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 9,
+              "title": "09--“死神信号”出现时，请像疯子一样逃跑",
+              "duration": "33:33",
+              "durationSeconds": 2013,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=9",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=9&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 10,
+              "title": "10--揭秘顶级投资者的死等哲学...",
+              "duration": "17:18",
+              "durationSeconds": 1038,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=10",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=10&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 11,
+              "title": "11--血本无归的真相：不是因为你笨，而是你觉得自己太聪明！",
+              "duration": "16:42",
+              "durationSeconds": 1002,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=11",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=11&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 12,
+              "title": "12--避开ETF 陷阱， 关注3 类永不过时的生意",
+              "duration": "30:59",
+              "durationSeconds": 1859,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=12",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=12&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 13,
+              "title": "13--财富分水岭：机会成本才是富人最核心的思维武器！",
+              "duration": "20:16",
+              "durationSeconds": 1216,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=13",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=13&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 14,
+              "title": "14--聪明人破产的唯一方式，就是盲目相信槓桿...",
+              "duration": "14:10",
+              "durationSeconds": 850,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=14",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=14&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 15,
+              "title": "15--看懂市場的時機先後，才是準確投資，教你如何把握市場時機。",
+              "duration": "14:20",
+              "durationSeconds": 860,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=15",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=15&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 16,
+              "title": "17--扔掉这 4 样“垃圾”，你的人生会立刻开始指数级增值。",
+              "duration": "33:21",
+              "durationSeconds": 2001,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=16",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=16&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 17,
+              "title": "18--新股IPO就是屠宰场，为什么很多人还在抢着当待宰的羔羊？",
+              "duration": "19:32",
+              "durationSeconds": 1172,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=17",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=17&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 18,
+              "title": "19--亿万富翁都在遵循，但不会告诉你的7条规则",
+              "duration": "35:02",
+              "durationSeconds": 2102,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=18",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=18&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 19,
+              "title": "20--避开ETF 陷阱， 关注3 类永不过时的生意",
+              "duration": "30:59",
+              "durationSeconds": 1859,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=19",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=19&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 20,
+              "title": "21--机会成本才是富人最核心的思维武器！",
+              "duration": "20:16",
+              "durationSeconds": 1216,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=20",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=20&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 21,
+              "title": "22--「抗易碎」原则，让你富得足以",
+              "duration": "29:58",
+              "durationSeconds": 1798,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=21",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=21&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 22,
+              "title": "23--大炮一响黄金万两？揭开军工复合体的嗜血生意经。",
+              "duration": "25:55",
+              "durationSeconds": 1555,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=22",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=22&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 23,
+              "title": "24--金钱效用的惊人真相：30岁和80岁的100万价值差距，足以改变你的人生选择！",
+              "duration": "18:23",
+              "durationSeconds": 1103,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=23",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=23&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 24,
+              "title": "26--周一市场大洗牌别再傻傻抄底,立刻换这3种资产！拿回你人生的财富主动权！",
+              "duration": "40:59",
+              "durationSeconds": 2459,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=24",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=24&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 25,
+              "title": "27--钱不会让你变坏，只会放大你是谁（你的优缺点）",
+              "duration": "41:15",
+              "durationSeconds": 2475,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=25",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=25&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 26,
+              "title": "28--退休人的7只稳健股，养老不踩雷！——(类型可以参考)",
+              "duration": "36:04",
+              "durationSeconds": 2164,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=26",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=26&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 27,
+              "title": "29--芒格：穷与富的分水岭，就在你人生的这五年",
+              "duration": "36:46",
+              "durationSeconds": 2206,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=27",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=27&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 28,
+              "title": "30--我用70年验证，降息循环这样布局，10万能滚出1000万！查理芒格",
+              "duration": "48:29",
+              "durationSeconds": 2909,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=28",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=28&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 29,
+              "title": "31---查理芒格的智慧：教人赚钱的都发了，信他的都破产了！揭秘商业 IP 收割局",
+              "duration": "22:41",
+              "durationSeconds": 1361,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=29",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=29&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 30,
+              "title": "32---用检查清单避免投资失误",
+              "duration": "14:59",
+              "durationSeconds": 899,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=30",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=30&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 31,
+              "title": "33---残酷的普通人翻身说明书，这7条铁律建议永久保存",
+              "duration": "32:06",
+              "durationSeconds": 1926,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=31",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=31&autoplay=0&danmaku=0"
+            },
+            {
+              "page": 32,
+              "title": "34--查理芒格的智慧：为什么越聪明的人，越会把自己骗得更深？",
+              "duration": "19:50",
+              "durationSeconds": 1190,
+              "url": "https://www.bilibili.com/video/BV1YykWBfEP6/?p=32",
+              "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1YykWBfEP6&page=32&autoplay=0&danmaku=0"
+            }
+          ],
+          "migrationStatus": "可访问元数据，未逐条试听",
+          "dateBasis": "当前播放版本首次上线日（原始节目日期待核实）",
+          "introduction": "以芒格及投资话题为主题的多集评论合集，分集标题涵盖机会成本、杠杆等。",
+          "themes": [
+            "investing"
+          ],
+          "scheduleBasisDate": "2026-01-18",
+          "publicationEvidence": {
+            "verifiedAt": "2026-11-08",
+            "basis": "当前播放版本首次上线日（原始节目日期待核实）",
+            "basisDate": "2026-01-18",
+            "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YykWBfEP6",
+            "versionPublishedDate": "2026-01-18",
+            "versionSourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YykWBfEP6",
+            "originalDateVerified": false
+          },
+          "originalPublishedDateNote": "原始节目日期待核实"
+        }
+      ],
+      "discoveryTheme": "",
+      "discoveryPrograms": [],
+      "collectionPreparedAt": "2026-11-08"
+    }
+  }
+}
