@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-31",
+  "theme": "年末复盘",
+  "items": [
+    {
+      "id": "fireside:fd8060bb-b19d-41eb-832e-318b48ca3444",
+      "type": "podcast",
+      "title": "Vol.239 2025失意大公司·国内篇",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/307",
+      "duration": "40:52",
+      "durationSeconds": 2452,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/307",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/fd8060bb-b19d-41eb-832e-318b48ca3444.mp3",
+      "originalPublishedDate": "2025-12-31"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-22",
+  "theme": "商业航天",
+  "items": [
+    {
+      "id": "fireside:da5508d3-72d8-4539-a4e2-0ac8133f2862",
+      "type": "podcast",
+      "title": "Vol.242 商业航天靠什么赚钱？",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/312",
+      "duration": "39:25",
+      "durationSeconds": 2365,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/312",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/da5508d3-72d8-4539-a4e2-0ac8133f2862.mp3",
+      "originalPublishedDate": "2026-01-22"
+    }
+  ]
+}

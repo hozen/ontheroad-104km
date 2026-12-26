@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-03",
+  "theme": "设计与公共记忆",
+  "items": [
+    {
+      "id": "apple:1000488378418",
+      "type": "podcast",
+      "title": "周令钊：建构了几代中国人公共图像记忆的设计师",
+      "source": "艺术有读",
+      "sourceUrl": "https://podcasts.apple.com/cn/podcast/id1342040716?i=1000488378418",
+      "duration": "1:02:34",
+      "durationSeconds": 3754,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
+      "embedUrl": "https://embed.podcasts.apple.com/cn/episode/1000488378418",
+      "originalPublishedDate": "2023-01-03"
+    },
+    {
+      "id": "collection-BV1p6UAzpEE3",
+      "type": "video",
+      "title": "年展现场抢先看：镌史绘风——上海图书馆藏古籍版画展",
+      "source": "上海图书馆",
+      "sourceUrl": "https://www.bilibili.com/video/BV1p6UAzpEE3/",
+      "duration": "1:11",
+      "durationSeconds": 71,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://www.bilibili.com/video/BV1p6UAzpEE3/",
+      "versionPublishedDate": "2026-12-15",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1p6UAzpEE3&page=1&autoplay=0&danmaku=0",
+      "section": "discovery"
+    }
+  ]
+}

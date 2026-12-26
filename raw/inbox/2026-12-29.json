@@ -28,6 +28,20 @@
       "rightsEvidence": "https://feeds.megaphone.fm/investedpodcast",
       "audio": "https://traffic.megaphone.fm/PPY5680817671.mp3",
       "section": "discovery"
+    },
+    {
+      "id": "fireside:200ea21b-19f4-4285-8e0e-0a31d6f7b949",
+      "type": "podcast",
+      "title": "商业小样31 | 海南封关，到底能带来什么好处？",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/306",
+      "duration": "15:55",
+      "durationSeconds": 955,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/306",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/200ea21b-19f4-4285-8e0e-0a31d6f7b949.mp3",
+      "originalPublishedDate": "2025-12-29",
+      "section": "discovery"
     }
   ]
 }

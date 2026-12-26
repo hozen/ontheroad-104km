@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-18",
+  "theme": "AI 硬件与交互",
+  "items": [
+    {
+      "id": "fireside:dccc7512-d34f-4b9f-83a4-a26b695f77f1",
+      "type": "podcast",
+      "title": "Vol.144 百年迪士尼，需要新魔法",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/154",
+      "duration": "32:05",
+      "durationSeconds": 1925,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/154",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/dccc7512-d34f-4b9f-83a4-a26b695f77f1.mp3",
+      "originalPublishedDate": "2024-01-18"
+    },
+    {
+      "id": "apple:1000642033774",
+      "type": "podcast",
+      "title": "E137｜逐帧分析AI Pin，AI硬件挑战苹果的风口来了",
+      "source": "硅谷101",
+      "sourceUrl": "https://podcasts.apple.com/cn/podcast/id1498541229?i=1000642033774",
+      "duration": "1:37:48",
+      "durationSeconds": 5868,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
+      "embedUrl": "https://embed.podcasts.apple.com/cn/episode/1000642033774",
+      "originalPublishedDate": "2024-01-18",
+      "section": "discovery"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-04",
+  "theme": "新年的期待",
+  "items": [
+    {
+      "id": "fireside:1c0a8307-4161-4e3c-8896-9908d5c930de",
+      "type": "podcast",
+      "title": "Vol.142 串台《晚点聊》：安利2023，挖坑2024",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/152",
+      "duration": "1:05:17",
+      "durationSeconds": 3917,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/152",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/1c0a8307-4161-4e3c-8896-9908d5c930de.mp3",
+      "originalPublishedDate": "2024-01-04"
+    }
+  ]
+}

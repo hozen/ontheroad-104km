@@ -14,6 +14,34 @@
       "rights": "publisher-playback",
       "rightsEvidence": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
       "embedUrl": "https://embed.podcasts.apple.com/cn/episode/1000746513790"
+    },
+    {
+      "id": "fireside:7c9a2a16-e944-4d22-be2a-6fd2c22bc085",
+      "type": "podcast",
+      "title": "Vol.141 2023失意大公司·全球篇",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/151",
+      "duration": "35:06",
+      "durationSeconds": 2106,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/151",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/7c9a2a16-e944-4d22-be2a-6fd2c22bc085.mp3",
+      "originalPublishedDate": "2023-12-28",
+      "section": "discovery"
+    },
+    {
+      "id": "collection-BV1MZU6ziEhi",
+      "type": "video",
+      "title": "大音希声：“六边形战士”朱瞻基",
+      "source": "上海博物馆",
+      "sourceUrl": "https://www.bilibili.com/video/BV1MZU6ziEhi/",
+      "duration": "1:02",
+      "durationSeconds": 62,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://www.bilibili.com/video/BV1MZU6ziEhi/",
+      "versionPublishedDate": "2026-12-22",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1MZU6ziEhi&page=1&autoplay=0&danmaku=0",
+      "section": "discovery"
     }
   ]
 }

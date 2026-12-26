@@ -28,6 +28,34 @@
       "rightsEvidence": "https://feeds.megaphone.fm/investedpodcast",
       "audio": "https://traffic.megaphone.fm/PPY9632567406.mp3",
       "section": "discovery"
+    },
+    {
+      "id": "tag:soundcloud,2010:tracks/372753356",
+      "type": "podcast",
+      "title": "142- Special Edition: A Holiday Message from Phil & Danielle",
+      "source": "InvestED Podcast · 英语",
+      "sourceUrl": "https://traffic.megaphone.fm/PPY4148827129.mp3",
+      "duration": "7:40",
+      "durationSeconds": 460,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://feeds.megaphone.fm/investedpodcast",
+      "audio": "https://traffic.megaphone.fm/PPY4148827129.mp3",
+      "originalPublishedDate": "2017-12-27",
+      "section": "discovery"
+    },
+    {
+      "id": "collection-BV1voSuzfE28",
+      "type": "video",
+      "title": "央视拆解“伪史论”：噱头之下漏洞百出，吸粉带货往往是真实目的",
+      "source": "央视网快看",
+      "sourceUrl": "https://www.bilibili.com/video/BV1voSuzfE28/",
+      "duration": "10:19",
+      "durationSeconds": 619,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://www.bilibili.com/video/BV1voSuzfE28/",
+      "versionPublishedDate": "2026-12-25",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1voSuzfE28&page=1&autoplay=0&danmaku=0",
+      "section": "discovery"
     }
   ]
 }

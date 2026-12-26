@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-08",
+  "theme": "全球商业回望",
+  "items": [
+    {
+      "id": "fireside:4d9fbb82-1031-4d3a-b152-1f0d091b9ee0",
+      "type": "podcast",
+      "title": "Vol.240 2025失意大公司·全球篇",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/308",
+      "duration": "44:57",
+      "durationSeconds": 2697,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/308",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/4d9fbb82-1031-4d3a-b152-1f0d091b9ee0.mp3",
+      "originalPublishedDate": "2026-01-08"
+    }
+  ]
+}

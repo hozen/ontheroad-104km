@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-28",
+  "theme": "如何读书",
+  "items": [
+    {
+      "id": "apple:1000643254595",
+      "type": "podcast",
+      "title": "Vol.003 对话拆书家：怎么读书就够了？",
+      "source": "局部暴语",
+      "sourceUrl": "https://podcasts.apple.com/cn/podcast/id1723796387?i=1000643254595",
+      "duration": "54:53",
+      "durationSeconds": 3293,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
+      "embedUrl": "https://embed.podcasts.apple.com/cn/episode/1000643254595",
+      "originalPublishedDate": "2024-01-28"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-07",
+  "theme": "消费与品牌",
+  "items": [
+    {
+      "id": "apple:1000744063309",
+      "type": "podcast",
+      "title": "与周黑鸭百果园投资人冯卫东聊消费趋势：质价比小确幸，还有 AI 替代不了的品牌逻辑",
+      "source": "品牌消像",
+      "sourceUrl": "https://podcasts.apple.com/cn/podcast/id1723138440?i=1000744063309",
+      "duration": "40:49",
+      "durationSeconds": 2449,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
+      "embedUrl": "https://embed.podcasts.apple.com/cn/episode/1000744063309",
+      "originalPublishedDate": "2026-01-07"
+    }
+  ]
+}

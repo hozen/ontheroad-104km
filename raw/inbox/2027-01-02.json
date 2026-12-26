@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-02",
+  "theme": "胖东来的经营之道",
+  "items": [
+    {
+      "id": "fireside:d34b7416-98cd-4481-98f7-22e77a1840be",
+      "type": "podcast",
+      "title": "Vol.191 2024年度话题公司：胖东来",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/228",
+      "duration": "53:19",
+      "durationSeconds": 3199,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/228",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/d34b7416-98cd-4481-98f7-22e77a1840be.mp3",
+      "originalPublishedDate": "2025-01-02"
+    }
+  ]
+}

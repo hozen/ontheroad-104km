@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-25",
+  "theme": "景德镇的商业史",
+  "items": [
+    {
+      "id": "fireside:0cdc52a7-1c1e-4838-8feb-816fc3bb36ea",
+      "type": "podcast",
+      "title": "Vol.145 网红景德镇，一段商业史",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/155",
+      "duration": "37:52",
+      "durationSeconds": 2272,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/155",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/0cdc52a7-1c1e-4838-8feb-816fc3bb36ea.mp3",
+      "originalPublishedDate": "2024-01-25"
+    }
+  ]
+}

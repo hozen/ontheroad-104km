@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-12",
+  "theme": "大银幕的生意",
+  "items": [
+    {
+      "id": "fireside:f645f09c-7766-4cc0-ac5a-6a0da4b53aa3",
+      "type": "podcast",
+      "title": "Vol.95 IMAX如何把自己变成一门生意？",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/101",
+      "duration": "30:15",
+      "durationSeconds": 1815,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/101",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/f645f09c-7766-4cc0-ac5a-6a0da4b53aa3.mp3",
+      "originalPublishedDate": "2023-01-12"
+    }
+  ]
+}

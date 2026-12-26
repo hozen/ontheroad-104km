@@ -28,6 +28,34 @@
       "rightsEvidence": "https://feeds.megaphone.fm/investedpodcast",
       "audio": "https://traffic.megaphone.fm/PPY5560786740.mp3",
       "section": "discovery"
+    },
+    {
+      "id": "fireside:1a164d38-666c-4981-b3ba-68a29cbaff45",
+      "type": "podcast",
+      "title": "Vol.190 2024失意大公司·全球篇",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/227",
+      "duration": "38:23",
+      "durationSeconds": 2303,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/227",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/1a164d38-666c-4981-b3ba-68a29cbaff45.mp3",
+      "originalPublishedDate": "2024-12-26",
+      "section": "discovery"
+    },
+    {
+      "id": "collection-BV1kPSpzkEer",
+      "type": "video",
+      "title": "毕飞宇×许纪霖×严锋×毛尖：到了爱面前，我们如此平庸 | 《毕飞宇短篇小说集》新书对谈",
+      "source": "上海图书馆",
+      "sourceUrl": "https://www.bilibili.com/video/BV1kPSpzkEer/",
+      "duration": "1:39:03",
+      "durationSeconds": 5943,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://www.bilibili.com/video/BV1kPSpzkEer/",
+      "versionPublishedDate": "2026-12-24",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1kPSpzkEer&page=1&autoplay=0&danmaku=0",
+      "section": "discovery"
     }
   ]
 }
