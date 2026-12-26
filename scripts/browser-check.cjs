@@ -68,6 +68,18 @@ async function main() {
       await page.locator('#radio-english').click();
       await page.locator('#radio-directory').waitFor({ state: 'visible' });
       assert.ok(await page.locator('#radio-directory a[data-radio-external]').count() >= 2);
+      const bbc = page.locator('#bbc-episodes button');
+      await bbc.first().waitFor();
+      assert.equal(await bbc.count(), 2);
+      const beforePlay = page.url();
+      await bbc.first().click();
+      await page.waitForFunction(() => document.querySelector('#bbc-episodes audio').currentTime > 0.2);
+      await bbc.nth(1).click();
+      await page.waitForFunction(() => document.querySelectorAll('#bbc-episodes audio')[1].currentTime > 0.2);
+      assert.ok(await page.locator('#bbc-episodes audio').first().evaluate(el => el.paused));
+      await bbc.nth(1).click();
+      assert.equal(page.url(), beforePlay);
+      assert.equal(page.context().pages().length, 1);
       await page.locator('#radio-english').click();
       const audio = page.locator('.discovery-item audio[controls]').first();
       await audio.waitFor();
@@ -79,6 +91,11 @@ async function main() {
         await page.evaluate(() => window.scrollTo(0, 0));
         await page.screenshot({ path: path.join(process.env.RADIO_SCREENSHOTS, name + '.png') });
       }
+      await page.getByRole('link', { name: /2026-12-17 有内容/ }).click();
+      const embed = page.locator('iframe.podcast-embed').last();
+      await embed.waitFor();
+      assert.equal(await embed.getAttribute('src'), 'https://embed.podcasts.apple.com/cn/episode/1000806755777');
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 2));
       await page.goto(host + base + '?archive=2026-10-15&date=2026-10-15', { waitUntil: 'domcontentloaded' });
       await page.locator('.calendar-pair .archive-month').nth(1).waitFor();
       await page.locator('.discovery-item').first().waitFor();
