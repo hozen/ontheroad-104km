@@ -57,7 +57,7 @@
     current = date; var run = ++version;
     var host = document.getElementById('edition-history');
     if (!host) { host = el('footer','','edition-history'); host.id = 'edition-history'; document.querySelector('.page-wrapper').appendChild(host); }
-    if (!indexPromise) indexPromise = fetch('data/archive-index.json?v=20261105-supplements').then(function (r) { if (!r.ok) throw Error(); return r.json(); });
+    if (!indexPromise) indexPromise = fetch('data/archive-index.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw Error(); return r.json(); });
     indexPromise.then(function (data) {
       if (run !== version) return;
       manifest = data;

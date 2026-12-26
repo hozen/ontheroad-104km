@@ -49,13 +49,14 @@
       headerHTML = '<div class="podcast-header">' + artwork + '</div>';
     }
 
-    // Inline audio player for podcast with direct .m4a URL.
-    // CDNs like media.xyzcdn.net don't return CORS headers, so the inline
-    // <audio> element can't fetch metadata from the page origin. We rewrite
-    // those URLs to the local /audio-proxy endpoint (see server.py) which
-    // proxies the file with Access-Control-Allow-Origin: *.
     var audioHTML = '';
-    if (item.audio) {
+    // Only accept episode players from the supported provider, never an arbitrary iframe.
+    if (/^https:\/\/embed\.podcasts\.apple\.com\/[a-z]{2}\/episode\/\d+$/.test(item.embedUrl)) {
+      audioHTML = '<div class="comp-podcast-audio-wrap">' +
+        '<iframe class="podcast-embed" src="' + item.embedUrl + '" title="Apple 播客播放器" loading="lazy" allow="autoplay"></iframe>' +
+        '</div>';
+      actionBtn = '';
+    } else if (item.audio) {
       var audioSrc = item.audio;
       try {
         var audioUrl = new URL(audioSrc, location.href);
@@ -68,7 +69,6 @@
         '</audio>' +
         '<div class="comp-podcast-audio-hint">▶ 播放 · 拖动进度条</div>' +
         '</div>';
-      // No external link button when audio is embedded inline
       actionBtn = '';
     }
 

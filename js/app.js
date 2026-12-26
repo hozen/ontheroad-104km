@@ -525,15 +525,107 @@
         directory.setAttribute('aria-label', '广播电台');
         directory.innerHTML =
           '<div class="radio-directory-header"><span>广播电台</span><button type="button" class="radio-directory-close" id="radio-directory-close" aria-label="关闭">×</button></div>' +
-          '<div class="radio-directory-status" id="radio-directory-status">当前：中国之声 · 未播放</div>' +
+          '<div class="radio-directory-status" id="radio-directory-status" role="status">BBC 节目回听</div>' +
           '<div class="radio-directory-list">' +
+            '<div id="bbc-episodes" class="radio-directory-list"></div>' +
+            '<div class="radio-directory-status">直播与新闻 · 官方网站</div>' +
             '<div class="radio-directory-row"><div><strong>中国之声 CNR1</strong><span>中国之声</span></div><button type="button" class="radio-directory-cnr-btn" id="radio-directory-cnr">' + (cnrStream ? '播放' : '官方入口 ↗') + '</button></div>' +
-            '<a class="radio-directory-row" data-radio-external="BBC World Service English" href="https://www.bbc.com/audio/play/live/bbc_world_service" target="_blank" rel="noopener noreferrer"><div><strong>BBC World Service English</strong><span>直播 · 官方入口（站外）</span></div><span class="radio-directory-arrow" aria-hidden="true">↗</span></a>' +
-            '<a class="radio-directory-row" data-radio-external="BBC Radio 4" href="https://www.bbc.com/audio/play/live/bbc_radio_fourfm" target="_blank" rel="noopener noreferrer"><div><strong>BBC Radio 4</strong><span>人文谈话 · 官方入口（站外）</span></div><span class="radio-directory-arrow" aria-hidden="true">↗</span></a>' +
+            '<a class="radio-directory-row" data-radio-external="BBC World Service English" href="https://www.bbc.com/audio/play/live/bbc_world_service" target="_blank" rel="noopener noreferrer"><strong>BBC World Service English</strong><span class="radio-directory-arrow">直播 ↗</span></a>' +
+            '<a class="radio-directory-row" data-radio-external="BBC Radio 4" href="https://www.bbc.com/audio/play/live/bbc_radio_fourfm" target="_blank" rel="noopener noreferrer"><strong>BBC Radio 4</strong><span class="radio-directory-arrow">直播 ↗</span></a>' +
             '<a class="radio-directory-row" data-radio-external="NPR News Now" href="https://podcasts.apple.com/us/podcast/npr-news-now/id121493675" target="_blank" rel="noopener noreferrer"><div><strong>NPR News Now</strong><span>5 分钟新闻 · 每小时更新 · 查看最新一期（站外）</span></div><span class="radio-directory-arrow" aria-hidden="true">↗</span></a>' +
-          '</div>' +
-          '<p class="radio-directory-note">BBC 与 NPR 使用官方站外入口；未验证的流不在站内提供播放器。中国大陆可用性与登录要求以官方页面为准。</p>';
+          '</div>';
         document.body.appendChild(directory);
+      }
+      var episodes = document.getElementById('bbc-episodes');
+      var status = document.getElementById('radio-directory-status');
+      var loading = false;
+      function loadBbcEpisodes() {
+        if (loading || episodes.childElementCount) return;
+        loading = true;
+        status.textContent = '正在加载 BBC 节目…';
+        // Use the same publisher media as the archive, without copying URLs into the UI.
+        var date = '2026-12-16';
+        fetch(ARCHIVE_URL_PREFIX + date + '.json').then(function (resp) {
+          if (!resp.ok) throw Error('BBC programmes unavailable');
+          return resp.json();
+        }).then(function (data) {
+          var items = data.days[date].discoveryPrograms.filter(function (item) {
+            return item.id.startsWith('bbc:') && item.audio;
+          });
+          if (!items.length) throw Error('No BBC programmes');
+          items.forEach(function (item) {
+            var row = document.createElement('div');
+            row.className = 'radio-directory-row';
+            row.innerHTML = '<div><strong></strong><span></span></div>' +
+              '<button type="button" class="radio-episode-btn" aria-pressed="false">▶ 播放</button>';
+            row.querySelector('strong').textContent = item.title;
+            row.querySelector('span').textContent = item.source + ' · ' + item.duration;
+            var playButton = row.querySelector('button');
+            playButton.setAttribute('aria-label', '播放 ' + item.title);
+            var audio = document.createElement('audio');
+            audio.preload = 'none';
+            audio.controls = true;
+            audio.hidden = true;
+            audio.setAttribute('aria-label', '收听 ' + item.title);
+            var timeout;
+            function setPlaying(playing) {
+              playButton.setAttribute('aria-pressed', String(playing));
+              playButton.textContent = playing ? '暂停' : '▶ 播放';
+              playButton.setAttribute('aria-label', (playing ? '暂停 ' : '播放 ') + item.title);
+            }
+            function unavailable() {
+              clearTimeout(timeout);
+              setPlaying(false);
+              status.textContent = '音频连接失败，请重试或查看原节目。';
+              fallback.hidden = false;
+            }
+            var fallback = document.createElement('a');
+            fallback.href = item.url;
+            fallback.target = '_blank';
+            fallback.rel = 'noopener noreferrer';
+            fallback.textContent = '查看原节目 ↗';
+            fallback.hidden = true;
+            audio.addEventListener('play', function () {
+              document.querySelectorAll('audio').forEach(function (other) {
+                if (other !== audio) other.pause();
+              });
+              setPlaying(true);
+              status.textContent = '正在连接…';
+              clearTimeout(timeout);
+              timeout = setTimeout(function () {
+                if (audio.paused || audio.currentTime > 0) return;
+                audio.pause();
+                audio.removeAttribute('src');
+                audio.load();
+                unavailable();
+              }, 15000);
+            });
+            audio.addEventListener('playing', function () {
+              clearTimeout(timeout);
+              status.textContent = '正在播放 · ' + item.title;
+              fallback.hidden = true;
+            });
+            audio.addEventListener('pause', function () {
+              clearTimeout(timeout);
+              setPlaying(false);
+              if (!audio.error && fallback.hidden) status.textContent = 'BBC 节目回听';
+            });
+            audio.addEventListener('error', unavailable);
+            playButton.addEventListener('click', function () {
+              if (!audio.paused) { audio.pause(); return; }
+              fallback.hidden = true;
+              audio.hidden = false;
+              if (!audio.src || audio.error) audio.src = item.audio;
+              audio.play().catch(function (error) {
+                if (error.name !== 'AbortError') unavailable();
+              });
+            });
+            episodes.append(row, audio, fallback);
+          });
+          status.textContent = 'BBC 节目回听';
+        }).catch(function () {
+          status.textContent = 'BBC 节目暂时无法加载，请重新打开面板。';
+        }).finally(function () { loading = false; });
       }
       function closeDirectory() {
         directory.hidden = true;
@@ -544,6 +636,7 @@
           event.stopPropagation();
           directory.hidden = !directory.hidden;
           englishBtn.setAttribute('aria-expanded', String(!directory.hidden));
+          if (!directory.hidden) loadBbcEpisodes();
         });
       }
       var closeBtn = document.getElementById('radio-directory-close');
@@ -556,6 +649,7 @@
       directory.querySelectorAll('a[data-radio-external]').forEach(function(link) {
         link.addEventListener('click', function() {
           if (radioWanted) stopRadio(false);
+          episodes.querySelectorAll('audio').forEach(function (audio) { audio.pause(); });
           closeDirectory();
         });
       });
@@ -582,7 +676,7 @@
         firstVisit = referrer.origin !== location.origin || !referrer.pathname.startsWith(location.pathname.replace(/[^/]*$/, ''));
       } catch (_) { firstVisit = true; }
     }
-    if (firstVisit) startRadio();
+    if (firstVisit && cnrStream) startRadio();
   }
 
   // ========================================================
@@ -965,7 +1059,7 @@
     var app = document.getElementById('app');
     app.setAttribute('aria-busy', 'true');
     var source = archive ? ARCHIVE_URL_PREFIX + encodeURIComponent(archive) + '.json?v=20261105-reorder' : 'data/week.json?v=20261105-reorder&t=' + Date.now();
-    return fetch(source).then(function(resp) {
+    return fetch(source, { cache: 'no-cache' }).then(function(resp) {
       if (!resp.ok) throw Error('Edition unavailable');
       return resp.json();
     }).then(function(data) {

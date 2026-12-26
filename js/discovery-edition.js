@@ -59,8 +59,22 @@
     // Preserve the existing station selector and audio behavior.
     var panel = document.getElementById('radio-station-panel');
     if (panel) app.insertBefore(panel, app.firstChild);
-    Array.from(section.querySelectorAll('audio')).forEach(function (audio, i) {
-      audio.setAttribute('aria-label', '收听 ' + day.primary.concat(day.discoveryPrograms).filter(function(item) { return !!item.audio; })[i].title);
+    section.querySelectorAll('.podcast-embed').forEach(function (frame) {
+      frame.title = '收听 ' + frame.closest('article').querySelector('.podcast-title').textContent;
+    });
+    section.querySelectorAll('audio').forEach(function (audio) {
+      var article = audio.closest('article');
+      audio.setAttribute('aria-label', '收听 ' + article.querySelector('.podcast-title, .video-title').textContent);
+      var hint = article.querySelector('.comp-podcast-audio-hint');
+      if (hint) {
+        audio.addEventListener('error', function () {
+          hint.textContent = '音频暂时无法加载，请重试或查看原节目。';
+          hint.setAttribute('role', 'status');
+        });
+        audio.addEventListener('playing', function () {
+          hint.textContent = '▶ 播放 · 拖动进度条';
+        });
+      }
       audio.addEventListener('play', function () {
         document.querySelectorAll('audio').forEach(function (other) { if (other !== audio) other.pause(); });
       });
