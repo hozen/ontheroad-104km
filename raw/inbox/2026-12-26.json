@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-26",
+  "theme": "城市的声音与企业的护城河",
+  "items": [
+    {
+      "id": "xyz:69734440ef1cf272a70e36ba",
+      "type": "podcast",
+      "title": "013 | 2000 年前的城市，听起来什么样？",
+      "source": "听起来不错！",
+      "sourceUrl": "https://www.xiaoyuzhoufm.com/episode/69734440ef1cf272a70e36ba",
+      "durationSeconds": 2272,
+      "duration": "37:52",
+      "originalPublishedDate": "2026-01-23",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
+      "embedUrl": "https://embed.podcasts.apple.com/cn/episode/1000746321940"
+    },
+    {
+      "id": "tag:soundcloud,2010:tracks/211249893",
+      "type": "podcast",
+      "title": "04- Using Moat and Return On Equity",
+      "source": "InvestED Podcast · 英语",
+      "sourceUrl": "https://podcasts.apple.com/us/podcast/invested-the-rule-1-investing-podcast/id1008452319?i=1000347810602",
+      "durationSeconds": 3125,
+      "duration": "52:05",
+      "originalPublishedDate": "2015-06-21",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://feeds.megaphone.fm/investedpodcast",
+      "audio": "https://traffic.megaphone.fm/PPY5560786740.mp3",
+      "section": "discovery"
+    }
+  ]
+}

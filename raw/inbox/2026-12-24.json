@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-24",
+  "theme": "年末复盘与礼物",
+  "items": [
+    {
+      "id": "fireside:b8bad0ec-b1f9-438c-b98b-a224246875d1",
+      "type": "podcast",
+      "title": "Vol.287 2026失意大公司·国内篇",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/392",
+      "durationSeconds": 3341,
+      "duration": "55:41",
+      "originalPublishedDate": "2026-12-24",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/392",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/b8bad0ec-b1f9-438c-b98b-a224246875d1.mp3"
+    },
+    {
+      "id": "apple:1000809230787",
+      "type": "podcast",
+      "title": "What makes a good gift?",
+      "source": "BBC Learning English / 6 Minute English",
+      "sourceUrl": "https://podcasts.apple.com/us/podcast/what-makes-a-good-gift/id262026947?i=1000809230787",
+      "durationSeconds": 400,
+      "duration": "6:40",
+      "originalPublishedDate": "2026-12-24",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
+      "embedUrl": "https://embed.podcasts.apple.com/cn/episode/1000809230787",
+      "section": "discovery"
+    }
+  ]
+}

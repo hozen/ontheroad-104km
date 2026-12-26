@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-12",
+  "theme": "离开与到达",
+  "items": [
+    {
+      "id": "xyz:6773274e996fe41f792edd86",
+      "type": "podcast",
+      "title": "Vol.263 北去来辞：所有的离开与到达，也是希望和向往",
+      "source": "文化有限",
+      "sourceUrl": "https://www.xiaoyuzhoufm.com/episode/6773274e996fe41f792edd86",
+      "durationSeconds": 6168,
+      "duration": "1:42:48",
+      "originalPublishedDate": "2024-12-31",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
+      "embedUrl": "https://embed.podcasts.apple.com/cn/episode/1000682178274"
+    }
+  ]
+}

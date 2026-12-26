@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-28",
+  "theme": "冬日里的休息与恢复",
+  "items": [
+    {
+      "id": "xyz:69745404109824f9e1427903",
+      "type": "podcast",
+      "title": "074｜少时学努力，一生学休息",
+      "source": "除你武器",
+      "sourceUrl": "https://www.xiaoyuzhoufm.com/episode/69745404109824f9e1427903",
+      "durationSeconds": 4995,
+      "duration": "1:23:15",
+      "originalPublishedDate": "2026-01-25",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
+      "embedUrl": "https://embed.podcasts.apple.com/cn/episode/1000746513790"
+    },
+    {
+      "id": "apple:1000808004633",
+      "type": "podcast",
+      "title": "How to enjoy winter",
+      "source": "BBC Learning English / 6 Minute English",
+      "sourceUrl": "https://podcasts.apple.com/us/podcast/how-to-enjoy-winter/id262026947?i=1000808004633",
+      "durationSeconds": 411,
+      "duration": "6:51",
+      "originalPublishedDate": "2026-12-17",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
+      "embedUrl": "https://embed.podcasts.apple.com/cn/episode/1000808004633",
+      "section": "discovery"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-17",
+  "theme": "从越南咖啡到全球消费",
+  "items": [
+    {
+      "id": "xyz:67dc520878103db3bdd9f495",
+      "type": "podcast",
+      "title": "79 广告、战争与资本如何让我们对咖啡上瘾？ ft.半拿铁",
+      "source": "Coffeeplus播客",
+      "sourceUrl": "https://www.xiaoyuzhoufm.com/episode/67dc520878103db3bdd9f495",
+      "durationSeconds": 9892,
+      "duration": "2:44:52",
+      "originalPublishedDate": "2025-03-21",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
+      "embedUrl": "https://embed.podcasts.apple.com/cn/episode/1000700197645"
+    },
+    {
+      "id": "apple:1000806755777",
+      "type": "podcast",
+      "title": "The future of Vietnam’s coffee",
+      "source": "BBC Learning English / 6 Minute English",
+      "sourceUrl": "https://podcasts.apple.com/us/podcast/the-future-of-vietnams-coffee/id262026947?i=1000806755777",
+      "durationSeconds": 400,
+      "duration": "6:40",
+      "originalPublishedDate": "2026-12-10",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
+      "embedUrl": "https://embed.podcasts.apple.com/cn/episode/1000806755777",
+      "section": "discovery"
+    }
+  ]
+}

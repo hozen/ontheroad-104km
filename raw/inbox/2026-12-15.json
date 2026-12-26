@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-15",
+  "theme": "旅途中的陌生人",
+  "items": [
+    {
+      "id": "xyz:61c2ee4e53b1bac3eeb83edd",
+      "type": "podcast",
+      "title": "E585.那些在旅行中被陌生人「解救」的奇遇",
+      "source": "故事FM",
+      "sourceUrl": "https://www.xiaoyuzhoufm.com/episode/61c2ee4e53b1bac3eeb83edd",
+      "durationSeconds": 2310,
+      "duration": "38:30",
+      "originalPublishedDate": "2021-12-22",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
+      "embedUrl": "https://embed.podcasts.apple.com/cn/episode/1000545753449"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-18",
+  "theme": "休息与判断",
+  "items": [
+    {
+      "id": "xyz:6aa3e03a9d3264778167a8d1",
+      "type": "podcast",
+      "title": "EP283 熬最深的夜，补最猛的觉：当代人的“社会时差”困局",
+      "source": "Talk三联",
+      "sourceUrl": "https://www.xiaoyuzhoufm.com/episode/6aa3e03a9d3264778167a8d1",
+      "durationSeconds": 4235,
+      "duration": "1:10:35",
+      "originalPublishedDate": "2026-09-12",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
+      "embedUrl": "https://embed.podcasts.apple.com/cn/episode/1000789152172"
+    },
+    {
+      "id": "apple:1000714725700",
+      "type": "podcast",
+      "title": "Aha! The Power Of A Short Rest",
+      "source": "NPR Short Wave",
+      "sourceUrl": "https://podcasts.apple.com/us/podcast/aha-the-power-of-a-short-rest/id1482575855?i=1000714725700",
+      "durationSeconds": 534,
+      "duration": "8:54",
+      "originalPublishedDate": "2025-06-27",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
+      "embedUrl": "https://embed.podcasts.apple.com/cn/episode/1000714725700",
+      "section": "discovery"
+    },
+    {
+      "id": "tag:soundcloud,2010:tracks/210811907",
+      "type": "podcast",
+      "title": "00- Welcome to Invested: The Rule #1 Podcast",
+      "source": "InvestED Podcast · 英语",
+      "sourceUrl": "https://podcasts.apple.com/us/podcast/invested-the-rule-1-investing-podcast/id1008452319?i=1000345020207",
+      "durationSeconds": 1063,
+      "duration": "17:43",
+      "originalPublishedDate": "2015-06-18",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://feeds.megaphone.fm/investedpodcast",
+      "audio": "https://traffic.megaphone.fm/PPY1926374922.mp3",
+      "section": "discovery"
+    }
+  ]
+}
