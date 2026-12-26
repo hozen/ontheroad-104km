@@ -100,7 +100,8 @@ def normalized_item(raw):
     if kind not in {"podcast", "video"}:
         raise ValueError("Unsupported programme type")
     episode = {k: raw[k] for k in ("title", "source", "duration", "durationSeconds",
-                                   "category", "originalPublishedDate") if k in raw}
+                                   "category", "originalPublishedDate", "versionPublishedDate")
+               if k in raw}
     episode.update(id=identity({**raw, "url": url}), type=kind, url=url,
                    linkLabel="查看官方节目 ↗")
     # Keep the publisher GUID used by the historical InvestED catalogue.
