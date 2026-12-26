@@ -894,6 +894,27 @@ a.radio-directory-row:hover { border-color: var(--accent-road); background: rgba
 .discovery-total,.discovery-origin { color:var(--text-muted); font-size:.8rem; line-height:1.6; }
 .discovery-item { margin:22px 0 28px; }
 .discovery-category { font-size:.8rem; color:var(--accent-road); margin-bottom:8px; }
+.daily-course {
+  margin: 0 0 16px;
+  border: 1px solid var(--border-mid);
+  border-radius: 12px;
+  background: var(--bg-card);
+}
+.daily-course summary {
+  padding: 12px 16px;
+  color: var(--accent-road);
+  cursor: pointer;
+  line-height: 1.6;
+  font-size: .91rem;
+}
+.course-body { padding: 0 16px 14px; font-size: .85rem; line-height: 1.7; }
+.course-body a { display: inline-block; padding: 10px 0; color: var(--accent-road); }
+.daily-course .comp-video-embed-wrap { max-width: 760px; margin: 12px auto; }
+.video-toggle { min-height: 44px; margin-top: 12px; cursor: pointer; }
+.video-toggle + .comp-video-embed-wrap { max-width: 100%; }
+.video-duration { display: block; color: var(--text-secondary); font-size: .8rem; margin-top: 6px; }
+.playback-time { display: block; text-align: center; font-size: .75rem; color: #485956; }
+.anniversary { color: var(--accent-road); font-weight: 600; }
 .discovery-item .comp-podcast-card { margin-bottom:8px; }
 .discovery-item .comp-podcast-card { display:block; }
 .discovery-item .podcast-body,.discovery-item .comp-podcast-audio-wrap { width:100%; min-width:0; }
@@ -915,6 +936,11 @@ a.radio-directory-row:hover { border-color: var(--accent-road); background: rgba
 .discovery-edition .radio-play .radio-label { display:inline; }
 .discovery-edition .podcast-title { overflow-wrap:anywhere; }
 @media(max-width:599px) {
+ .daily-course summary { font-size: .83rem; padding: 12px; }
+ .course-body { padding: 0 10px 10px; }
+ .daily-course .collection-playlist { font-size: 1rem; }
+ .discovery-item .comp-video-card { overflow-wrap:anywhere; }
+ .discovery-item .video-toggle { width: 100%; }
  .discovery-columns { grid-template-columns:1fr; }
  .discovery-edition .brand-name { font-size:1.1rem; }
  .discovery-edition .site-header { display:grid; grid-template-columns:1fr auto; padding:10px 12px; gap:8px; }
