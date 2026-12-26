@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-30",
+  "theme": "语言与验证码",
+  "items": [
+    {
+      "id": "fireside:1368b594-70d7-41f8-82a6-e2786ca9d225",
+      "type": "podcast",
+      "title": "旧番重听：学外语和验证码有什么关系？",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/236",
+      "duration": "25:43",
+      "durationSeconds": 1543,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/236",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/1368b594-70d7-41f8-82a6-e2786ca9d225.mp3",
+      "originalPublishedDate": "2025-01-30"
+    }
+  ]
+}

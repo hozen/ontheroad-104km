@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-26",
+  "theme": "抹茶的流行",
+  "items": [
+    {
+      "id": "fireside:9fa0fc66-b8de-4739-bfbf-2e27bef5853c",
+      "type": "podcast",
+      "title": "商业小样33 | 抹茶饮品为什么爆发？",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/313",
+      "duration": "18:47",
+      "durationSeconds": 1127,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/313",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/9fa0fc66-b8de-4739-bfbf-2e27bef5853c.mp3",
+      "originalPublishedDate": "2026-01-26"
+    }
+  ]
+}
