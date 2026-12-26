@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-08",
+  "theme": "屏幕内外的沟通",
+  "items": [
+    {
+      "id": "fireside:bbaa4e93-f183-460c-92c2-ece7e957b933",
+      "type": "podcast",
+      "title": "特番｜当屏幕不只是电视，新型显示技术已经走到哪里了？",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/387",
+      "durationSeconds": 2995,
+      "duration": "49:55",
+      "originalPublishedDate": "2026-12-04",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/387",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/bbaa4e93-f183-460c-92c2-ece7e957b933.mp3"
+    },
+    {
+      "id": "apple:1000805443723",
+      "type": "podcast",
+      "title": "Is ignoring someone ever OK?",
+      "source": "BBC Learning English / 6 Minute English",
+      "sourceUrl": "https://podcasts.apple.com/us/podcast/is-ignoring-someone-ever-ok/id262026947?i=1000805443723",
+      "durationSeconds": 373,
+      "duration": "6:13",
+      "originalPublishedDate": "2026-12-03",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
+      "embedUrl": "https://embed.podcasts.apple.com/cn/episode/1000805443723",
+      "section": "discovery"
+    }
+  ]
+}

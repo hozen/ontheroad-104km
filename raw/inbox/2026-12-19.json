@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-19",
+  "theme": "从价值观开始理解企业",
+  "items": [
+    {
+      "id": "tag:soundcloud,2010:tracks/210814822",
+      "type": "podcast",
+      "title": "01- Understanding a Business, Investing With Your Values (Part 1)",
+      "source": "InvestED Podcast · 英语",
+      "sourceUrl": "https://podcasts.apple.com/us/podcast/invested-the-rule-1-investing-podcast/id1008452319?i=1000345020209",
+      "durationSeconds": 2562,
+      "duration": "42:42",
+      "originalPublishedDate": "2015-06-18",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://feeds.megaphone.fm/investedpodcast",
+      "audio": "https://traffic.megaphone.fm/PPY7629336840.mp3",
+      "section": "primary"
+    }
+  ]
+}

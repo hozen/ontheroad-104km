@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-23",
+  "theme": "市场节奏与竞争优势",
+  "items": [
+    {
+      "id": "fireside:308c135b-f1f5-4191-b107-81723aac3ebc",
+      "type": "podcast",
+      "title": "商业小样55 | A股为什么有午休？",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/391",
+      "durationSeconds": 726,
+      "duration": "12:06",
+      "originalPublishedDate": "2026-12-21",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/391",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/308c135b-f1f5-4191-b107-81723aac3ebc.mp3"
+    },
+    {
+      "id": "tag:soundcloud,2010:tracks/210816170",
+      "type": "podcast",
+      "title": "03- Finding a Competitive Advantage",
+      "source": "InvestED Podcast · 英语",
+      "sourceUrl": "https://podcasts.apple.com/us/podcast/invested-the-rule-1-investing-podcast/id1008452319?i=1000345020210",
+      "durationSeconds": 2755,
+      "duration": "45:55",
+      "originalPublishedDate": "2015-06-18",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://feeds.megaphone.fm/investedpodcast",
+      "audio": "https://traffic.megaphone.fm/PPY7423170955.mp3",
+      "section": "discovery"
+    }
+  ]
+}

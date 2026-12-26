@@ -10,19 +10,23 @@
       "durationSeconds": 3889,
       "originalPublishedDate": "2026-12-17",
       "section": "primary",
-      "rights": "link-only",
-      "sourceUrl": "https://thatisbiz.fireside.fm/390"
+      "rights": "publisher-playback",
+      "sourceUrl": "https://thatisbiz.fireside.fm/390",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/390",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/f537163b-f7fa-49fa-9cb8-6ea7ddce87a4.mp3"
     },
     {
       "title": "爵士乐到底在听什么？feat. 徐之曈",
       "type": "podcast",
       "source": "Vibration 歪波音室",
-      "duration": "约89分钟",
-      "durationSeconds": null,
+      "duration": "1:29:14",
+      "durationSeconds": 5354,
       "originalPublishedDate": "2026-12-15",
       "section": "discovery",
-      "rights": "link-only",
-      "sourceUrl": "https://wav.pub/e/WPTK_GId5qOAruq7PaCS2"
+      "rights": "publisher-playback",
+      "sourceUrl": "https://wav.pub/e/WPTK_GId5qOAruq7PaCS2",
+      "rightsEvidence": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
+      "embedUrl": "https://embed.podcasts.apple.com/cn/episode/1000807519712"
     },
     {
       "title": "St Paul's｜保护十英里外的风景",
@@ -34,6 +38,20 @@
       "section": "discovery",
       "rights": "link-only",
       "sourceUrl": "https://www.xiaoyuzhoufm.com/episode/620310fcc18c718fa5d00299"
+    },
+    {
+      "id": "tag:soundcloud,2010:tracks/210815330",
+      "type": "podcast",
+      "title": "02- Understanding a Business, Investing With Your Values (Part 2)",
+      "source": "InvestED Podcast · 英语",
+      "sourceUrl": "https://podcasts.apple.com/us/podcast/invested-the-rule-1-investing-podcast/id1008452319?i=1000345020208",
+      "durationSeconds": 2737,
+      "duration": "45:37",
+      "originalPublishedDate": "2015-06-18",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://feeds.megaphone.fm/investedpodcast",
+      "audio": "https://traffic.megaphone.fm/PPY5524173020.mp3",
+      "section": "discovery"
     }
   ]
 }

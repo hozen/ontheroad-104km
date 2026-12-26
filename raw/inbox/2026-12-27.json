@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-27",
+  "theme": "品牌归属与管理者的选择",
+  "items": [
+    {
+      "id": "fireside:862acd9a-3821-498b-b330-60899331df4f",
+      "type": "podcast",
+      "title": "Vol.281 小历史 | 1998，宝马和大众瓜分劳斯莱斯",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/379",
+      "durationSeconds": 2467,
+      "duration": "41:07",
+      "originalPublishedDate": "2026-11-12",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/379",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/862acd9a-3821-498b-b330-60899331df4f.mp3"
+    },
+    {
+      "id": "tag:soundcloud,2010:tracks/211367269",
+      "type": "podcast",
+      "title": "05- Is Your CEO a Leader or a Mercenary?",
+      "source": "InvestED Podcast · 英语",
+      "sourceUrl": "https://podcasts.apple.com/us/podcast/invested-the-rule-1-investing-podcast/id1008452319?i=1000345309116",
+      "durationSeconds": 3354,
+      "duration": "55:54",
+      "originalPublishedDate": "2015-06-22",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://feeds.megaphone.fm/investedpodcast",
+      "audio": "https://traffic.megaphone.fm/PPY9632567406.mp3",
+      "section": "discovery"
+    }
+  ]
+}

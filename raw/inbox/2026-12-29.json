@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-29",
+  "theme": "市场情绪与产品创新",
+  "items": [
+    {
+      "id": "fireside:b63a7a87-0fb4-4da0-a32e-c3d5ff17ec93",
+      "type": "podcast",
+      "title": "Vol.284 什么公司能同时做行车记录仪、电动拖钓马达、航空驾驶舱显示器和马用心率监测器？",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/386",
+      "durationSeconds": 2254,
+      "duration": "37:34",
+      "originalPublishedDate": "2026-12-03",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/386",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/b63a7a87-0fb4-4da0-a32e-c3d5ff17ec93.mp3"
+    },
+    {
+      "id": "tag:soundcloud,2010:tracks/211507436",
+      "type": "podcast",
+      "title": "06- The Emotional Stock Market",
+      "source": "InvestED Podcast · 英语",
+      "sourceUrl": "https://podcasts.apple.com/us/podcast/invested-the-rule-1-investing-podcast/id1008452319?i=1000345391672",
+      "durationSeconds": 2357,
+      "duration": "39:17",
+      "originalPublishedDate": "2015-06-23",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://feeds.megaphone.fm/investedpodcast",
+      "audio": "https://traffic.megaphone.fm/PPY5680817671.mp3",
+      "section": "discovery"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-14",
+  "theme": "平替的边界",
+  "items": [
+    {
+      "id": "fireside:d1d73ba3-c312-4013-aff9-37908553578d",
+      "type": "podcast",
+      "title": "Vol.285 资生堂起诉奥乐齐，“平替”带来的争议",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/388",
+      "durationSeconds": 2863,
+      "duration": "47:43",
+      "originalPublishedDate": "2026-12-10",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/388",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/d1d73ba3-c312-4013-aff9-37908553578d.mp3"
+    }
+  ]
+}

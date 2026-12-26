@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-30",
+  "theme": "从零售经营到投资决策",
+  "items": [
+    {
+      "id": "fireside:d7d5cd83-9ae6-426d-918d-075ac4c9e4e8",
+      "type": "podcast",
+      "title": "Vol.280 星巴克中国：和开店同样重要的事",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/378",
+      "durationSeconds": 1523,
+      "duration": "25:23",
+      "originalPublishedDate": "2026-11-05",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/378",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/d7d5cd83-9ae6-426d-918d-075ac4c9e4e8.mp3"
+    },
+    {
+      "id": "tag:soundcloud,2010:tracks/211647335",
+      "type": "podcast",
+      "title": "07- Buy Fear, Sell Greed",
+      "source": "InvestED Podcast · 英语",
+      "sourceUrl": "https://podcasts.apple.com/us/podcast/invested-the-rule-1-investing-podcast/id1008452319?i=1000345483498",
+      "durationSeconds": 2086,
+      "duration": "34:46",
+      "originalPublishedDate": "2015-06-24",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://feeds.megaphone.fm/investedpodcast",
+      "audio": "https://traffic.megaphone.fm/PPY1475025971.mp3",
+      "section": "discovery"
+    }
+  ]
+}

@@ -103,7 +103,9 @@ def normalized_item(raw):
                                    "category", "originalPublishedDate") if k in raw}
     episode.update(id=identity({**raw, "url": url}), type=kind, url=url,
                    linkLabel="查看官方节目 ↗")
-    if not isinstance(episode["id"], str) or not re.fullmatch(r"[\w:./-]{1,180}", episode["id"]):
+    # Keep the publisher GUID used by the historical InvestED catalogue.
+    if not isinstance(episode["id"], str) or not re.fullmatch(
+            r"[\w:./-]{1,180}|tag:soundcloud,2010:tracks/\d{1,32}", episode["id"]):
         raise ValueError("Invalid episode identifier")
     if rights == "publisher-playback":
         public_url(raw.get("rightsEvidence"), https=True)
