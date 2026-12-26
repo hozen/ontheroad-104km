@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-06",
+  "theme": "门店与坪效",
+  "items": [
+    {
+      "id": "fireside:b62e381e-704e-4b9e-bd9e-e6d6df39f913",
+      "type": "podcast",
+      "title": "商业小样16 | “坪效之王”的验算",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/229",
+      "duration": "13:53",
+      "durationSeconds": 833,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/229",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/b62e381e-704e-4b9e-bd9e-e6d6df39f913.mp3",
+      "originalPublishedDate": "2025-01-06"
+    }
+  ]
+}

@@ -28,6 +28,34 @@
       "rightsEvidence": "https://feeds.megaphone.fm/investedpodcast",
       "audio": "https://traffic.megaphone.fm/PPY1475025971.mp3",
       "section": "discovery"
+    },
+    {
+      "id": "tag:soundcloud,2010:tracks/239573707",
+      "type": "podcast",
+      "title": "38- Investing in Commodities(Part 2)",
+      "source": "InvestED Podcast · 英语",
+      "sourceUrl": "https://traffic.megaphone.fm/PPY1821407044.mp3",
+      "duration": "39:11",
+      "durationSeconds": 2351,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://feeds.megaphone.fm/investedpodcast",
+      "audio": "https://traffic.megaphone.fm/PPY1821407044.mp3",
+      "originalPublishedDate": "2015-12-30",
+      "section": "discovery"
+    },
+    {
+      "id": "collection-BV1AzUZzkEMA",
+      "type": "video",
+      "title": "用AI规划家庭旅游 全家都满意（上）",
+      "source": "上海开放大学",
+      "sourceUrl": "https://www.bilibili.com/video/BV1AzUZzkEMA/",
+      "duration": "4:52",
+      "durationSeconds": 292,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://www.bilibili.com/video/BV1AzUZzkEMA/",
+      "versionPublishedDate": "2026-12-24",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1AzUZzkEMA&page=1&autoplay=0&danmaku=0",
+      "section": "discovery"
     }
   ]
 }

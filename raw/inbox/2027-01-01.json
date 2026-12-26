@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-01",
+  "theme": "新年第一曲",
+  "items": [
+    {
+      "id": "apple:1000682305064",
+      "type": "podcast",
+      "title": "【独家专访】致敬中国爵士领路人刘元 - 1",
+      "source": "有待发现",
+      "sourceUrl": "https://podcasts.apple.com/cn/podcast/id1513714203?i=1000682305064",
+      "duration": "25:11",
+      "durationSeconds": 1511,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
+      "embedUrl": "https://embed.podcasts.apple.com/cn/episode/1000682305064",
+      "originalPublishedDate": "2025-01-01"
+    }
+  ]
+}

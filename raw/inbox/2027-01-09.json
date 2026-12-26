@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-09",
+  "theme": "从手机到餐桌",
+  "items": [
+    {
+      "id": "fireside:812fab85-b953-452c-8449-9b71280b287e",
+      "type": "podcast",
+      "title": "Vol.192 餐饮“过冬”的三个故事",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/230",
+      "duration": "26:50",
+      "durationSeconds": 1610,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/230",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/812fab85-b953-452c-8449-9b71280b287e.mp3",
+      "originalPublishedDate": "2025-01-09"
+    }
+  ]
+}

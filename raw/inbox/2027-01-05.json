@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-05",
+  "theme": "企业的全球处境",
+  "items": [
+    {
+      "id": "fireside:3a9a5748-ba2d-41af-8f1e-b007a069ccca",
+      "type": "podcast",
+      "title": "Vol.94 2022失意大公司·全球篇",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/100",
+      "duration": "37:19",
+      "durationSeconds": 2239,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/100",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/3a9a5748-ba2d-41af-8f1e-b007a069ccca.mp3",
+      "originalPublishedDate": "2023-01-05"
+    }
+  ]
+}
