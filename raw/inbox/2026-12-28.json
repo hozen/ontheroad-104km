@@ -14,20 +14,6 @@
       "rights": "publisher-playback",
       "rightsEvidence": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
       "embedUrl": "https://embed.podcasts.apple.com/cn/episode/1000746513790"
-    },
-    {
-      "id": "apple:1000808004633",
-      "type": "podcast",
-      "title": "How to enjoy winter",
-      "source": "BBC Learning English / 6 Minute English",
-      "sourceUrl": "https://podcasts.apple.com/us/podcast/how-to-enjoy-winter/id262026947?i=1000808004633",
-      "durationSeconds": 411,
-      "duration": "6:51",
-      "originalPublishedDate": "2026-12-17",
-      "rights": "publisher-playback",
-      "rightsEvidence": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
-      "embedUrl": "https://embed.podcasts.apple.com/cn/episode/1000808004633",
-      "section": "discovery"
     }
   ]
 }
