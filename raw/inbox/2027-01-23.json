@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-23",
+  "theme": "风险与保险",
+  "items": [
+    {
+      "id": "fireside:af19da56-83b7-4e6d-899b-0551cd9da20a",
+      "type": "podcast",
+      "title": "旧番重听 | 如何为天灾买保险？",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/234",
+      "duration": "34:55",
+      "durationSeconds": 2095,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/234",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/af19da56-83b7-4e6d-899b-0551cd9da20a.mp3",
+      "originalPublishedDate": "2025-01-23"
+    }
+  ]
+}

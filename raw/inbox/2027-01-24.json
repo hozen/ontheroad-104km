@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-24",
+  "theme": "运动员与品牌",
+  "items": [
+    {
+      "id": "fireside:1079376f-1851-4240-85b2-8cacc941e705",
+      "type": "podcast",
+      "title": "商业小样18 | 科比去世后，耐克为什么还能拿他做广告？",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/235",
+      "duration": "9:32",
+      "durationSeconds": 572,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/235",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/1079376f-1851-4240-85b2-8cacc941e705.mp3",
+      "originalPublishedDate": "2025-01-24"
+    }
+  ]
+}

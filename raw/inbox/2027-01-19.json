@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-19",
+  "theme": "地铁站的生意",
+  "items": [
+    {
+      "id": "fireside:714691b7-7510-424b-82a6-77697ae61da0",
+      "type": "podcast",
+      "title": "城市就是这样18 | 地铁站里的商业，能不能再多点？",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/311",
+      "duration": "34:11",
+      "durationSeconds": 2051,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/311",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/714691b7-7510-424b-82a6-77697ae61da0.mp3",
+      "originalPublishedDate": "2026-01-19"
+    }
+  ]
+}

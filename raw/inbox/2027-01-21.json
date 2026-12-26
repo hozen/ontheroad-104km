@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-21",
+  "theme": "中国经济展望",
+  "items": [
+    {
+      "id": "apple:1000745997772",
+      "type": "podcast",
+      "title": "episode 47｜从股市行情到经济蓝图——透视中国宏观的底层逻辑与2026展望",
+      "source": "中金研究院",
+      "sourceUrl": "https://podcasts.apple.com/cn/podcast/id1637417857?i=1000745997772",
+      "duration": "23:27",
+      "durationSeconds": 1407,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
+      "embedUrl": "https://embed.podcasts.apple.com/cn/episode/1000745997772",
+      "originalPublishedDate": "2026-01-21"
+    }
+  ]
+}

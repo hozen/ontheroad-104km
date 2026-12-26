@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-20",
+  "theme": "苏州新城",
+  "items": [
+    {
+      "id": "fireside:c7559383-cf82-4116-a0f3-6ce8e94b68d8",
+      "type": "podcast",
+      "title": "城市就是这样 08 | 苏州的两大新城之争",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/233",
+      "duration": "37:18",
+      "durationSeconds": 2238,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/233",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/c7559383-cf82-4116-a0f3-6ce8e94b68d8.mp3",
+      "originalPublishedDate": "2025-01-20"
+    }
+  ]
+}

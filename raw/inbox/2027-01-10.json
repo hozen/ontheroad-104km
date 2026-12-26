@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-10",
+  "theme": "新年与目标",
+  "items": [
+    {
+      "id": "a99694ee-90e4-11ed-bea8-0fed3438bde5",
+      "type": "podcast",
+      "title": "401- No Resolutions",
+      "source": "InvestED Podcast · 英语",
+      "sourceUrl": "https://podcasts.apple.com/us/podcast/invested-the-rule-1-investing-podcast/id1008452319?i=1000593496587",
+      "duration": "38:02",
+      "durationSeconds": 2282,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://feeds.megaphone.fm/investedpodcast",
+      "audio": "https://traffic.megaphone.fm/INVESTED2291728862.mp3?updated=1673360009",
+      "originalPublishedDate": "2023-01-10"
+    }
+  ]
+}

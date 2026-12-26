@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-11",
+  "theme": "一瓶茶的十年",
+  "items": [
+    {
+      "id": "fireside:5f66915b-c2de-4e4b-8ecb-d58204eaa9da",
+      "type": "podcast",
+      "title": "Vol.143 东方树叶的红，酝酿了十年",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/153",
+      "duration": "31:58",
+      "durationSeconds": 1918,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/153",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/5f66915b-c2de-4e4b-8ecb-d58204eaa9da.mp3",
+      "originalPublishedDate": "2024-01-11"
+    }
+  ]
+}

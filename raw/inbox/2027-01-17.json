@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-17",
+  "theme": "汉字的故事",
+  "items": [
+    {
+      "id": "apple:1000641936856",
+      "type": "podcast",
+      "title": "第83集: 汉字历史的小故事 Stories on the History of Chinese Characters",
+      "source": "TeaTime Chinese 茶歇中文",
+      "sourceUrl": "https://podcasts.apple.com/cn/podcast/id1557463835?i=1000641936856",
+      "duration": "23:06",
+      "durationSeconds": 1386,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
+      "embedUrl": "https://embed.podcasts.apple.com/cn/episode/1000641936856",
+      "originalPublishedDate": "2024-01-17"
+    }
+  ]
+}

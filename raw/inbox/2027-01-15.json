@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-15",
+  "theme": "年度商业人物",
+  "items": [
+    {
+      "id": "fireside:8abe6c86-1a26-4792-a5a2-bc2566fc0a4d",
+      "type": "podcast",
+      "title": "Vol.241 2025年度商业人物：特朗普",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/310",
+      "duration": "57:41",
+      "durationSeconds": 3461,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/310",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/8abe6c86-1a26-4792-a5a2-bc2566fc0a4d.mp3",
+      "originalPublishedDate": "2026-01-15"
+    }
+  ]
+}

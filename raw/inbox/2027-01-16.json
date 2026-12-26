@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-16",
+  "theme": "读懂销量",
+  "items": [
+    {
+      "id": "fireside:cdbd14e8-f676-4fe9-9c97-a9b4199b7889",
+      "type": "podcast",
+      "title": "Vol.193 销量与销量之间有什么区别？",
+      "source": "商业就是这样",
+      "sourceUrl": "https://thatisbiz.fireside.fm/232",
+      "duration": "30:39",
+      "durationSeconds": 1839,
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://thatisbiz.fireside.fm/232",
+      "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/cdbd14e8-f676-4fe9-9c97-a9b4199b7889.mp3",
+      "originalPublishedDate": "2025-01-16"
+    }
+  ]
+}
