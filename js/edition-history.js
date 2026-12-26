@@ -61,11 +61,12 @@
     indexPromise.then(function (data) {
       if (run !== version) return;
       manifest = data;
+      window.updateEditionNavigation(Object.keys(manifest.editions));
       var dt = new Date(date + 'T12:00:00'); dt.setMonth(dt.getMonth() - 1,1);
       month = iso(dt.getFullYear(),dt.getMonth(),1).slice(0,7); if (month < data.startMonth) month = data.startMonth;
       draw();
       if (data.editions[date] && data.editions[date].supplement) {
-        return fetch('data/supplements/' + date + '.json?v=20261105-supplements').then(function (r) { if (!r.ok) throw Error('supplement'); return r.json(); }).then(function (supplement) {
+        return fetch('data/supplements/' + date + '.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw Error('supplement'); return r.json(); }).then(function (supplement) {
           if (run === version) window.renderDiscoveryEdition(supplement.days[date],date,true);
         }).catch(function () { if (run === version) host.prepend(el('p','补充节目暂未加载，请刷新重试。')); });
       }

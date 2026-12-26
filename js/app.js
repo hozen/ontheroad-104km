@@ -850,8 +850,7 @@
 
     if (segments.editionType === 'discovery-radio' && window.renderDiscoveryEdition) {
       window.renderDiscoveryEdition(segments, dateKey);
-      document.getElementById('nav-prev').disabled = !getAdjacentDate('prev');
-      document.getElementById('nav-next').disabled = !getAdjacentDate('next');
+      updateNavigation();
       return;
     }
 
@@ -998,7 +997,17 @@
   // ========================================================
   // PREV / NEXT DATE navigation
   // ========================================================
+  var calendarDates;
+  function updateNavigation() {
+    document.getElementById('nav-prev').disabled = !getAdjacentDate('prev');
+    document.getElementById('nav-next').disabled = !getAdjacentDate('next');
+  }
+  window.updateEditionNavigation = function (dates) {
+    calendarDates = dates.sort();
+    updateNavigation();
+  };
   function getDaysInOrder() {
+    if (calendarDates) return calendarDates;
     if (!weekData || !weekData.days) return [];
     return Object.keys(weekData.days).sort();
   }
@@ -1100,6 +1109,7 @@
     var date = getAdjacentDate(direction);
     if (!date) return;
     var url = new URL(window.location.href);
+    if (calendarDates) url.searchParams.set('archive', date);
     url.searchParams.set('date', date);
     navigateEdition(url.href, 'push');
   }
