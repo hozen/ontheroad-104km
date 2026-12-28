@@ -145,8 +145,6 @@
     document.querySelector('.brand-tagline').textContent = 'On the Road';
     document.getElementById('header-week').textContent = day.theme;
     document.title = '104km radio · ' + date;
-    // initRadio already attaches the click listener. Avoid toggling twice.
-    document.getElementById('radio-play').removeAttribute('onclick');
     }
     var app = document.getElementById('app');
     var primary = day.primary;
