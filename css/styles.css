@@ -1060,3 +1060,6 @@ a.radio-directory-row:hover { border-color: var(--accent-road); background: rgba
   outline:2px solid var(--accent-road);
   outline-offset:3px;
 }
+
+.radio-directory button:disabled { opacity: .48; cursor: not-allowed; background: transparent; }
+.radio-directory-row > div { min-width: 0; overflow-wrap: anywhere; }

@@ -281,7 +281,6 @@
 
   // Keep listening intent separate from transport state: only the user stops retries.
   var cnrStream = (window.radio104kmConfig || {}).cnrStream || '';
-  var cnrOfficial = 'https://www.cnr.cn/';
   var radioAudio = null, radioHls = null, radioWanted = false, radioRun = 0;
   var radioRetry = null, radioWatch = null, radioAttempts = 0;
   var radioProgressAt = 0, radioLastTime = -1, radioHealthySince = 0;
@@ -296,16 +295,8 @@
     return 0;
   }
   function radioState(state) {
-    var btn = document.getElementById('radio-play');
     if (!cnrStream) return;
-    btn.classList.toggle('is-playing', state === 'playing');
-    btn.classList.toggle('is-error', state === 'error');
-    btn.setAttribute('aria-pressed', String(radioWanted));
-    var label = state === 'loading' ? '连接中 · 点此停止' : state === 'playing' ? '停止中国之声' : state === 'blocked' ? '点击播放中国之声' : state === 'error' ? '重试中国之声' : '播放中国之声';
-    btn.setAttribute('aria-label', label);
-    btn.title = label;
-    btn.querySelector('.radio-label').textContent = state === 'loading' ? '连接中…' : state === 'blocked' ? '点击播放中国之声' : state === 'error' ? '重试中国之声' : '中国之声';
-    var dirStatus = document.getElementById('radio-directory-status');
+    var dirStatus = document.getElementById('radio-cnr-status');
     if (dirStatus) {
       dirStatus.textContent = state === 'playing' ? '当前：中国之声 · 正在播放'
         : state === 'loading' ? '当前：中国之声 · 连接中…'
@@ -315,7 +306,8 @@
     }
     var dirCnr = document.getElementById('radio-directory-cnr');
     if (dirCnr) {
-      dirCnr.textContent = state === 'playing' ? '停止' : state === 'loading' ? '取消' : state === 'error' ? '重试' : '播放';
+      dirCnr.textContent = state === 'playing' ? '■ 停止' : state === 'loading' ? '取消' : state === 'error' ? '重试' : '▶ 播放';
+      dirCnr.setAttribute('aria-pressed', String(radioWanted));
     }
   }
   function releaseRadio() {
@@ -461,14 +453,7 @@
     }
   }
   function initRadio() {
-    var btn = document.getElementById('radio-play');
-    if (!btn) return;
-    btn.removeAttribute('onclick');
-    if (!cnrStream) {
-      btn.title = '中国之声官方入口 · 新窗口';
-      btn.setAttribute('aria-label', btn.title);
-      btn.querySelector('.radio-label').textContent = '中国之声 ↗';
-    }
+    if (!document.getElementById('radio-english')) return;
     ['radio-station-panel','radio-station-panel-phone'].forEach(function(id) {
       var panel = document.getElementById(id); if (panel) panel.remove();
     });
@@ -503,15 +488,11 @@
     window.addEventListener('pageshow', checkRadio);
     if (cnrStream) radioState('idle');
     function startRadio() {
-      if (!cnrStream) { window.open(cnrOfficial, '_blank', 'noopener,noreferrer'); return; }
+      if (!cnrStream) return;
       radioWanted = true; radioAttempts = 0;
       radioWatch = setInterval(checkRadio, 2000);
       connectRadio();
     }
-    btn.addEventListener('click', function() {
-      if (radioWanted) { stopRadio(false); return; }
-      startRadio();
-    });
     setupRadioDirectory();
     function setupRadioDirectory() {
       var englishBtn = document.getElementById('radio-english');
@@ -525,14 +506,15 @@
         directory.setAttribute('aria-label', '广播电台');
         directory.innerHTML =
           '<div class="radio-directory-header"><span>广播电台</span><button type="button" class="radio-directory-close" id="radio-directory-close" aria-label="关闭">×</button></div>' +
-          '<div class="radio-directory-status" id="radio-directory-status" role="status">BBC 节目回听</div>' +
+
           '<div class="radio-directory-list">' +
+            '<div class="radio-directory-status">直播电台</div>' +
+            '<div class="radio-directory-row"><div><strong>中国之声 CNR1</strong><span id="radio-cnr-status" role="status">' + (cnrStream ? '直播 · 待实车验证' : '暂未配置可用音源') + '</span></div><button type="button" class="radio-directory-cnr-btn" id="radio-directory-cnr" aria-pressed="false"' + (cnrStream ? '' : ' disabled') + '>▶ 播放</button></div>' +
+            '<div class="radio-directory-row"><div><strong>BBC World Service English</strong><span>暂无已验证站内直播源</span></div><button type="button" class="radio-episode-btn" disabled>▶ 播放</button></div>' +
+            '<div class="radio-directory-row"><div><strong>BBC Radio 4</strong><span>暂无已验证站内直播源</span></div><button type="button" class="radio-episode-btn" disabled>▶ 播放</button></div>' +
+            '<div class="radio-directory-row"><div><strong>NPR News Now</strong><span>暂无已验证站内音源</span></div><button type="button" class="radio-episode-btn" disabled>▶ 播放</button></div>' +
+            '<div class="radio-directory-status" id="radio-directory-status" role="status">BBC 节目回听</div>' +
             '<div id="bbc-episodes" class="radio-directory-list"></div>' +
-            '<div class="radio-directory-status">直播与新闻 · 官方网站</div>' +
-            '<div class="radio-directory-row"><div><strong>中国之声 CNR1</strong><span>中国之声</span></div><button type="button" class="radio-directory-cnr-btn" id="radio-directory-cnr">' + (cnrStream ? '播放' : '官方入口 ↗') + '</button></div>' +
-            '<a class="radio-directory-row" data-radio-external="BBC World Service English" href="https://www.bbc.com/audio/play/live/bbc_world_service" target="_blank" rel="noopener noreferrer"><strong>BBC World Service English</strong><span class="radio-directory-arrow">直播 ↗</span></a>' +
-            '<a class="radio-directory-row" data-radio-external="BBC Radio 4" href="https://www.bbc.com/audio/play/live/bbc_radio_fourfm" target="_blank" rel="noopener noreferrer"><strong>BBC Radio 4</strong><span class="radio-directory-arrow">直播 ↗</span></a>' +
-            '<a class="radio-directory-row" data-radio-external="NPR News Now" href="https://podcasts.apple.com/us/podcast/npr-news-now/id121493675" target="_blank" rel="noopener noreferrer"><div><strong>NPR News Now</strong><span>5 分钟新闻 · 每小时更新 · 查看最新一期（站外）</span></div><span class="radio-directory-arrow" aria-hidden="true">↗</span></a>' +
           '</div>';
         document.body.appendChild(directory);
       }
@@ -576,15 +558,8 @@
             function unavailable() {
               clearTimeout(timeout);
               setPlaying(false);
-              status.textContent = '音频连接失败，请重试或查看原节目。';
-              fallback.hidden = false;
+              status.textContent = '音频连接失败，请稍后重试。';
             }
-            var fallback = document.createElement('a');
-            fallback.href = item.url;
-            fallback.target = '_blank';
-            fallback.rel = 'noopener noreferrer';
-            fallback.textContent = '查看原节目 ↗';
-            fallback.hidden = true;
             audio.addEventListener('play', function () {
               document.querySelectorAll('audio').forEach(function (other) {
                 if (other !== audio) other.pause();
@@ -603,24 +578,23 @@
             audio.addEventListener('playing', function () {
               clearTimeout(timeout);
               status.textContent = '正在播放 · ' + item.title;
-              fallback.hidden = true;
             });
             audio.addEventListener('pause', function () {
               clearTimeout(timeout);
               setPlaying(false);
-              if (!audio.error && fallback.hidden) status.textContent = 'BBC 节目回听';
+              if (!audio.error) status.textContent = 'BBC 节目回听';
             });
             audio.addEventListener('error', unavailable);
             playButton.addEventListener('click', function () {
               if (!audio.paused) { audio.pause(); return; }
-              fallback.hidden = true;
+              if (radioWanted) stopRadio(false);
               audio.hidden = false;
               if (!audio.src || audio.error) audio.src = item.audio;
               audio.play().catch(function (error) {
                 if (error.name !== 'AbortError') unavailable();
               });
             });
-            episodes.append(row, audio, fallback);
+            episodes.append(row, audio);
           });
           status.textContent = 'BBC 节目回听';
         }).catch(function () {
@@ -643,15 +617,8 @@
       if (closeBtn) closeBtn.addEventListener('click', closeDirectory);
       var dirCnr = document.getElementById('radio-directory-cnr');
       if (dirCnr) dirCnr.addEventListener('click', function() {
-        if (!cnrStream) { window.open(cnrOfficial, '_blank', 'noopener,noreferrer'); return; }
+        if (!cnrStream) return;
         if (radioWanted) stopRadio(false); else startRadio();
-      });
-      directory.querySelectorAll('a[data-radio-external]').forEach(function(link) {
-        link.addEventListener('click', function() {
-          if (radioWanted) stopRadio(false);
-          episodes.querySelectorAll('audio').forEach(function (audio) { audio.pause(); });
-          closeDirectory();
-        });
       });
       document.addEventListener('click', function(event) {
         if (directory.hidden) return;
@@ -661,22 +628,9 @@
       document.addEventListener('keydown', function(event) {
         if (event.key === 'Escape' && !directory.hidden) closeDirectory();
       });
-      radioState(radioWanted ? (radioAudio && !radioAudio.paused ? 'playing' : 'loading') : 'idle');
+      if (radioWanted) radioState(radioAudio && !radioAudio.paused ? 'playing' : 'loading');
     }
-    // A date change reloads this document. Attempt only once per tab session,
-    // including failed/blocked attempts; never defer playback to a date click.
-    var firstVisit = false;
-    try {
-      firstVisit = sessionStorage.getItem('104km-radio-entry-v1') !== '1';
-      sessionStorage.setItem('104km-radio-entry-v1', '1');
-    } catch (error) {
-      // Without session storage, same-site navigation must still stay silent.
-      try {
-        var referrer = new URL(document.referrer);
-        firstVisit = referrer.origin !== location.origin || !referrer.pathname.startsWith(location.pathname.replace(/[^/]*$/, ''));
-      } catch (_) { firstVisit = true; }
-    }
-    if (firstVisit && cnrStream) startRadio();
+    // Live radio starts only on explicit user interaction.
   }
 
   // ========================================================

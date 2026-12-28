@@ -67,12 +67,32 @@ async function main() {
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 2), name + ': horizontal overflow');
       await page.locator('#radio-english').click();
       await page.locator('#radio-directory').waitFor({ state: 'visible' });
-      assert.ok(await page.locator('#radio-directory a[data-radio-external]').count() >= 2);
+      assert.equal(await page.locator('#radio-play').count(), 0);
+      assert.equal(await page.locator('#radio-directory a').count(), 0);
+      assert.ok(await page.locator('#radio-directory-cnr').isEnabled());
+      assert.equal(await page.locator('#radio-directory button:disabled').count(), 3);
       const bbc = page.locator('#bbc-episodes button');
       await bbc.first().waitFor();
       assert.equal(await bbc.count(), 2);
       const beforePlay = page.url();
+      // Mock HLS transport with a controlled silent WAV, without contacting a real broadcaster.
+      await page.evaluate(() => {
+        class FakeHls {
+          static isSupported() { return true; }
+          static Events = { MANIFEST_PARSED: 'manifest', ERROR: 'error' };
+          on(event, fn) { if (event === 'manifest') this.ready = fn; }
+          loadSource(url) { this.url = url; }
+          attachMedia(audio) { audio.src = this.url; this.ready(); }
+          destroy() {}
+        }
+        window.Hls = FakeHls;
+      });
+      const cnr = page.locator('#radio-directory-cnr');
+      await cnr.click();
+      await page.waitForFunction(() => document.querySelector('#__104km_radio_audio').currentTime > 0.2);
+      assert.equal(await cnr.getAttribute('aria-pressed'), 'true');
       await bbc.first().click();
+      assert.equal(await cnr.getAttribute('aria-pressed'), 'false');
       await page.waitForFunction(() => document.querySelector('#bbc-episodes audio').currentTime > 0.2);
       await bbc.nth(1).click();
       await page.waitForFunction(() => document.querySelectorAll('#bbc-episodes audio')[1].currentTime > 0.2);
@@ -80,6 +100,7 @@ async function main() {
       await bbc.nth(1).click();
       assert.equal(page.url(), beforePlay);
       assert.equal(page.context().pages().length, 1);
+      assert.equal(await page.locator('#radio-directory a').count(), 0);
       await page.locator('#radio-english').click();
       const audio = page.locator('.discovery-item audio[controls]').first();
       await audio.waitFor();

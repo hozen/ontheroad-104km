@@ -23,6 +23,6 @@ For local review mount the generated directory at `/ontheroad-104km/`. The Pages
 
 The site uses publisher links and site-compatible public players. It does not mirror private or third-party audio files. External players remain subject to the publisher's availability and device restrictions. Links to paid items lead to their official page.
 
-GitHub Pages serves static content. The Chinese live radio button opens the official CNR site until an authorized HTTPS HLS endpoint is configured in `js/site-config.js`. A configured host must explicitly allow the Pages origin, including requests for HLS segments. Verify actual playback progress before claiming live playback. The English directory offers BBC episode playback from the December 16 archive, with official links for live radio. Podcast cards support direct publisher audio and Apple Podcasts episode embeds.
+GitHub Pages serves static content. The globe opens the unified radio directory with CNR1 and BBC episode playback. No radio control navigates outside the site. CNR1 uses a publisher-hosted candidate HTTPS HLS stream in `js/site-config.js`; actual CORS and vehicle playback remain to be verified. Unverified sources are disabled rather than linked externally. Radio starts only on user interaction. Podcast cards support direct publisher audio and Apple Podcasts episode embeds.
 
 Private feedback collection and its database stay on the authorized service. The Pages site does not send feedback requests. Listening completion marks stay in the user's browser.
