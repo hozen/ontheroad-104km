@@ -76,19 +76,20 @@ async function main() {
       assert.equal(await bbc.count(), 2);
       const beforePlay = page.url();
       // Mock HLS transport with a controlled silent WAV, without contacting a real broadcaster.
-      await page.evaluate(() => {
+      await page.evaluate(testUrl => {
         class FakeHls {
           static isSupported() { return true; }
           static Events = { MANIFEST_PARSED: 'manifest', ERROR: 'error' };
           on(event, fn) { if (event === 'manifest') this.ready = fn; }
-          loadSource(url) { this.url = url; }
-          attachMedia(audio) { audio.src = this.url; this.ready(); }
+          loadSource(url) { window.__testCnrSource = url; }
+          attachMedia(audio) { audio.src = testUrl; this.ready(); }
           destroy() {}
         }
         window.Hls = FakeHls;
-      });
+      }, 'data:audio/wav;base64,' + testAudio().toString('base64'));
       const cnr = page.locator('#radio-directory-cnr');
       await cnr.click();
+      await page.waitForFunction(() => window.__testCnrSource === window.radio104kmConfig.cnrStream);
       await page.waitForFunction(() => document.querySelector('#__104km_radio_audio').currentTime > 0.2);
       assert.equal(await cnr.getAttribute('aria-pressed'), 'true');
       await bbc.first().click();
