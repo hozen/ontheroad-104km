@@ -281,10 +281,7 @@
 
   // Keep listening intent separate from transport state: only the user stops retries.
   var cnrStream = (window.radio104kmConfig || {}).cnrStream || '';
-  var cnrDirectStream = (window.radio104kmConfig || {}).cnrDirectStream || '';
-  var radioSources = [cnrDirectStream, cnrStream].filter(Boolean);
-  var radioSourceIndex = 0, radioStarted = false;
-  function radioSource() { return radioSources[radioSourceIndex] || ''; }
+  var radioStarted = false;
   var radioAudio = null, radioHls = null, radioWanted = false, radioRun = 0;
   var radioRetry = null, radioWatch = null, radioAttempts = 0;
   var radioProgressAt = 0, radioLastTime = -1, radioHealthySince = 0;
@@ -299,12 +296,12 @@
     return 0;
   }
   function radioState(state) {
-    if (!radioSources.length) return;
+    if (!cnrStream) return;
     var dirStatus = document.getElementById('radio-cnr-status');
     if (dirStatus) {
       dirStatus.textContent = state === 'playing' ? '当前：中国之声 · 正在播放'
-        : state === 'loading' ? '中国之声 · ' + (radioSource() === cnrDirectStream ? 'MP3 线路（待实车验证）' : '官方 HLS 线路') + '连接中…'
-        : state === 'error' ? '中国之声 · 两条线路连接失败（可重试）'
+        : state === 'loading' ? '中国之声 · 官方线路连接中…'
+        : state === 'error' ? '中国之声 · 官方线路连接失败（跨域或设备限制）'
         : state === 'blocked' ? '当前：中国之声 · 等待点击播放'
         : '当前：中国之声 · 未播放';
     }
@@ -332,14 +329,8 @@
   }
   function retryRadio(hard) {
     if (!radioWanted) return;
-    // Initial connection failures should try the other transport, not loop forever.
-    if (!radioStarted && navigator.onLine !== false) {
-      clearTimeout(radioRetry); radioRetry = null;
-      if (radioSourceIndex + 1 >= radioSources.length) { stopRadio(true); return; }
-      radioSourceIndex++;
-      releaseRadio(); connectRadio();
-      return;
-    }
+    // Stop on initial connection failure instead of looping indefinitely.
+    if (!radioStarted && navigator.onLine !== false) { stopRadio(true); return; }
     if (hard && radioRetry !== null && !radioHardRetry) { clearTimeout(radioRetry); radioRetry = null; }
     if (radioRetry !== null) return;
     radioHealthySince = 0;
@@ -356,7 +347,7 @@
         try {
           radioNetworkFailed = false; radioSoftAt = Date.now();
           if (radioParsed) radioHls.startLoad();
-          else radioHls.loadSource(radioSource());
+          else radioHls.loadSource(cnrStream);
           if (radioAudio.paused) resumeRadio();
         } catch (_) { retryRadio(true); }
       } else {
@@ -384,7 +375,7 @@
     radioProgressAt = Date.now(); radioLastTime = -1; radioHealthySince = 0;
     radioLastCheck = Date.now(); radioSoftAt = 0; radioParsed = false; radioNetworkFailed = false;
     radioState('loading');
-    var url = radioSource();
+    var url = cnrStream;
     function active() { return radioWanted && run === radioRun; }
     function fail(error) {
       if (!active()) return;
@@ -402,8 +393,6 @@
       if (!radioAudio.canPlayType('application/vnd.apple.mpegurl')) { stopRadio(true); return; }
       radioAudio.src = url; play();
     }
-    // Direct MP3 uses native media without a cross-origin JS fetch.
-    if (url === cnrDirectStream) { radioAudio.src = url; play(); return; }
     // The official HLS forbids cross-origin JS access; prefer native HLS where available.
     if (radioAudio.canPlayType('application/vnd.apple.mpegurl')) { nativeFallback(); return; }
     loadHlsForRadio().then(function() {
@@ -501,10 +490,10 @@
       if (!document.hidden) checkRadio();
     });
     window.addEventListener('pageshow', checkRadio);
-    if (radioSources.length) radioState('idle');
+    if (cnrStream) radioState('idle');
     function startRadio() {
-      if (!radioSources.length) return;
-      radioWanted = true; radioAttempts = 0; radioSourceIndex = 0; radioStarted = false;
+      if (!cnrStream) return;
+      radioWanted = true; radioAttempts = 0; radioStarted = false;
       radioWatch = setInterval(checkRadio, 2000);
       connectRadio();
     }
@@ -524,7 +513,7 @@
 
           '<div class="radio-directory-list">' +
             '<div class="radio-directory-status">直播电台</div>' +
-            '<div class="radio-directory-row"><div><strong>中国之声 CNR1</strong><span id="radio-cnr-status" role="status">' + (radioSources.length ? '直播 · MP3 优先，官方 HLS 备用；待实车验证' : '暂未配置可用音源') + '</span></div><button type="button" class="radio-directory-cnr-btn" id="radio-directory-cnr" aria-pressed="false"' + (radioSources.length ? '' : ' disabled') + '>▶ 播放</button></div>' +
+            '<div class="radio-directory-row"><div><strong>中国之声 CNR1</strong><span id="radio-cnr-status" role="status">' + (cnrStream ? '官方直播 · 车机跨域受限，待验证' : '暂未配置可用音源') + '</span></div><button type="button" class="radio-directory-cnr-btn" id="radio-directory-cnr" aria-pressed="false"' + (cnrStream ? '' : ' disabled') + '>▶ 播放</button></div>' +
             '<div class="radio-directory-row"><div><strong>BBC World Service English</strong><span>暂无已验证站内直播源</span></div><button type="button" class="radio-episode-btn" disabled>▶ 播放</button></div>' +
             '<div class="radio-directory-row"><div><strong>BBC Radio 4</strong><span>暂无已验证站内直播源</span></div><button type="button" class="radio-episode-btn" disabled>▶ 播放</button></div>' +
             '<div class="radio-directory-row"><div><strong>NPR News Now</strong><span>暂无已验证站内音源</span></div><button type="button" class="radio-episode-btn" disabled>▶ 播放</button></div>' +
@@ -632,7 +621,7 @@
       if (closeBtn) closeBtn.addEventListener('click', closeDirectory);
       var dirCnr = document.getElementById('radio-directory-cnr');
       if (dirCnr) dirCnr.addEventListener('click', function() {
-        if (!radioSources.length) return;
+        if (!cnrStream) return;
         if (radioWanted) stopRadio(false); else startRadio();
       });
       document.addEventListener('click', function(event) {

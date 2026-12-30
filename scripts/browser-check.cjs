@@ -50,11 +50,10 @@ async function main() {
       page.on('response', res => {
         if (res.url().startsWith(host + base) && res.status() >= 400) problems.push(res.url());
       });
-      let streamed = 0, failDirect = false;
+      let streamed = 0;
       await page.route('**/*', async route => {
         if (route.request().url().startsWith(host + base)) return route.continue();
         if (route.request().resourceType() === 'media') {
-          if (failDirect && route.request().url().includes('lhttp.qtfm.cn/live/15318317/')) return route.abort();
           streamed += 1;
           return route.fulfill({ contentType: 'audio/wav', body: testAudio(), headers: { 'Access-Control-Allow-Origin': '*' } });
         }
@@ -94,14 +93,8 @@ async function main() {
       }, 'data:audio/wav;base64,' + testAudio().toString('base64'));
       const cnr = page.locator('#radio-directory-cnr');
       await cnr.click();
-      await page.waitForFunction(() => document.querySelector('#__104km_radio_audio').currentTime > 0.2);
-      assert.equal(await page.locator('#__104km_radio_audio').getAttribute('src'), 'https://lhttp.qtfm.cn/live/15318317/64k.mp3');
-      await cnr.click();
-      failDirect = true;
-      await cnr.click();
       await page.waitForFunction(() => window.__testCnrSource === window.radio104kmConfig.cnrStream);
       await page.waitForFunction(() => document.querySelector('#__104km_radio_audio').currentTime > 0.2);
-      failDirect = false;
       assert.equal(await cnr.getAttribute('aria-pressed'), 'true');
       await bbc.first().click();
       assert.equal(await cnr.getAttribute('aria-pressed'), 'false');
