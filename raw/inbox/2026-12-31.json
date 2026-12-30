@@ -14,6 +14,19 @@
       "rightsEvidence": "https://thatisbiz.fireside.fm/307",
       "audio": "https://aphid.fireside.fm/d/1437767933/9a91414e-51b0-42ae-bee7-2c17d3c1c146/fd8060bb-b19d-41eb-832e-318b48ca3444.mp3",
       "originalPublishedDate": "2025-12-31"
+    },
+    {
+      "id": "lex-fridman-507",
+      "type": "podcast",
+      "title": "#507 Anthropic、Claude Code、AI Agents 与编程的未来",
+      "source": "Lex Fridman Podcast · 英语",
+      "sourceUrl": "https://lexfridman.com/boris-cherny-katelyn-lesse/",
+      "duration": "约160分钟",
+      "originalPublishedDate": "2026-12-20",
+      "section": "primary",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://lexfridman.com/boris-cherny-katelyn-lesse/",
+      "audio": "https://content.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3"
     }
   ]
 }
