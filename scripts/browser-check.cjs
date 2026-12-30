@@ -50,10 +50,11 @@ async function main() {
       page.on('response', res => {
         if (res.url().startsWith(host + base) && res.status() >= 400) problems.push(res.url());
       });
-      let streamed = 0;
+      let streamed = 0, failDirect = false;
       await page.route('**/*', async route => {
         if (route.request().url().startsWith(host + base)) return route.continue();
         if (route.request().resourceType() === 'media') {
+          if (failDirect && route.request().url().includes('lhttp.qtfm.cn/live/15318317/')) return route.abort();
           streamed += 1;
           return route.fulfill({ contentType: 'audio/wav', body: testAudio(), headers: { 'Access-Control-Allow-Origin': '*' } });
         }
@@ -86,11 +87,21 @@ async function main() {
           destroy() {}
         }
         window.Hls = FakeHls;
+        const originalCanPlayType = HTMLMediaElement.prototype.canPlayType;
+        HTMLMediaElement.prototype.canPlayType = function(type) {
+          return type === 'application/vnd.apple.mpegurl' ? '' : originalCanPlayType.call(this, type);
+        };
       }, 'data:audio/wav;base64,' + testAudio().toString('base64'));
       const cnr = page.locator('#radio-directory-cnr');
       await cnr.click();
+      await page.waitForFunction(() => document.querySelector('#__104km_radio_audio').currentTime > 0.2);
+      assert.equal(await page.locator('#__104km_radio_audio').getAttribute('src'), 'https://lhttp.qtfm.cn/live/15318317/64k.mp3');
+      await cnr.click();
+      failDirect = true;
+      await cnr.click();
       await page.waitForFunction(() => window.__testCnrSource === window.radio104kmConfig.cnrStream);
       await page.waitForFunction(() => document.querySelector('#__104km_radio_audio').currentTime > 0.2);
+      failDirect = false;
       assert.equal(await cnr.getAttribute('aria-pressed'), 'true');
       await bbc.first().click();
       assert.equal(await cnr.getAttribute('aria-pressed'), 'false');
@@ -153,6 +164,15 @@ async function main() {
       assert.equal(await page.locator('.daily-course').count(), 1);
       assert.equal(await page.locator('iframe[src*="youtube"], a[href*="youtube"]').count(), 0);
       assert.match(await page.locator('.anniversary').innerText(), /2025-01-02/);
+      await page.goto(host + base + '?archive=2026-12-31&date=2026-12-31', { waitUntil: 'domcontentloaded' });
+      const fallback = page.locator('.podcast-fallback');
+      await fallback.waitFor();
+      const urlBeforeFallback = page.url();
+      await fallback.click();
+      assert.equal(await page.locator('.podcast-fallback-wrap iframe').getAttribute('src'), 'https://embed.podcasts.apple.com/cn/episode/1000808571920');
+      await fallback.click();
+      assert.equal(await page.locator('.podcast-fallback-wrap iframe').count(), 0);
+      assert.equal(page.url(), urlBeforeFallback);
       assert.deepEqual(problems, []);
       console.log(name + ': calendar, layout, archive, station directory and audio progress passed');
       await page.close();

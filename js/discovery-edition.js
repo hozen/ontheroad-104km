@@ -191,6 +191,30 @@
     section.querySelectorAll('.podcast-embed').forEach(function (frame) {
       frame.title = '收听 ' + frame.closest('article').querySelector('.podcast-title').textContent;
     });
+    section.querySelectorAll('.podcast-fallback').forEach(function(button) {
+      var wrap = button.nextElementSibling;
+      var article = button.closest('article');
+      var audio = article.querySelector('audio');
+      button.addEventListener('click', function() {
+        var open = button.getAttribute('aria-expanded') === 'true';
+        button.setAttribute('aria-expanded', String(!open));
+        button.textContent = open ? '备用播放器（Apple）' : '关闭备用播放器';
+        wrap.hidden = open;
+        if (open) { wrap.replaceChildren(); return; }
+        var radio = document.querySelector('#radio-directory-cnr[aria-pressed=true]');
+        if (radio) radio.click();
+        document.querySelectorAll('audio').forEach(function(other) { other.pause(); });
+        var frame = document.createElement('iframe');
+        frame.className = 'podcast-embed';
+        frame.title = '备用 Apple 播客播放器';
+        frame.allow = 'autoplay';
+        frame.src = button.dataset.src;
+        wrap.appendChild(frame);
+      });
+      document.addEventListener('play', function(event) {
+        if (/^(AUDIO|VIDEO)$/.test(event.target.tagName) && button.getAttribute('aria-expanded') === 'true') button.click();
+      }, true);
+    });
     var mediaItems = primary.concat(discovery).filter(function (item) { return item.audio && !item.embedUrl; });
     section.querySelectorAll('audio').forEach(function (audio, index) {
       if (date >= dailyStart) trackPlayback(audio, mediaItems[index]);
@@ -199,7 +223,7 @@
       var hint = article.querySelector('.comp-podcast-audio-hint');
       if (hint) {
         audio.addEventListener('error', function () {
-          hint.textContent = '音频暂时无法加载，请重试或查看原节目。';
+          hint.textContent = article.querySelector('.podcast-fallback') ? '原音源连接失败，请试用备用播放器。' : '音频暂时无法加载，请重试或查看原节目。';
           hint.setAttribute('role', 'status');
         });
         audio.addEventListener('playing', function () {

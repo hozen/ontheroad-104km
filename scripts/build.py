@@ -15,7 +15,7 @@ PAGES = ("index.html", "series-xuzidong.html", "video-library.html")
 SECTIONS = ("primary", "discoveryPrograms", "discoveryWorld")
 ASSET_DIRS = ("css", "js", "assets", "data")
 EXTENSIONS = {".css", ".js", ".svg", ".json"}
-LINK_FIELDS = {"url", "sourceUrl", "embedUrl", "audio", "mediaUrl", "href"}
+LINK_FIELDS = {"url", "sourceUrl", "embedUrl", "fallbackEmbedUrl", "audio", "mediaUrl", "href"}
 DATE_FIELDS = {"date", "recommendedDate", "originalPublishedDate",
                "versionPublishedDate", "scheduledDate", "proposedDate"}
 FENCE = re.compile(r"^```json[ \t]*\n(.*?)^```[ \t]*$", re.M | re.S)
@@ -113,9 +113,14 @@ def normalized_item(raw):
         for field in ("audio", "embedUrl"):
             if raw.get(field):
                 episode[field] = public_url(raw[field], https=True)
+        if raw.get("fallbackEmbedUrl"):
+            fallback = public_url(raw["fallbackEmbedUrl"], https=True)
+            if not episode.get("audio") or episode.get("embedUrl") or not re.fullmatch(r"https://embed\.podcasts\.apple\.com/[a-z]{2}/episode/\d+", fallback):
+                raise ValueError("Fallback requires direct audio and an Apple episode player")
+            episode["fallbackEmbedUrl"] = fallback
         if not (episode.get("audio") or episode.get("embedUrl")):
             raise ValueError("Publisher playback requires a media or player URL")
-    elif raw.get("audio") or raw.get("embedUrl"):
+    elif raw.get("audio") or raw.get("embedUrl") or raw.get("fallbackEmbedUrl"):
         raise ValueError("Link-only input contains playable media")
     return episode
 

@@ -69,6 +69,9 @@
         '</audio>' +
         '<div class="comp-podcast-audio-hint">▶ 播放 · 拖动进度条</div>' +
         '</div>';
+      if (/^https:\/\/embed\.podcasts\.apple\.com\/[a-z]{2}\/episode\/\d+$/.test(item.fallbackEmbedUrl)) {
+        audioHTML += '<button type="button" class="btn-action podcast-fallback" data-src="' + item.fallbackEmbedUrl + '" aria-expanded="false">备用播放器（Apple）</button><div class="comp-podcast-audio-wrap podcast-fallback-wrap" hidden></div>';
+      }
       actionBtn = '';
     }
 

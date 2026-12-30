@@ -26,7 +26,8 @@
       "section": "primary",
       "rights": "publisher-playback",
       "rightsEvidence": "https://lexfridman.com/boris-cherny-katelyn-lesse/",
-      "audio": "https://content.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3"
+      "audio": "https://content.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3",
+      "fallbackEmbedUrl": "https://embed.podcasts.apple.com/cn/episode/1000808571920"
     }
   ]
 }
