@@ -151,7 +151,7 @@
     var discovery = day.discoveryPrograms;
     if (date >= dailyStart) {
       function available(item) {
-        return !/https?:\/\/(?:www\.)?(?:youtube\.com|youtu\.be)\//i.test(item.url || '');
+        return !/https?:\/\/(?:www\.)?(?:youtube\.com|youtu\.be)\//i.test(item.url || '') || (item.type === 'video' && item.category === '晚间放映室' && /^https:\/\/www\.youtube\.com\/embed\/[A-Za-z0-9_-]{11}(?:\?autoplay=0)?$/.test(item.embedUrl || ''));
       }
       primary = primary.filter(available);
       discovery = discovery.filter(available);
@@ -167,9 +167,12 @@
     }
     var section = document.createElement('div');
     section.className = 'discovery-content' + (supplement ? ' discovery-supplement' : '');
-    var hasPrograms = primary.length || discovery.length;
+    var evening = discovery.filter(function(item) { return item.category === '晚间放映室'; });
+    discovery = discovery.filter(function(item) { return item.category !== '晚间放映室'; });
+    var hasPrograms = primary.length || discovery.length || evening.length;
     section.innerHTML = !hasPrograms ? '' :
       (supplement ? '<h2>' + esc(day.theme) + '</h2>' : '') + '<div class="discovery-columns"' + (!discovery.length ? ' style="grid-template-columns:minmax(0,1fr)"' : '') + '>' + column('主题节目', day.primaryTheme, primary, date) + (discovery.length ? column('发现更多', day.discoveryTheme, discovery, date) : '') + '</div>' +
+      (evening.length ? '<h2>晚间放映室</h2><p>官方嵌入 · 实际播放及地区可达性待验证</p>' + column('晚间放映室', '', evening, date) : '') +
       (supplement && date >= dailyStart ? '' : '<p><a class="btn-action discovery-external discovery-library-link" href="video-library.html">全部研究站视频收藏 ↗</a></p>' + (day.conversation && !/^(每条均注明排期依据|按需选择；原节目日期、后期播放版本与日期证据分别记录)/.test(day.conversation) ? '<p class="discovery-conversation">' + esc(day.conversation) + '</p>' : '') + '<a class="btn-action discovery-external discovery-home-link" href="./">返回电台首页</a>');
     if (date >= dailyStart && !supplement && !app.querySelector('.daily-course')) mountCourse(section, date);
     app.appendChild(section);
@@ -181,7 +184,7 @@
         button.setAttribute('aria-expanded', String(!container.hidden));
         button.textContent = container.hidden ? '▶ 观看视频' : '收起视频';
         if (container.hidden) frame.removeAttribute('src');
-        else frame.src = frame.dataset.src;
+        else { document.querySelectorAll('audio,video').forEach(function(media) { media.pause(); }); section.querySelectorAll('.video-toggle[aria-expanded=true]').forEach(function(other) { if (other !== button) other.click(); }); frame.src = frame.dataset.src; }
       });
     });
     section.querySelectorAll('.collection-playlist').forEach(function(select) { select.addEventListener('change',function() { var article=select.closest('article'); article.querySelector('iframe').src=select.value; var link=article.querySelector('.discovery-external'); link.href=select.selectedOptions[0].dataset.url; }); });

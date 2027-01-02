@@ -28,6 +28,19 @@
       "versionPublishedDate": "2026-12-15",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1p6UAzpEE3&page=1&autoplay=0&danmaku=0",
       "section": "discovery"
+    },
+    {
+      "id": "youtube:lEgPVrSZa6w",
+      "type": "video",
+      "title": "漫游英格兰西部 · West England",
+      "source": "Rick Steves’ Europe",
+      "sourceUrl": "https://www.youtube.com/watch?v=lEgPVrSZa6w",
+      "duration": "约25分钟",
+      "category": "晚间放映室",
+      "rights": "publisher-playback",
+      "rightsEvidence": "https://www.ricksteves.com/watch-read-listen/video/tv-show/west-england",
+      "embedUrl": "https://www.youtube.com/embed/lEgPVrSZa6w?autoplay=0",
+      "section": "discovery"
     }
   ]
 }
