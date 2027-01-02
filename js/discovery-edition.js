@@ -21,7 +21,9 @@
       return '<li><a href="' + esc(v.url) + '" target="_blank" rel="noopener noreferrer">' + esc(v.title) + '</a>' + (meta ? '<span class="discovery-alternates-meta">' + esc(meta) + '</span>' : '') + (v.parts ? '<span class="discovery-alternates-meta">' + esc(v.parts) + '</span>' : '') + '</li>';
     }).join('') + '</ul></div>';
   }
+  function isYouTube(item) { return /^https:\/\/(?:www\.|m\.)?(?:youtube\.com|youtu\.be)\//i.test(item.url || item.sourceUrl || ''); }
   function videoPlayer(item, date) {
+    if (isYouTube(item)) return '';
     if (!item.embedUrl) return '';
     var lazy = date >= dailyStart && !(item.playlist && item.playlist.length);
     var source = (lazy ? ' data-src="' : ' src="') + esc(item.embedUrl) + '"';
@@ -58,7 +60,7 @@
         return '<article class="discovery-item' + (item.type === 'video' ? ' discovery-video-item' : '') + '">' + (label || (category && !/编辑安排/.test(item.category || '') ? '<div class="discovery-category">' + esc(category) + '</div>' : '')) +
           card +
           (!label && (item.scheduleBasisDate || item.originalPublishedDate) ? '<div class="discovery-origin">' + esc(dateBasis && !/^用户指定/.test(dateBasis) ? dateBasis : '原始发布') + ' · ' + esc(item.scheduleBasisDate || item.originalPublishedDate) + '</div>' : '') +
-          (item.url ? '<a class="btn-action discovery-external discovery-source-link" href="' + esc(item.url) + '" target="_blank" rel="noopener noreferrer">' + esc(item.linkLabel || '查看节目来源 ↗') + '</a>' : '') + (item.links || []).filter(function (link) { return !/^排期日期出处/.test(link.label); }).map(additionalLink).join('') + '</article>';
+          (item.url ? '<a class="btn-action discovery-external discovery-source-link" href="' + esc(item.url) + '" target="_blank" rel="noopener noreferrer">' + esc(isYouTube(item) ? '在 YouTube 观看 ↗' : (item.linkLabel || '查看节目来源 ↗')) + '</a>' : '') + (item.links || []).filter(function (link) { return !/^排期日期出处/.test(link.label); }).map(additionalLink).join('') + '</article>';
       }).join('') + '</section>';
   }
   function mountCourse(section, date) {
@@ -151,7 +153,7 @@
     var discovery = day.discoveryPrograms;
     if (date >= dailyStart) {
       function available(item) {
-        return !/https?:\/\/(?:www\.)?(?:youtube\.com|youtu\.be)\//i.test(item.url || '') || (item.type === 'video' && item.category === '晚间放映室' && /^https:\/\/www\.youtube\.com\/embed\/[A-Za-z0-9_-]{11}(?:\?autoplay=0)?$/.test(item.embedUrl || ''));
+        return !isYouTube(item) || item.type === 'video';
       }
       primary = primary.filter(available);
       discovery = discovery.filter(available);
@@ -172,7 +174,7 @@
     var hasPrograms = primary.length || discovery.length || evening.length;
     section.innerHTML = !hasPrograms ? '' :
       (supplement ? '<h2>' + esc(day.theme) + '</h2>' : '') + '<div class="discovery-columns"' + (!discovery.length ? ' style="grid-template-columns:minmax(0,1fr)"' : '') + '>' + column('主题节目', day.primaryTheme, primary, date) + (discovery.length ? column('发现更多', day.discoveryTheme, discovery, date) : '') + '</div>' +
-      (evening.length ? '<h2>晚间放映室</h2><p>官方嵌入 · 实际播放及地区可达性待验证</p>' + column('晚间放映室', '', evening, date) : '') +
+      (evening.length ? '<h2>晚间放映室</h2><p>YouTube 使用原站链接 · 其他平台按授权播放</p>' + column('晚间放映室', '', evening, date) : '') +
       (supplement && date >= dailyStart ? '' : '<p><a class="btn-action discovery-external discovery-library-link" href="video-library.html">全部研究站视频收藏 ↗</a></p>' + (day.conversation && !/^(每条均注明排期依据|按需选择；原节目日期、后期播放版本与日期证据分别记录)/.test(day.conversation) ? '<p class="discovery-conversation">' + esc(day.conversation) + '</p>' : '') + '<a class="btn-action discovery-external discovery-home-link" href="./">返回电台首页</a>');
     if (date >= dailyStart && !supplement && !app.querySelector('.daily-course')) mountCourse(section, date);
     app.appendChild(section);
